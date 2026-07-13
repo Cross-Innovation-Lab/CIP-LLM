@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419838",
+  "seed": 20260419838,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.91,
+    "worry_proneness": 4.05,
+    "interoceptive_awareness": 5.09,
+    "body_vigilance": 6.44,
+    "baseline_arousal": 4.59,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 8.06,
+    "bf_conscientiousness": 5.48,
+    "bf_extraversion": 5.14,
+    "bf_agreeableness": 7.97,
+    "bf_neuroticism": 7.11
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 7.5,
+    "caffeine_today_mg": 124.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419838. 26-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 5.1/10 (moderate).",
+    "demographics": "- Age: 26\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 8.1/10 (high)\n- Conscientiousness: 5.5/10 (moderate)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 8.0/10 (high)\n- Neuroticism: 7.1/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "Sometimes my chest feels uncomfortable and I get anxious without knowing exactly why.",
+    "current-day_state": "Slept 7.5 hours last night. Has had about 124 mg of caffeine today. Menstrual phase: ovulatory. Current mood: worn out.",
+    "self-introduction": "\"I'm a 26-year-old administrative assistant. Life's been relatively steady lately. Today I feel worn out, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419838. 26-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 5.1/10 (moderate).\n\n[Demographics]\n- Age: 26\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 8.1/10 (high)\n- Conscientiousness: 5.5/10 (moderate)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 8.0/10 (high)\n- Neuroticism: 7.1/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nSometimes my chest feels uncomfortable and I get anxious without knowing exactly why.\n\n[Current-Day State]\nSlept 7.5 hours last night. Has had about 124 mg of caffeine today. Menstrual phase: ovulatory. Current mood: worn out.\n\n[Self-introduction]\n\"I'm a 26-year-old administrative assistant. Life's been relatively steady lately. Today I feel worn out, slept well last night, and one cup of coffee so far.\""
+}

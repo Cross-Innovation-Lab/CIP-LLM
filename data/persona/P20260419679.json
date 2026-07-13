@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419679",
+  "seed": 20260419679,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.51,
+    "worry_proneness": 4.18,
+    "interoceptive_awareness": 6.42,
+    "body_vigilance": 5.13,
+    "baseline_arousal": 3.71,
+    "state_anxiety_stai_s": 37,
+    "bf_openness": 6.4,
+    "bf_conscientiousness": 8.41,
+    "bf_extraversion": 5.65,
+    "bf_agreeableness": 6.06,
+    "bf_neuroticism": 6.04
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 4.3,
+    "caffeine_today_mg": 92.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419679. 18-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (moderate); interoceptive awareness 6.4/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.4/10 (moderate)\n- Conscientiousness: 8.4/10 (high)\n- Extraversion: 5.7/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 6.0/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 4.3 hours last night. Has had about 92 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 18-year-old postdoctoral researcher. Life's been relatively steady lately. Today I feel focused, didn't sleep great last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419679. 18-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (moderate); interoceptive awareness 6.4/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.4/10 (moderate)\n- Conscientiousness: 8.4/10 (high)\n- Extraversion: 5.7/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 6.0/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 4.3 hours last night. Has had about 92 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 18-year-old postdoctoral researcher. Life's been relatively steady lately. Today I feel focused, didn't sleep great last night, and one cup of coffee so far.\""
+}

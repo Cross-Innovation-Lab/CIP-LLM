@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419344",
+  "seed": 20260419344,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.83,
+    "worry_proneness": 4.0,
+    "interoceptive_awareness": 4.24,
+    "body_vigilance": 4.71,
+    "baseline_arousal": 4.88,
+    "state_anxiety_stai_s": 51,
+    "bf_openness": 5.45,
+    "bf_conscientiousness": 5.11,
+    "bf_extraversion": 6.12,
+    "bf_agreeableness": 3.49,
+    "bf_neuroticism": 6.86
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 4.2,
+    "caffeine_today_mg": 18.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "caring for an aging parent"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419344. 25-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 51/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.2/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Female\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "Recent stressors: caring for an aging parent. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 5.5/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 3.5/10 (low)\n- Neuroticism: 6.9/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 4.2 hours last night. Has had about 18 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 25-year-old physician. I've been dealing with caring for an aging parent. Today I feel focused, didn't sleep great last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419344. 25-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 51/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.2/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Female\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nRecent stressors: caring for an aging parent. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 5.5/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 3.5/10 (low)\n- Neuroticism: 6.9/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 4.2 hours last night. Has had about 18 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 25-year-old physician. I've been dealing with caring for an aging parent. Today I feel focused, didn't sleep great last night, and no coffee yet so far.\""
+}

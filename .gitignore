@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+outs/
+results/sessions/
+results/diagnostics/
+results/batches/
+*.log
+.DS_Store

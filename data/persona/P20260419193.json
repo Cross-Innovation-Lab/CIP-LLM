@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419193",
+  "seed": 20260419193,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.06,
+    "worry_proneness": 3.09,
+    "interoceptive_awareness": 5.08,
+    "body_vigilance": 4.24,
+    "baseline_arousal": 3.96,
+    "state_anxiety_stai_s": 43,
+    "bf_openness": 4.63,
+    "bf_conscientiousness": 8.11,
+    "bf_extraversion": 3.29,
+    "bf_agreeableness": 6.12,
+    "bf_neuroticism": 3.01
+  },
+  "categorical": {
+    "age": 31,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "data scientist",
+    "sleep_hours": 6.5,
+    "caffeine_today_mg": 59.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [],
+    "mood_word": "content"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419193. 31-year-old Female, working as data scientist.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 5.1/10 (moderate).",
+    "demographics": "- Age: 31\n- Gender: Female\n- Education: Graduate\n- Occupation: data scientist",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.6/10 (moderate)\n- Conscientiousness: 8.1/10 (high)\n- Extraversion: 3.3/10 (low)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 3.0/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 6.5 hours last night. Has had about 59 mg of caffeine today. Menstrual phase: menstrual. Current mood: content.",
+    "self-introduction": "\"Hi, I'm 31 and I work as a data scientist. Life's been relatively steady lately. Lately I've been feeling content. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419193. 31-year-old Female, working as data scientist.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 5.1/10 (moderate).\n\n[Demographics]\n- Age: 31\n- Gender: Female\n- Education: Graduate\n- Occupation: data scientist\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.6/10 (moderate)\n- Conscientiousness: 8.1/10 (high)\n- Extraversion: 3.3/10 (low)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 3.0/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 6.5 hours last night. Has had about 59 mg of caffeine today. Menstrual phase: menstrual. Current mood: content.\n\n[Self-introduction]\n\"Hi, I'm 31 and I work as a data scientist. Life's been relatively steady lately. Lately I've been feeling content. I slept okay last night and had one cup of coffee.\""
+}

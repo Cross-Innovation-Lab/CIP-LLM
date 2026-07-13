@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419471",
+  "seed": 20260419471,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.61,
+    "worry_proneness": 7.14,
+    "interoceptive_awareness": 6.86,
+    "body_vigilance": 6.72,
+    "baseline_arousal": 4.99,
+    "state_anxiety_stai_s": 43,
+    "bf_openness": 4.07,
+    "bf_conscientiousness": 3.56,
+    "bf_extraversion": 3.58,
+    "bf_agreeableness": 3.99,
+    "bf_neuroticism": 7.38
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 9.0,
+    "caffeine_today_mg": 171.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [
+      "relationship conflict"
+    ],
+    "mood_word": "tense"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419471. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.6/10 (moderate); interoceptive awareness 6.9/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: relationship conflict. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.1/10 (moderate)\n- Conscientiousness: 3.6/10 (moderate)\n- Extraversion: 3.6/10 (moderate)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 7.4/10 (high)",
+    "coping_&_worry_style": "Finds it hard to stop anxious thoughts once they start. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 9.0 hours last night. Has had about 171 mg of caffeine today. Menstrual phase: follicular. Current mood: tense.",
+    "self-introduction": "\"I'm a 18-year-old project coordinator. I've been dealing with relationship conflict. Today I feel tense, slept well last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419471. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.6/10 (moderate); interoceptive awareness 6.9/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: relationship conflict. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.1/10 (moderate)\n- Conscientiousness: 3.6/10 (moderate)\n- Extraversion: 3.6/10 (moderate)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 7.4/10 (high)\n\n[Coping & Worry Style]\nFinds it hard to stop anxious thoughts once they start. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 9.0 hours last night. Has had about 171 mg of caffeine today. Menstrual phase: follicular. Current mood: tense.\n\n[Self-introduction]\n\"I'm a 18-year-old project coordinator. I've been dealing with relationship conflict. Today I feel tense, slept well last night, and a couple of coffees so far.\""
+}

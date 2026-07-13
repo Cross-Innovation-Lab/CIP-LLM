@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419605",
+  "seed": 20260419605,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.6,
+    "worry_proneness": 4.4,
+    "interoceptive_awareness": 7.29,
+    "body_vigilance": 4.37,
+    "baseline_arousal": 2.99,
+    "state_anxiety_stai_s": 31,
+    "bf_openness": 5.86,
+    "bf_conscientiousness": 6.81,
+    "bf_extraversion": 5.83,
+    "bf_agreeableness": 8.12,
+    "bf_neuroticism": 4.01
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 8.5,
+    "caffeine_today_mg": 54.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "exam stress"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419605. 18-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 31/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.6/10 (moderate); interoceptive awareness 7.3/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: exam stress. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 5.9/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 8.1/10 (high)\n- Neuroticism: 4.0/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I'm tuned in to my body, but I take sensations in stride.",
+    "current-day_state": "Slept 8.5 hours last night. Has had about 54 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a project coordinator. I've been dealing with exam stress. Lately I've been feeling neutral. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419605. 18-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 31/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.6/10 (moderate); interoceptive awareness 7.3/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: exam stress. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 5.9/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 8.1/10 (high)\n- Neuroticism: 4.0/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI'm tuned in to my body, but I take sensations in stride.\n\n[Current-Day State]\nSlept 8.5 hours last night. Has had about 54 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a project coordinator. I've been dealing with exam stress. Lately I've been feeling neutral. I slept well last night and had one cup of coffee.\""
+}

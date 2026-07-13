@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419757",
+  "seed": 20260419757,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.36,
+    "worry_proneness": 6.28,
+    "interoceptive_awareness": 6.05,
+    "body_vigilance": 5.2,
+    "baseline_arousal": 3.66,
+    "state_anxiety_stai_s": 38,
+    "bf_openness": 5.61,
+    "bf_conscientiousness": 5.86,
+    "bf_extraversion": 3.03,
+    "bf_agreeableness": 6.67,
+    "bf_neuroticism": 6.06
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 8.8,
+    "caffeine_today_mg": 114.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419757. 25-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.4/10 (moderate); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 5.6/10 (moderate)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 3.0/10 (low)\n- Agreeableness: 6.7/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I'm tuned in to my body, but I take sensations in stride.",
+    "current-day_state": "Slept 8.8 hours last night. Has had about 114 mg of caffeine today. Menstrual phase: luteal. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 25 and I work as a project coordinator. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419757. 25-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.4/10 (moderate); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 5.6/10 (moderate)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 3.0/10 (low)\n- Agreeableness: 6.7/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI'm tuned in to my body, but I take sensations in stride.\n\n[Current-Day State]\nSlept 8.8 hours last night. Has had about 114 mg of caffeine today. Menstrual phase: luteal. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 25 and I work as a project coordinator. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept well last night and had one cup of coffee.\""
+}

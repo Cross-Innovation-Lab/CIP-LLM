@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419705",
+  "seed": 20260419705,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.07,
+    "worry_proneness": 5.36,
+    "interoceptive_awareness": 7.14,
+    "body_vigilance": 6.49,
+    "baseline_arousal": 4.71,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 6.76,
+    "bf_conscientiousness": 5.12,
+    "bf_extraversion": 4.08,
+    "bf_agreeableness": 2.68,
+    "bf_neuroticism": 7.61
+  },
+  "categorical": {
+    "age": 19,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "delivery driver",
+    "sleep_hours": 8.5,
+    "caffeine_today_mg": 130.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [
+      "exam stress"
+    ],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419705. 19-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 7.1/10 (high).",
+    "demographics": "- Age: 19\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver",
+    "psychosocial_backdrop": "Recent stressors: exam stress. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 6.8/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 4.1/10 (moderate)\n- Agreeableness: 2.7/10 (low)\n- Neuroticism: 7.6/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 8.5 hours last night. Has had about 130 mg of caffeine today. Menstrual phase: follicular. Current mood: uneasy.",
+    "self-introduction": "\"I'm a 19-year-old delivery driver. I've been dealing with exam stress. Today I feel uneasy, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419705. 19-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 7.1/10 (high).\n\n[Demographics]\n- Age: 19\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver\n\n[Psychosocial Backdrop]\nRecent stressors: exam stress. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 6.8/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 4.1/10 (moderate)\n- Agreeableness: 2.7/10 (low)\n- Neuroticism: 7.6/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 8.5 hours last night. Has had about 130 mg of caffeine today. Menstrual phase: follicular. Current mood: uneasy.\n\n[Self-introduction]\n\"I'm a 19-year-old delivery driver. I've been dealing with exam stress. Today I feel uneasy, slept well last night, and one cup of coffee so far.\""
+}

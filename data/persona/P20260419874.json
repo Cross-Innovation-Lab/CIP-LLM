@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419874",
+  "seed": 20260419874,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.34,
+    "worry_proneness": 5.81,
+    "interoceptive_awareness": 6.5,
+    "body_vigilance": 8.16,
+    "baseline_arousal": 3.15,
+    "state_anxiety_stai_s": 47,
+    "bf_openness": 8.0,
+    "bf_conscientiousness": 4.33,
+    "bf_extraversion": 5.09,
+    "bf_agreeableness": 6.18,
+    "bf_neuroticism": 7.49
+  },
+  "categorical": {
+    "age": 21,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "graduate student",
+    "sleep_hours": 7.4,
+    "caffeine_today_mg": 21.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "financial pressure",
+      "breakup"
+    ],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419874. 21-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.3/10 (moderate); interoceptive awareness 6.5/10 (moderate).",
+    "demographics": "- Age: 21\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student",
+    "psychosocial_backdrop": "Recent stressors: financial pressure, breakup. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 8.0/10 (high)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 6.2/10 (moderate)\n- Neuroticism: 7.5/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 7.4 hours last night. Has had about 21 mg of caffeine today. Current mood: worn out.",
+    "self-introduction": "\"I'm a 21-year-old graduate student. I've been dealing with financial pressure, breakup. Today I feel worn out, slept okay last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419874. 21-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.3/10 (moderate); interoceptive awareness 6.5/10 (moderate).\n\n[Demographics]\n- Age: 21\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student\n\n[Psychosocial Backdrop]\nRecent stressors: financial pressure, breakup. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 8.0/10 (high)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 6.2/10 (moderate)\n- Neuroticism: 7.5/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 7.4 hours last night. Has had about 21 mg of caffeine today. Current mood: worn out.\n\n[Self-introduction]\n\"I'm a 21-year-old graduate student. I've been dealing with financial pressure, breakup. Today I feel worn out, slept okay last night, and no coffee yet so far.\""
+}

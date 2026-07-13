@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419547",
+  "seed": 20260419547,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.04,
+    "worry_proneness": 2.71,
+    "interoceptive_awareness": 6.59,
+    "body_vigilance": 5.45,
+    "baseline_arousal": 3.84,
+    "state_anxiety_stai_s": 39,
+    "bf_openness": 5.3,
+    "bf_conscientiousness": 5.4,
+    "bf_extraversion": 5.97,
+    "bf_agreeableness": 5.88,
+    "bf_neuroticism": 4.88
+  },
+  "categorical": {
+    "age": 35,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 4.3,
+    "caffeine_today_mg": 31.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419547. 35-year-old Female, working as university lecturer.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 6.6/10 (moderate).",
+    "demographics": "- Age: 35\n- Gender: Female\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 5.3/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 6.0/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 4.9/10 (moderate)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 4.3 hours last night. Has had about 31 mg of caffeine today. Menstrual phase: menstrual. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 35 and I work as a university lecturer. Life's been relatively steady lately. Lately I've been feeling a bit tired. I didn't sleep great last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419547. 35-year-old Female, working as university lecturer.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 6.6/10 (moderate).\n\n[Demographics]\n- Age: 35\n- Gender: Female\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 5.3/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 6.0/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 4.9/10 (moderate)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 4.3 hours last night. Has had about 31 mg of caffeine today. Menstrual phase: menstrual. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 35 and I work as a university lecturer. Life's been relatively steady lately. Lately I've been feeling a bit tired. I didn't sleep great last night and had no coffee yet.\""
+}

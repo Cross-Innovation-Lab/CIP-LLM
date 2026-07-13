@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419244",
+  "seed": 20260419244,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.75,
+    "worry_proneness": 6.47,
+    "interoceptive_awareness": 6.16,
+    "body_vigilance": 4.42,
+    "baseline_arousal": 5.23,
+    "state_anxiety_stai_s": 47,
+    "bf_openness": 6.82,
+    "bf_conscientiousness": 5.24,
+    "bf_extraversion": 7.54,
+    "bf_agreeableness": 7.02,
+    "bf_neuroticism": 6.59
+  },
+  "categorical": {
+    "age": 19,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 6.6,
+    "caffeine_today_mg": 83.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "job transition"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419244. 19-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 6.2/10 (moderate).",
+    "demographics": "- Age: 19\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "Recent stressors: job transition. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 6.8/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 7.5/10 (high)\n- Agreeableness: 7.0/10 (high)\n- Neuroticism: 6.6/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 6.6 hours last night. Has had about 83 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 19 and I work as a postdoctoral researcher. I've been dealing with job transition. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419244. 19-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 6.2/10 (moderate).\n\n[Demographics]\n- Age: 19\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nRecent stressors: job transition. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 6.8/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 7.5/10 (high)\n- Agreeableness: 7.0/10 (high)\n- Neuroticism: 6.6/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 6.6 hours last night. Has had about 83 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 19 and I work as a postdoctoral researcher. I've been dealing with job transition. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+}

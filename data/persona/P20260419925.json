@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419925",
+  "seed": 20260419925,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.82,
+    "worry_proneness": 7.17,
+    "interoceptive_awareness": 6.01,
+    "body_vigilance": 4.77,
+    "baseline_arousal": 5.76,
+    "state_anxiety_stai_s": 52,
+    "bf_openness": 4.51,
+    "bf_conscientiousness": 3.26,
+    "bf_extraversion": 1.82,
+    "bf_agreeableness": 4.75,
+    "bf_neuroticism": 9.01
+  },
+  "categorical": {
+    "age": 22,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "delivery driver",
+    "sleep_hours": 8.8,
+    "caffeine_today_mg": 162.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "tense"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419925. 22-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.8/10 (moderate); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 22\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.5/10 (moderate)\n- Conscientiousness: 3.3/10 (low)\n- Extraversion: 1.8/10 (low)\n- Agreeableness: 4.8/10 (moderate)\n- Neuroticism: 9.0/10 (high)",
+    "coping_&_worry_style": "Finds it hard to stop anxious thoughts once they start. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I feel my heartbeat and breath without getting preoccupied by either.",
+    "current-day_state": "Slept 8.8 hours last night. Has had about 162 mg of caffeine today. Menstrual phase: luteal. Current mood: tense.",
+    "self-introduction": "\"Hi, I'm 22 and I work as a delivery driver. Life's been relatively steady lately. Lately I've been feeling tense. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419925. 22-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.8/10 (moderate); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 22\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.5/10 (moderate)\n- Conscientiousness: 3.3/10 (low)\n- Extraversion: 1.8/10 (low)\n- Agreeableness: 4.8/10 (moderate)\n- Neuroticism: 9.0/10 (high)\n\n[Coping & Worry Style]\nFinds it hard to stop anxious thoughts once they start. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI feel my heartbeat and breath without getting preoccupied by either.\n\n[Current-Day State]\nSlept 8.8 hours last night. Has had about 162 mg of caffeine today. Menstrual phase: luteal. Current mood: tense.\n\n[Self-introduction]\n\"Hi, I'm 22 and I work as a delivery driver. Life's been relatively steady lately. Lately I've been feeling tense. I slept well last night and had a couple of coffees.\""
+}

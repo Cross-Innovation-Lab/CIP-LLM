@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419444",
+  "seed": 20260419444,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.25,
+    "worry_proneness": 4.4,
+    "interoceptive_awareness": 8.54,
+    "body_vigilance": 6.27,
+    "baseline_arousal": 2.0,
+    "state_anxiety_stai_s": 28,
+    "bf_openness": 7.95,
+    "bf_conscientiousness": 8.9,
+    "bf_extraversion": 5.94,
+    "bf_agreeableness": 7.48,
+    "bf_neuroticism": 5.65
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 6.9,
+    "caffeine_today_mg": 162.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419444. 18-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 28/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 8.5/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 8.0/10 (high)\n- Conscientiousness: 8.9/10 (high)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 7.5/10 (high)\n- Neuroticism: 5.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 6.9 hours last night. Has had about 162 mg of caffeine today. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a physician. I've been dealing with parenting stress. Lately I've been feeling okay. I slept okay last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419444. 18-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 28/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 8.5/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 8.0/10 (high)\n- Conscientiousness: 8.9/10 (high)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 7.5/10 (high)\n- Neuroticism: 5.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 6.9 hours last night. Has had about 162 mg of caffeine today. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a physician. I've been dealing with parenting stress. Lately I've been feeling okay. I slept okay last night and had a couple of coffees.\""
+}

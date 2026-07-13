@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419508",
+  "seed": 20260419508,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.28,
+    "worry_proneness": 1.0,
+    "interoceptive_awareness": 7.95,
+    "body_vigilance": 4.03,
+    "baseline_arousal": 3.1,
+    "state_anxiety_stai_s": 32,
+    "bf_openness": 6.39,
+    "bf_conscientiousness": 8.1,
+    "bf_extraversion": 7.34,
+    "bf_agreeableness": 8.53,
+    "bf_neuroticism": 1.56
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "clinical psychologist",
+    "sleep_hours": 7.0,
+    "caffeine_today_mg": 175.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419508. 18-year-old Male, working as clinical psychologist.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.3/10 (low); interoceptive awareness 8.0/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: clinical psychologist",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.4/10 (moderate)\n- Conscientiousness: 8.1/10 (high)\n- Extraversion: 7.3/10 (high)\n- Agreeableness: 8.5/10 (high)\n- Neuroticism: 1.6/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I feel my heartbeat and breath without getting preoccupied by either.",
+    "current-day_state": "Slept 7.0 hours last night. Has had about 175 mg of caffeine today. Current mood: relaxed.",
+    "self-introduction": "\"I'm a 18-year-old clinical psychologist. Life's been relatively steady lately. Today I feel relaxed, slept okay last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419508. 18-year-old Male, working as clinical psychologist.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.3/10 (low); interoceptive awareness 8.0/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: clinical psychologist\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.4/10 (moderate)\n- Conscientiousness: 8.1/10 (high)\n- Extraversion: 7.3/10 (high)\n- Agreeableness: 8.5/10 (high)\n- Neuroticism: 1.6/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI feel my heartbeat and breath without getting preoccupied by either.\n\n[Current-Day State]\nSlept 7.0 hours last night. Has had about 175 mg of caffeine today. Current mood: relaxed.\n\n[Self-introduction]\n\"I'm a 18-year-old clinical psychologist. Life's been relatively steady lately. Today I feel relaxed, slept okay last night, and a couple of coffees so far.\""
+}

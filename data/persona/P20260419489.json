@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419489",
+  "seed": 20260419489,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.19,
+    "worry_proneness": 5.32,
+    "interoceptive_awareness": 5.81,
+    "body_vigilance": 6.32,
+    "baseline_arousal": 1.55,
+    "state_anxiety_stai_s": 38,
+    "bf_openness": 3.98,
+    "bf_conscientiousness": 6.83,
+    "bf_extraversion": 6.42,
+    "bf_agreeableness": 3.43,
+    "bf_neuroticism": 6.14
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 10.2,
+    "caffeine_today_mg": 58.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419489. 18-year-old Female, working as call center agent.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 5.8/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 4.0/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 6.4/10 (moderate)\n- Agreeableness: 3.4/10 (low)\n- Neuroticism: 6.1/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 10.2 hours last night. Has had about 58 mg of caffeine today. Menstrual phase: follicular. Current mood: focused.",
+    "self-introduction": "\"I'm a 18-year-old call center agent. I've been dealing with parenting stress. Today I feel focused, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419489. 18-year-old Female, working as call center agent.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 5.8/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 4.0/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 6.4/10 (moderate)\n- Agreeableness: 3.4/10 (low)\n- Neuroticism: 6.1/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 10.2 hours last night. Has had about 58 mg of caffeine today. Menstrual phase: follicular. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 18-year-old call center agent. I've been dealing with parenting stress. Today I feel focused, slept well last night, and one cup of coffee so far.\""
+}

@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419753",
+  "seed": 20260419753,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.92,
+    "worry_proneness": 3.79,
+    "interoceptive_awareness": 6.76,
+    "body_vigilance": 5.37,
+    "baseline_arousal": 3.58,
+    "state_anxiety_stai_s": 47,
+    "bf_openness": 9.31,
+    "bf_conscientiousness": 6.85,
+    "bf_extraversion": 5.47,
+    "bf_agreeableness": 9.53,
+    "bf_neuroticism": 2.85
+  },
+  "categorical": {
+    "age": 20,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "unemployed",
+    "sleep_hours": 7.6,
+    "caffeine_today_mg": 129.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419753. 20-year-old Male, working as unemployed.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 6.8/10 (moderate).",
+    "demographics": "- Age: 20\n- Gender: Male\n- Education: HighSchool\n- Occupation: unemployed",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 9.3/10 (high)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 9.5/10 (high)\n- Neuroticism: 2.9/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 7.6 hours last night. Has had about 129 mg of caffeine today. Current mood: calm.",
+    "self-introduction": "\"Hi, I'm 20 and I work as a unemployed. Life's been relatively steady lately. Lately I've been feeling calm. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419753. 20-year-old Male, working as unemployed.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 6.8/10 (moderate).\n\n[Demographics]\n- Age: 20\n- Gender: Male\n- Education: HighSchool\n- Occupation: unemployed\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 9.3/10 (high)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 9.5/10 (high)\n- Neuroticism: 2.9/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 7.6 hours last night. Has had about 129 mg of caffeine today. Current mood: calm.\n\n[Self-introduction]\n\"Hi, I'm 20 and I work as a unemployed. Life's been relatively steady lately. Lately I've been feeling calm. I slept well last night and had one cup of coffee.\""
+}

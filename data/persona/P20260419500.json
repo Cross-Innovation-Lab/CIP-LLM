@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419500",
+  "seed": 20260419500,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.06,
+    "worry_proneness": 6.37,
+    "interoceptive_awareness": 6.93,
+    "body_vigilance": 7.43,
+    "baseline_arousal": 5.0,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 4.84,
+    "bf_conscientiousness": 6.6,
+    "bf_extraversion": 2.83,
+    "bf_agreeableness": 5.47,
+    "bf_neuroticism": 6.06
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "data scientist",
+    "sleep_hours": 4.9,
+    "caffeine_today_mg": 55.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419500. 28-year-old Female, working as data scientist.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.1/10 (moderate); interoceptive awareness 6.9/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Female\n- Education: Graduate\n- Occupation: data scientist",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.8/10 (moderate)\n- Conscientiousness: 6.6/10 (moderate)\n- Extraversion: 2.8/10 (low)\n- Agreeableness: 5.5/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 4.9 hours last night. Has had about 55 mg of caffeine today. Menstrual phase: follicular. Current mood: okay.",
+    "self-introduction": "\"I'm a 28-year-old data scientist. Life's been relatively steady lately. Today I feel okay, didn't sleep great last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419500. 28-year-old Female, working as data scientist.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.1/10 (moderate); interoceptive awareness 6.9/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Female\n- Education: Graduate\n- Occupation: data scientist\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.8/10 (moderate)\n- Conscientiousness: 6.6/10 (moderate)\n- Extraversion: 2.8/10 (low)\n- Agreeableness: 5.5/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 4.9 hours last night. Has had about 55 mg of caffeine today. Menstrual phase: follicular. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 28-year-old data scientist. Life's been relatively steady lately. Today I feel okay, didn't sleep great last night, and one cup of coffee so far.\""
+}

@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419175",
+  "seed": 20262359081,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.0,
+    "worry_proneness": 2.55,
+    "interoceptive_awareness": 4.53,
+    "body_vigilance": 5.13,
+    "baseline_arousal": 3.89,
+    "state_anxiety_stai_s": 43,
+    "bf_openness": 5.19,
+    "bf_conscientiousness": 5.33,
+    "bf_extraversion": 5.49,
+    "bf_agreeableness": 10.0,
+    "bf_neuroticism": 3.5
+  },
+  "categorical": {
+    "age": 40,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "freelancer",
+    "sleep_hours": 6.0,
+    "caffeine_today_mg": 87.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "caring for an aging parent"
+    ],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419175. 40-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 4.5/10 (moderate).",
+    "demographics": "- Age: 40\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer",
+    "psychosocial_backdrop": "Recent stressors: caring for an aging parent. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 5.2/10 (moderate)\n- Conscientiousness: 5.3/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 10.0/10 (high)\n- Neuroticism: 3.5/10 (moderate)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 6.0 hours last night. Has had about 87 mg of caffeine today. Menstrual phase: luteal. Current mood: relaxed.",
+    "self-introduction": "\"I'm a 40-year-old freelancer. I've been dealing with caring for an aging parent. Today I feel relaxed, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419175. 40-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 4.5/10 (moderate).\n\n[Demographics]\n- Age: 40\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer\n\n[Psychosocial Backdrop]\nRecent stressors: caring for an aging parent. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 5.2/10 (moderate)\n- Conscientiousness: 5.3/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 10.0/10 (high)\n- Neuroticism: 3.5/10 (moderate)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 6.0 hours last night. Has had about 87 mg of caffeine today. Menstrual phase: luteal. Current mood: relaxed.\n\n[Self-introduction]\n\"I'm a 40-year-old freelancer. I've been dealing with caring for an aging parent. Today I feel relaxed, slept okay last night, and one cup of coffee so far.\""
+}

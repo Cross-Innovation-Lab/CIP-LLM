@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419048",
+  "seed": 20260419048,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 1.78,
+    "worry_proneness": 3.32,
+    "interoceptive_awareness": 5.47,
+    "body_vigilance": 2.04,
+    "baseline_arousal": 2.82,
+    "state_anxiety_stai_s": 29,
+    "bf_openness": 7.7,
+    "bf_conscientiousness": 4.68,
+    "bf_extraversion": 7.47,
+    "bf_agreeableness": 8.07,
+    "bf_neuroticism": 2.89
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 8.9,
+    "caffeine_today_mg": 176.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "breakup"
+    ],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419048. 24-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.8/10 (low); interoceptive awareness 5.5/10 (moderate).",
+    "demographics": "- Age: 24\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "Recent stressors: breakup. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 7.7/10 (high)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 7.5/10 (high)\n- Agreeableness: 8.1/10 (high)\n- Neuroticism: 2.9/10 (low)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 8.9 hours last night. Has had about 176 mg of caffeine today. Current mood: calm.",
+    "self-introduction": "\"I'm a 24-year-old marketing coordinator. I've been dealing with breakup. Today I feel calm, slept well last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419048. 24-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.8/10 (low); interoceptive awareness 5.5/10 (moderate).\n\n[Demographics]\n- Age: 24\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: breakup. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 7.7/10 (high)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 7.5/10 (high)\n- Agreeableness: 8.1/10 (high)\n- Neuroticism: 2.9/10 (low)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 8.9 hours last night. Has had about 176 mg of caffeine today. Current mood: calm.\n\n[Self-introduction]\n\"I'm a 24-year-old marketing coordinator. I've been dealing with breakup. Today I feel calm, slept well last night, and a couple of coffees so far.\""
+}

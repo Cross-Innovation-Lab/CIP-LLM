@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419788",
+  "seed": 20260419788,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.73,
+    "worry_proneness": 8.36,
+    "interoceptive_awareness": 6.01,
+    "body_vigilance": 4.66,
+    "baseline_arousal": 6.89,
+    "state_anxiety_stai_s": 61,
+    "bf_openness": 7.52,
+    "bf_conscientiousness": 4.4,
+    "bf_extraversion": 6.13,
+    "bf_agreeableness": 7.06,
+    "bf_neuroticism": 9.05
+  },
+  "categorical": {
+    "age": 21,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 3.1,
+    "caffeine_today_mg": 102.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419788. 21-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 61/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.7/10 (high); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 21\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 7.5/10 (high)\n- Conscientiousness: 4.4/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 7.1/10 (high)\n- Neuroticism: 9.1/10 (high)",
+    "coping_&_worry_style": "Tends to worry about many things throughout the day. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I'm tuned in to my body, but I take sensations in stride.",
+    "current-day_state": "Slept 3.1 hours last night. Has had about 102 mg of caffeine today. Menstrual phase: follicular. Current mood: uneasy.",
+    "self-introduction": "\"Hi, I'm 21 and I work as a marketing coordinator. I've been dealing with parenting stress. Lately I've been feeling uneasy. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419788. 21-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 61/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.7/10 (high); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 21\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 7.5/10 (high)\n- Conscientiousness: 4.4/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 7.1/10 (high)\n- Neuroticism: 9.1/10 (high)\n\n[Coping & Worry Style]\nTends to worry about many things throughout the day. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI'm tuned in to my body, but I take sensations in stride.\n\n[Current-Day State]\nSlept 3.1 hours last night. Has had about 102 mg of caffeine today. Menstrual phase: follicular. Current mood: uneasy.\n\n[Self-introduction]\n\"Hi, I'm 21 and I work as a marketing coordinator. I've been dealing with parenting stress. Lately I've been feeling uneasy. I didn't sleep great last night and had one cup of coffee.\""
+}

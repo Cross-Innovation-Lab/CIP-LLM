@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419545",
+  "seed": 20260419545,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.75,
+    "worry_proneness": 7.18,
+    "interoceptive_awareness": 7.85,
+    "body_vigilance": 6.54,
+    "baseline_arousal": 3.55,
+    "state_anxiety_stai_s": 39,
+    "bf_openness": 6.19,
+    "bf_conscientiousness": 7.71,
+    "bf_extraversion": 5.14,
+    "bf_agreeableness": 4.81,
+    "bf_neuroticism": 6.44
+  },
+  "categorical": {
+    "age": 22,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "delivery driver",
+    "sleep_hours": 6.1,
+    "caffeine_today_mg": 36.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "exam stress"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419545. 22-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 7.8/10 (high).",
+    "demographics": "- Age: 22\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver",
+    "psychosocial_backdrop": "Recent stressors: exam stress. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.2/10 (moderate)\n- Conscientiousness: 7.7/10 (high)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 4.8/10 (moderate)\n- Neuroticism: 6.4/10 (moderate)",
+    "coping_&_worry_style": "Tends to worry about many things throughout the day. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 6.1 hours last night. Has had about 36 mg of caffeine today. Menstrual phase: luteal. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 22 and I work as a delivery driver. I've been dealing with exam stress. Lately I've been feeling a bit tired. I slept okay last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419545. 22-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 7.8/10 (high).\n\n[Demographics]\n- Age: 22\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver\n\n[Psychosocial Backdrop]\nRecent stressors: exam stress. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.2/10 (moderate)\n- Conscientiousness: 7.7/10 (high)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 4.8/10 (moderate)\n- Neuroticism: 6.4/10 (moderate)\n\n[Coping & Worry Style]\nTends to worry about many things throughout the day. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 6.1 hours last night. Has had about 36 mg of caffeine today. Menstrual phase: luteal. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 22 and I work as a delivery driver. I've been dealing with exam stress. Lately I've been feeling a bit tired. I slept okay last night and had no coffee yet.\""
+}

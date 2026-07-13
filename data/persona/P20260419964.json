@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419964",
+  "seed": 20260419964,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.97,
+    "worry_proneness": 5.28,
+    "interoceptive_awareness": 7.17,
+    "body_vigilance": 5.48,
+    "baseline_arousal": 4.56,
+    "state_anxiety_stai_s": 45,
+    "bf_openness": 4.55,
+    "bf_conscientiousness": 4.31,
+    "bf_extraversion": 5.21,
+    "bf_agreeableness": 6.78,
+    "bf_neuroticism": 7.11
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 7.3,
+    "caffeine_today_mg": 69.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419964. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.0/10 (moderate); interoceptive awareness 7.2/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 4.5/10 (moderate)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 6.8/10 (moderate)\n- Neuroticism: 7.1/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 7.3 hours last night. Has had about 69 mg of caffeine today. Menstrual phase: ovulatory. Current mood: uneasy.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a project coordinator. Life's been relatively steady lately. Lately I've been feeling uneasy. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419964. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.0/10 (moderate); interoceptive awareness 7.2/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 4.5/10 (moderate)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 6.8/10 (moderate)\n- Neuroticism: 7.1/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 7.3 hours last night. Has had about 69 mg of caffeine today. Menstrual phase: ovulatory. Current mood: uneasy.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a project coordinator. Life's been relatively steady lately. Lately I've been feeling uneasy. I slept okay last night and had one cup of coffee.\""
+}

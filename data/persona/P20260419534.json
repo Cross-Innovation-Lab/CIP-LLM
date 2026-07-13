@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419534",
+  "seed": 20260419534,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.81,
+    "worry_proneness": 3.85,
+    "interoceptive_awareness": 6.88,
+    "body_vigilance": 6.61,
+    "baseline_arousal": 4.74,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 4.72,
+    "bf_conscientiousness": 4.19,
+    "bf_extraversion": 5.8,
+    "bf_agreeableness": 4.17,
+    "bf_neuroticism": 5.51
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 7.2,
+    "caffeine_today_mg": 83.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "heavy deadline at work",
+      "breakup"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419534. 26-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.8/10 (moderate); interoceptive awareness 6.9/10 (moderate).",
+    "demographics": "- Age: 26\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work, breakup. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 4.7/10 (moderate)\n- Conscientiousness: 4.2/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 4.2/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 7.2 hours last night. Has had about 83 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 26 and I work as a project coordinator. I've been dealing with heavy deadline at work, breakup. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419534. 26-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.8/10 (moderate); interoceptive awareness 6.9/10 (moderate).\n\n[Demographics]\n- Age: 26\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work, breakup. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 4.7/10 (moderate)\n- Conscientiousness: 4.2/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 4.2/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 7.2 hours last night. Has had about 83 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 26 and I work as a project coordinator. I've been dealing with heavy deadline at work, breakup. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+}

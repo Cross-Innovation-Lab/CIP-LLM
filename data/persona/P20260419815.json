@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419815",
+  "seed": 20260419815,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.12,
+    "worry_proneness": 4.95,
+    "interoceptive_awareness": 6.02,
+    "body_vigilance": 6.86,
+    "baseline_arousal": 3.36,
+    "state_anxiety_stai_s": 37,
+    "bf_openness": 5.13,
+    "bf_conscientiousness": 6.92,
+    "bf_extraversion": 5.09,
+    "bf_agreeableness": 5.35,
+    "bf_neuroticism": 3.86
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 7.8,
+    "caffeine_today_mg": 88.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419815. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.1/10 (moderate)\n- Conscientiousness: 6.9/10 (moderate)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 5.3/10 (moderate)\n- Neuroticism: 3.9/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 7.8 hours last night. Has had about 88 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a project coordinator. I've been dealing with parenting stress. Lately I've been feeling okay. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419815. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.1/10 (moderate)\n- Conscientiousness: 6.9/10 (moderate)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 5.3/10 (moderate)\n- Neuroticism: 3.9/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 7.8 hours last night. Has had about 88 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a project coordinator. I've been dealing with parenting stress. Lately I've been feeling okay. I slept well last night and had one cup of coffee.\""
+}

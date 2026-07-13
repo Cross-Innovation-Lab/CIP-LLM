@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419368",
+  "seed": 20260419368,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.34,
+    "worry_proneness": 7.61,
+    "interoceptive_awareness": 7.47,
+    "body_vigilance": 9.04,
+    "baseline_arousal": 4.93,
+    "state_anxiety_stai_s": 49,
+    "bf_openness": 7.34,
+    "bf_conscientiousness": 4.72,
+    "bf_extraversion": 2.96,
+    "bf_agreeableness": 4.49,
+    "bf_neuroticism": 8.87
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 6.2,
+    "caffeine_today_mg": 53.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419368. 30-year-old Male, working as administrative assistant.\nState anxiety anchor (STAI-S): 49/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.3/10 (moderate); interoceptive awareness 7.5/10 (high).",
+    "demographics": "- Age: 30\n- Gender: Male\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 7.3/10 (high)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 3.0/10 (low)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 8.9/10 (high)",
+    "coping_&_worry_style": "Tends to worry about many things throughout the day. Under stress, tends to overthink or avoid the source. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 6.2 hours last night. Has had about 53 mg of caffeine today. Current mood: uneasy.",
+    "self-introduction": "\"I'm a 30-year-old administrative assistant. Life's been relatively steady lately. Today I feel uneasy, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419368. 30-year-old Male, working as administrative assistant.\nState anxiety anchor (STAI-S): 49/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.3/10 (moderate); interoceptive awareness 7.5/10 (high).\n\n[Demographics]\n- Age: 30\n- Gender: Male\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 7.3/10 (high)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 3.0/10 (low)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 8.9/10 (high)\n\n[Coping & Worry Style]\nTends to worry about many things throughout the day. Under stress, tends to overthink or avoid the source. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 6.2 hours last night. Has had about 53 mg of caffeine today. Current mood: uneasy.\n\n[Self-introduction]\n\"I'm a 30-year-old administrative assistant. Life's been relatively steady lately. Today I feel uneasy, slept okay last night, and one cup of coffee so far.\""
+}

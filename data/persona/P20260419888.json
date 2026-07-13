@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419888",
+  "seed": 20260419888,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.35,
+    "worry_proneness": 7.39,
+    "interoceptive_awareness": 4.79,
+    "body_vigilance": 3.36,
+    "baseline_arousal": 3.98,
+    "state_anxiety_stai_s": 38,
+    "bf_openness": 7.1,
+    "bf_conscientiousness": 5.76,
+    "bf_extraversion": 6.76,
+    "bf_agreeableness": 6.01,
+    "bf_neuroticism": 6.18
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "clinical psychologist",
+    "sleep_hours": 6.3,
+    "caffeine_today_mg": 220.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419888. 30-year-old Male, working as clinical psychologist.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.3/10 (moderate); interoceptive awareness 4.8/10 (moderate).",
+    "demographics": "- Age: 30\n- Gender: Male\n- Education: Graduate\n- Occupation: clinical psychologist",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 7.1/10 (high)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 6.2/10 (moderate)",
+    "coping_&_worry_style": "Replays conversations and decisions often. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 6.3 hours last night. Has had about 220 mg of caffeine today. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 30 and I work as a clinical psychologist. Life's been relatively steady lately. Lately I've been feeling okay. I slept okay last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419888. 30-year-old Male, working as clinical psychologist.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.3/10 (moderate); interoceptive awareness 4.8/10 (moderate).\n\n[Demographics]\n- Age: 30\n- Gender: Male\n- Education: Graduate\n- Occupation: clinical psychologist\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 7.1/10 (high)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 6.2/10 (moderate)\n\n[Coping & Worry Style]\nReplays conversations and decisions often. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 6.3 hours last night. Has had about 220 mg of caffeine today. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 30 and I work as a clinical psychologist. Life's been relatively steady lately. Lately I've been feeling okay. I slept okay last night and had a couple of coffees.\""
+}

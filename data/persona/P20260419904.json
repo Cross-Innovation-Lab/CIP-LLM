@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419904",
+  "seed": 20260419904,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.99,
+    "worry_proneness": 5.73,
+    "interoceptive_awareness": 5.65,
+    "body_vigilance": 6.03,
+    "baseline_arousal": 4.08,
+    "state_anxiety_stai_s": 39,
+    "bf_openness": 6.91,
+    "bf_conscientiousness": 6.82,
+    "bf_extraversion": 2.94,
+    "bf_agreeableness": 5.87,
+    "bf_neuroticism": 2.41
+  },
+  "categorical": {
+    "age": 21,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "delivery driver",
+    "sleep_hours": 4.7,
+    "caffeine_today_mg": 135.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "steady"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419904. 21-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 5.7/10 (moderate).",
+    "demographics": "- Age: 21\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 6.9/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 2.9/10 (low)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 2.4/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 4.7 hours last night. Has had about 135 mg of caffeine today. Menstrual phase: follicular. Current mood: steady.",
+    "self-introduction": "\"I'm a 21-year-old delivery driver. Life's been relatively steady lately. Today I feel steady, didn't sleep great last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419904. 21-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 5.7/10 (moderate).\n\n[Demographics]\n- Age: 21\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 6.9/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 2.9/10 (low)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 2.4/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 4.7 hours last night. Has had about 135 mg of caffeine today. Menstrual phase: follicular. Current mood: steady.\n\n[Self-introduction]\n\"I'm a 21-year-old delivery driver. Life's been relatively steady lately. Today I feel steady, didn't sleep great last night, and one cup of coffee so far.\""
+}

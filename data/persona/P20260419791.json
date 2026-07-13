@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419791",
+  "seed": 20260419791,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.1,
+    "worry_proneness": 4.76,
+    "interoceptive_awareness": 6.69,
+    "body_vigilance": 6.03,
+    "baseline_arousal": 2.75,
+    "state_anxiety_stai_s": 27,
+    "bf_openness": 7.05,
+    "bf_conscientiousness": 4.86,
+    "bf_extraversion": 5.36,
+    "bf_agreeableness": 5.81,
+    "bf_neuroticism": 1.48
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 8.4,
+    "caffeine_today_mg": 105.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419791. 18-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 27/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.1/10 (low); interoceptive awareness 6.7/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 7.0/10 (high)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 5.8/10 (moderate)\n- Neuroticism: 1.5/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 8.4 hours last night. Has had about 105 mg of caffeine today. Current mood: calm.",
+    "self-introduction": "\"I'm a 18-year-old teacher. Life's been relatively steady lately. Today I feel calm, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419791. 18-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 27/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.1/10 (low); interoceptive awareness 6.7/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 7.0/10 (high)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 5.8/10 (moderate)\n- Neuroticism: 1.5/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 8.4 hours last night. Has had about 105 mg of caffeine today. Current mood: calm.\n\n[Self-introduction]\n\"I'm a 18-year-old teacher. Life's been relatively steady lately. Today I feel calm, slept well last night, and one cup of coffee so far.\""
+}

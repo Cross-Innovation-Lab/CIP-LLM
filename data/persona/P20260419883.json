@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419883",
+  "seed": 20260419883,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.37,
+    "worry_proneness": 6.46,
+    "interoceptive_awareness": 4.15,
+    "body_vigilance": 5.22,
+    "baseline_arousal": 3.03,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 4.63,
+    "bf_conscientiousness": 4.87,
+    "bf_extraversion": 3.98,
+    "bf_agreeableness": 3.8,
+    "bf_neuroticism": 5.67
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "food service worker",
+    "sleep_hours": 8.7,
+    "caffeine_today_mg": 15.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "breakup",
+      "relationship conflict"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419883. 24-year-old Male, working as food service worker.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 4.2/10 (moderate).",
+    "demographics": "- Age: 24\n- Gender: Male\n- Education: HighSchool\n- Occupation: food service worker",
+    "psychosocial_backdrop": "Recent stressors: breakup, relationship conflict. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.6/10 (moderate)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 4.0/10 (moderate)\n- Agreeableness: 3.8/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 8.7 hours last night. Has had about 15 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 24 and I work as a food service worker. I've been dealing with breakup, relationship conflict. Lately I've been feeling a bit tired. I slept well last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419883. 24-year-old Male, working as food service worker.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 4.2/10 (moderate).\n\n[Demographics]\n- Age: 24\n- Gender: Male\n- Education: HighSchool\n- Occupation: food service worker\n\n[Psychosocial Backdrop]\nRecent stressors: breakup, relationship conflict. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.6/10 (moderate)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 4.0/10 (moderate)\n- Agreeableness: 3.8/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 8.7 hours last night. Has had about 15 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 24 and I work as a food service worker. I've been dealing with breakup, relationship conflict. Lately I've been feeling a bit tired. I slept well last night and had no coffee yet.\""
+}

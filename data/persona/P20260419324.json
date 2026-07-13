@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419324",
+  "seed": 20260419324,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.91,
+    "worry_proneness": 5.64,
+    "interoceptive_awareness": 6.88,
+    "body_vigilance": 7.96,
+    "baseline_arousal": 3.23,
+    "state_anxiety_stai_s": 35,
+    "bf_openness": 2.39,
+    "bf_conscientiousness": 3.94,
+    "bf_extraversion": 2.82,
+    "bf_agreeableness": 4.46,
+    "bf_neuroticism": 6.0
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 8.3,
+    "caffeine_today_mg": 20.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419324. 24-year-old Male, working as administrative assistant.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 6.9/10 (moderate).",
+    "demographics": "- Age: 24\n- Gender: Male\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 2.4/10 (low)\n- Conscientiousness: 3.9/10 (moderate)\n- Extraversion: 2.8/10 (low)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 6.0/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 8.3 hours last night. Has had about 20 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 24 and I work as a administrative assistant. Life's been relatively steady lately. Lately I've been feeling focused. I slept well last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419324. 24-year-old Male, working as administrative assistant.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 6.9/10 (moderate).\n\n[Demographics]\n- Age: 24\n- Gender: Male\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 2.4/10 (low)\n- Conscientiousness: 3.9/10 (moderate)\n- Extraversion: 2.8/10 (low)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 6.0/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 8.3 hours last night. Has had about 20 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 24 and I work as a administrative assistant. Life's been relatively steady lately. Lately I've been feeling focused. I slept well last night and had no coffee yet.\""
+}

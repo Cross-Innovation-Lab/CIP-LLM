@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419850",
+  "seed": 20260419850,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.0,
+    "worry_proneness": 4.88,
+    "interoceptive_awareness": 5.79,
+    "body_vigilance": 6.77,
+    "baseline_arousal": 1.0,
+    "state_anxiety_stai_s": 32,
+    "bf_openness": 3.15,
+    "bf_conscientiousness": 6.86,
+    "bf_extraversion": 5.34,
+    "bf_agreeableness": 7.86,
+    "bf_neuroticism": 1.83
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 7.6,
+    "caffeine_today_mg": 132.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419850. 18-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 5.8/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 3.1/10 (low)\n- Conscientiousness: 6.9/10 (moderate)\n- Extraversion: 5.3/10 (moderate)\n- Agreeableness: 7.9/10 (high)\n- Neuroticism: 1.8/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 7.6 hours last night. Has had about 132 mg of caffeine today. Menstrual phase: luteal. Current mood: calm.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling calm. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419850. 18-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 5.8/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 3.1/10 (low)\n- Conscientiousness: 6.9/10 (moderate)\n- Extraversion: 5.3/10 (moderate)\n- Agreeableness: 7.9/10 (high)\n- Neuroticism: 1.8/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 7.6 hours last night. Has had about 132 mg of caffeine today. Menstrual phase: luteal. Current mood: calm.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling calm. I slept well last night and had one cup of coffee.\""
+}

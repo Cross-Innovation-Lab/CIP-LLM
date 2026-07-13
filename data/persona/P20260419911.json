@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419911",
+  "seed": 20260419911,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.38,
+    "worry_proneness": 4.07,
+    "interoceptive_awareness": 7.3,
+    "body_vigilance": 5.58,
+    "baseline_arousal": 3.88,
+    "state_anxiety_stai_s": 32,
+    "bf_openness": 7.47,
+    "bf_conscientiousness": 3.62,
+    "bf_extraversion": 6.17,
+    "bf_agreeableness": 6.86,
+    "bf_neuroticism": 6.13
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 6.6,
+    "caffeine_today_mg": 49.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419911. 30-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 7.3/10 (high).",
+    "demographics": "- Age: 30\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 7.5/10 (high)\n- Conscientiousness: 3.6/10 (moderate)\n- Extraversion: 6.2/10 (moderate)\n- Agreeableness: 6.9/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 6.6 hours last night. Has had about 49 mg of caffeine today. Menstrual phase: menstrual. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 30 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419911. 30-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 7.3/10 (high).\n\n[Demographics]\n- Age: 30\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 7.5/10 (high)\n- Conscientiousness: 3.6/10 (moderate)\n- Extraversion: 6.2/10 (moderate)\n- Agreeableness: 6.9/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 6.6 hours last night. Has had about 49 mg of caffeine today. Menstrual phase: menstrual. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 30 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+}

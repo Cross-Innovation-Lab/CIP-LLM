@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419092",
+  "seed": 20261529160,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.2,
+    "worry_proneness": 9.43,
+    "interoceptive_awareness": 6.87,
+    "body_vigilance": 3.75,
+    "baseline_arousal": 4.94,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 7.46,
+    "bf_conscientiousness": 6.06,
+    "bf_extraversion": 1.11,
+    "bf_agreeableness": 1.0,
+    "bf_neuroticism": 9.33
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "unemployed",
+    "sleep_hours": 7.2,
+    "caffeine_today_mg": 115.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "recent illness recovery",
+      "family member illness"
+    ],
+    "mood_word": "tense"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419092. 18-year-old Male, working as unemployed.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.2/10 (high); interoceptive awareness 6.9/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: HighSchool\n- Occupation: unemployed",
+    "psychosocial_backdrop": "Recent stressors: recent illness recovery, family member illness. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 7.5/10 (high)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 1.1/10 (low)\n- Agreeableness: 1.0/10 (low)\n- Neuroticism: 9.3/10 (high)",
+    "coping_&_worry_style": "Tends to worry about many things throughout the day. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I feel my heartbeat and breath without getting preoccupied by either.",
+    "current-day_state": "Slept 7.2 hours last night. Has had about 115 mg of caffeine today. Current mood: tense.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a unemployed. I've been dealing with recent illness recovery, family member illness. Lately I've been feeling tense. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419092. 18-year-old Male, working as unemployed.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.2/10 (high); interoceptive awareness 6.9/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: HighSchool\n- Occupation: unemployed\n\n[Psychosocial Backdrop]\nRecent stressors: recent illness recovery, family member illness. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 7.5/10 (high)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 1.1/10 (low)\n- Agreeableness: 1.0/10 (low)\n- Neuroticism: 9.3/10 (high)\n\n[Coping & Worry Style]\nTends to worry about many things throughout the day. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI feel my heartbeat and breath without getting preoccupied by either.\n\n[Current-Day State]\nSlept 7.2 hours last night. Has had about 115 mg of caffeine today. Current mood: tense.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a unemployed. I've been dealing with recent illness recovery, family member illness. Lately I've been feeling tense. I slept okay last night and had one cup of coffee.\""
+}

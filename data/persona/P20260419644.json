@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419644",
+  "seed": 20260419644,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.08,
+    "worry_proneness": 4.23,
+    "interoceptive_awareness": 6.66,
+    "body_vigilance": 3.7,
+    "baseline_arousal": 4.19,
+    "state_anxiety_stai_s": 48,
+    "bf_openness": 2.39,
+    "bf_conscientiousness": 5.6,
+    "bf_extraversion": 3.25,
+    "bf_agreeableness": 3.72,
+    "bf_neuroticism": 7.19
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 6.2,
+    "caffeine_today_mg": 96.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "loss of a pet",
+      "breakup"
+    ],
+    "mood_word": "tense"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419644. 28-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 48/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 6.7/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "Recent stressors: loss of a pet, breakup. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 2.4/10 (low)\n- Conscientiousness: 5.6/10 (moderate)\n- Extraversion: 3.2/10 (low)\n- Agreeableness: 3.7/10 (moderate)\n- Neuroticism: 7.2/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I feel my heartbeat and breath without getting preoccupied by either.",
+    "current-day_state": "Slept 6.2 hours last night. Has had about 96 mg of caffeine today. Current mood: tense.",
+    "self-introduction": "\"I'm a 28-year-old marketing coordinator. I've been dealing with loss of a pet, breakup. Today I feel tense, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419644. 28-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 48/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 6.7/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: loss of a pet, breakup. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 2.4/10 (low)\n- Conscientiousness: 5.6/10 (moderate)\n- Extraversion: 3.2/10 (low)\n- Agreeableness: 3.7/10 (moderate)\n- Neuroticism: 7.2/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI feel my heartbeat and breath without getting preoccupied by either.\n\n[Current-Day State]\nSlept 6.2 hours last night. Has had about 96 mg of caffeine today. Current mood: tense.\n\n[Self-introduction]\n\"I'm a 28-year-old marketing coordinator. I've been dealing with loss of a pet, breakup. Today I feel tense, slept okay last night, and one cup of coffee so far.\""
+}

@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419619",
+  "seed": 20260419619,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.86,
+    "worry_proneness": 7.17,
+    "interoceptive_awareness": 6.87,
+    "body_vigilance": 5.9,
+    "baseline_arousal": 5.21,
+    "state_anxiety_stai_s": 55,
+    "bf_openness": 6.32,
+    "bf_conscientiousness": 5.66,
+    "bf_extraversion": 3.3,
+    "bf_agreeableness": 3.02,
+    "bf_neuroticism": 5.62
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 8.7,
+    "caffeine_today_mg": 165.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "travel fatigue"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419619. 18-year-old Male, working as administrative assistant.\nState anxiety anchor (STAI-S): 55/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.9/10 (moderate); interoceptive awareness 6.9/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "Recent stressors: travel fatigue. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 6.3/10 (moderate)\n- Conscientiousness: 5.7/10 (moderate)\n- Extraversion: 3.3/10 (low)\n- Agreeableness: 3.0/10 (low)\n- Neuroticism: 5.6/10 (moderate)",
+    "coping_&_worry_style": "Replays conversations and decisions often. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 8.7 hours last night. Has had about 165 mg of caffeine today. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a administrative assistant. I've been dealing with travel fatigue. Lately I've been feeling okay. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419619. 18-year-old Male, working as administrative assistant.\nState anxiety anchor (STAI-S): 55/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.9/10 (moderate); interoceptive awareness 6.9/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nRecent stressors: travel fatigue. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 6.3/10 (moderate)\n- Conscientiousness: 5.7/10 (moderate)\n- Extraversion: 3.3/10 (low)\n- Agreeableness: 3.0/10 (low)\n- Neuroticism: 5.6/10 (moderate)\n\n[Coping & Worry Style]\nReplays conversations and decisions often. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 8.7 hours last night. Has had about 165 mg of caffeine today. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a administrative assistant. I've been dealing with travel fatigue. Lately I've been feeling okay. I slept well last night and had a couple of coffees.\""
+}

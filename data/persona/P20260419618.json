@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419618",
+  "seed": 20260419618,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.71,
+    "worry_proneness": 4.1,
+    "interoceptive_awareness": 4.89,
+    "body_vigilance": 4.69,
+    "baseline_arousal": 4.08,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 6.04,
+    "bf_conscientiousness": 3.46,
+    "bf_extraversion": 1.47,
+    "bf_agreeableness": 3.09,
+    "bf_neuroticism": 5.02
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 8.8,
+    "caffeine_today_mg": 102.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "moving to a new city"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419618. 18-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 4.9/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "Recent stressors: moving to a new city. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 6.0/10 (moderate)\n- Conscientiousness: 3.5/10 (low)\n- Extraversion: 1.5/10 (low)\n- Agreeableness: 3.1/10 (low)\n- Neuroticism: 5.0/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 8.8 hours last night. Has had about 102 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"I'm a 18-year-old postdoctoral researcher. I've been dealing with moving to a new city. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419618. 18-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 4.9/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nRecent stressors: moving to a new city. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 6.0/10 (moderate)\n- Conscientiousness: 3.5/10 (low)\n- Extraversion: 1.5/10 (low)\n- Agreeableness: 3.1/10 (low)\n- Neuroticism: 5.0/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 8.8 hours last night. Has had about 102 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 18-year-old postdoctoral researcher. I've been dealing with moving to a new city. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+}

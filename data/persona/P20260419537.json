@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419537",
+  "seed": 20260419537,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.78,
+    "worry_proneness": 5.53,
+    "interoceptive_awareness": 3.0,
+    "body_vigilance": 4.07,
+    "baseline_arousal": 5.54,
+    "state_anxiety_stai_s": 61,
+    "bf_openness": 2.59,
+    "bf_conscientiousness": 6.86,
+    "bf_extraversion": 3.01,
+    "bf_agreeableness": 5.95,
+    "bf_neuroticism": 5.72
+  },
+  "categorical": {
+    "age": 21,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 6.5,
+    "caffeine_today_mg": 44.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "heavy deadline at work",
+      "parenting stress"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419537. 21-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 61/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.8/10 (high); interoceptive awareness 3.0/10 (low).",
+    "demographics": "- Age: 21\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work, parenting stress. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 2.6/10 (low)\n- Conscientiousness: 6.9/10 (moderate)\n- Extraversion: 3.0/10 (low)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 6.5 hours last night. Has had about 44 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 21-year-old nurse. I've been dealing with heavy deadline at work, parenting stress. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419537. 21-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 61/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.8/10 (high); interoceptive awareness 3.0/10 (low).\n\n[Demographics]\n- Age: 21\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work, parenting stress. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 2.6/10 (low)\n- Conscientiousness: 6.9/10 (moderate)\n- Extraversion: 3.0/10 (low)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 6.5 hours last night. Has had about 44 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 21-year-old nurse. I've been dealing with heavy deadline at work, parenting stress. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+}

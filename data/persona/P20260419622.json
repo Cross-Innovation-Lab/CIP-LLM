@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419622",
+  "seed": 20260419622,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.16,
+    "worry_proneness": 4.5,
+    "interoceptive_awareness": 8.33,
+    "body_vigilance": 5.64,
+    "baseline_arousal": 1.0,
+    "state_anxiety_stai_s": 30,
+    "bf_openness": 7.37,
+    "bf_conscientiousness": 5.8,
+    "bf_extraversion": 5.92,
+    "bf_agreeableness": 5.58,
+    "bf_neuroticism": 4.69
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "freelancer",
+    "sleep_hours": 8.7,
+    "caffeine_today_mg": 11.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "job transition",
+      "exam stress"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419622. 18-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 8.3/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer",
+    "psychosocial_backdrop": "Recent stressors: job transition, exam stress. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 7.4/10 (high)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 4.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 8.7 hours last night. Has had about 11 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 18-year-old freelancer. I've been dealing with job transition, exam stress. Today I feel a bit tired, slept well last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419622. 18-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 8.3/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer\n\n[Psychosocial Backdrop]\nRecent stressors: job transition, exam stress. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 7.4/10 (high)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 4.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 8.7 hours last night. Has had about 11 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 18-year-old freelancer. I've been dealing with job transition, exam stress. Today I feel a bit tired, slept well last night, and no coffee yet so far.\""
+}

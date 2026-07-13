@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419252",
+  "seed": 20260419252,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.49,
+    "worry_proneness": 7.66,
+    "interoceptive_awareness": 5.2,
+    "body_vigilance": 5.92,
+    "baseline_arousal": 4.01,
+    "state_anxiety_stai_s": 39,
+    "bf_openness": 6.03,
+    "bf_conscientiousness": 5.21,
+    "bf_extraversion": 4.02,
+    "bf_agreeableness": 5.11,
+    "bf_neuroticism": 5.29
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 7.4,
+    "caffeine_today_mg": 192.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419252. 28-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 5.2/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.0/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 4.0/10 (moderate)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 5.3/10 (moderate)",
+    "coping_&_worry_style": "Replays conversations and decisions often. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "Body sensations bother me even when I can't quite pinpoint what they are.",
+    "current-day_state": "Slept 7.4 hours last night. Has had about 192 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 28 and I work as a postdoctoral researcher. I've been dealing with parenting stress. Lately I've been feeling a bit tired. I slept okay last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419252. 28-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 5.2/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.0/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 4.0/10 (moderate)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 5.3/10 (moderate)\n\n[Coping & Worry Style]\nReplays conversations and decisions often. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nBody sensations bother me even when I can't quite pinpoint what they are.\n\n[Current-Day State]\nSlept 7.4 hours last night. Has had about 192 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 28 and I work as a postdoctoral researcher. I've been dealing with parenting stress. Lately I've been feeling a bit tired. I slept okay last night and had a couple of coffees.\""
+}

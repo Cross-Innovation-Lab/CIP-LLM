@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419111",
+  "seed": 20261719091,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.16,
+    "worry_proneness": 3.96,
+    "interoceptive_awareness": 7.93,
+    "body_vigilance": 5.46,
+    "baseline_arousal": 3.32,
+    "state_anxiety_stai_s": 37,
+    "bf_openness": 4.95,
+    "bf_conscientiousness": 4.12,
+    "bf_extraversion": 6.23,
+    "bf_agreeableness": 8.81,
+    "bf_neuroticism": 5.58
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 7.1,
+    "caffeine_today_mg": 143.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419111. 30-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 7.9/10 (high).",
+    "demographics": "- Age: 30\n- Gender: Female\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.0/10 (moderate)\n- Conscientiousness: 4.1/10 (moderate)\n- Extraversion: 6.2/10 (moderate)\n- Agreeableness: 8.8/10 (high)\n- Neuroticism: 5.6/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 7.1 hours last night. Has had about 143 mg of caffeine today. Menstrual phase: luteal. Current mood: focused.",
+    "self-introduction": "\"I'm a 30-year-old physician. Life's been relatively steady lately. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419111. 30-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 7.9/10 (high).\n\n[Demographics]\n- Age: 30\n- Gender: Female\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.0/10 (moderate)\n- Conscientiousness: 4.1/10 (moderate)\n- Extraversion: 6.2/10 (moderate)\n- Agreeableness: 8.8/10 (high)\n- Neuroticism: 5.6/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 7.1 hours last night. Has had about 143 mg of caffeine today. Menstrual phase: luteal. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 30-year-old physician. Life's been relatively steady lately. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+}

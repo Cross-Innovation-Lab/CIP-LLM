@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419559",
+  "seed": 20260419559,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.48,
+    "worry_proneness": 4.07,
+    "interoceptive_awareness": 5.67,
+    "body_vigilance": 5.14,
+    "baseline_arousal": 3.79,
+    "state_anxiety_stai_s": 35,
+    "bf_openness": 1.6,
+    "bf_conscientiousness": 2.95,
+    "bf_extraversion": 4.97,
+    "bf_agreeableness": 4.51,
+    "bf_neuroticism": 6.29
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 6.3,
+    "caffeine_today_mg": 20.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "caring for an aging parent"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419559. 23-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.5/10 (low); interoceptive awareness 5.7/10 (moderate).",
+    "demographics": "- Age: 23\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "Recent stressors: caring for an aging parent. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 1.6/10 (low)\n- Conscientiousness: 3.0/10 (low)\n- Extraversion: 5.0/10 (moderate)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 6.3/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 6.3 hours last night. Has had about 20 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 23 and I work as a junior software engineer. I've been dealing with caring for an aging parent. Lately I've been feeling a bit tired. I slept okay last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419559. 23-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.5/10 (low); interoceptive awareness 5.7/10 (moderate).\n\n[Demographics]\n- Age: 23\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nRecent stressors: caring for an aging parent. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 1.6/10 (low)\n- Conscientiousness: 3.0/10 (low)\n- Extraversion: 5.0/10 (moderate)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 6.3/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 6.3 hours last night. Has had about 20 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 23 and I work as a junior software engineer. I've been dealing with caring for an aging parent. Lately I've been feeling a bit tired. I slept okay last night and had no coffee yet.\""
+}

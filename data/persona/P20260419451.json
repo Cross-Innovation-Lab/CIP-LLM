@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419451",
+  "seed": 20260419451,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.49,
+    "worry_proneness": 4.93,
+    "interoceptive_awareness": 7.55,
+    "body_vigilance": 7.36,
+    "baseline_arousal": 3.17,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 7.92,
+    "bf_conscientiousness": 4.53,
+    "bf_extraversion": 4.57,
+    "bf_agreeableness": 4.59,
+    "bf_neuroticism": 5.19
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "food service worker",
+    "sleep_hours": 9.1,
+    "caffeine_today_mg": 208.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419451. 18-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.5/10 (moderate); interoceptive awareness 7.5/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 7.9/10 (high)\n- Conscientiousness: 4.5/10 (moderate)\n- Extraversion: 4.6/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 5.2/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 9.1 hours last night. Has had about 208 mg of caffeine today. Menstrual phase: follicular. Current mood: neutral.",
+    "self-introduction": "\"I'm a 18-year-old food service worker. Life's been relatively steady lately. Today I feel neutral, slept well last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419451. 18-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.5/10 (moderate); interoceptive awareness 7.5/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 7.9/10 (high)\n- Conscientiousness: 4.5/10 (moderate)\n- Extraversion: 4.6/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 5.2/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 9.1 hours last night. Has had about 208 mg of caffeine today. Menstrual phase: follicular. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 18-year-old food service worker. Life's been relatively steady lately. Today I feel neutral, slept well last night, and a couple of coffees so far.\""
+}

@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419816",
+  "seed": 20260419816,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.1,
+    "worry_proneness": 3.52,
+    "interoceptive_awareness": 5.1,
+    "body_vigilance": 1.8,
+    "baseline_arousal": 3.37,
+    "state_anxiety_stai_s": 39,
+    "bf_openness": 4.05,
+    "bf_conscientiousness": 7.03,
+    "bf_extraversion": 6.54,
+    "bf_agreeableness": 6.09,
+    "bf_neuroticism": 1.61
+  },
+  "categorical": {
+    "age": 39,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 8.0,
+    "caffeine_today_mg": 58.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "content"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419816. 39-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 5.1/10 (moderate).",
+    "demographics": "- Age: 39\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 4.0/10 (moderate)\n- Conscientiousness: 7.0/10 (high)\n- Extraversion: 6.5/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 1.6/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 8.0 hours last night. Has had about 58 mg of caffeine today. Menstrual phase: follicular. Current mood: content.",
+    "self-introduction": "\"Hi, I'm 39 and I work as a postdoctoral researcher. Life's been relatively steady lately. Lately I've been feeling content. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419816. 39-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 5.1/10 (moderate).\n\n[Demographics]\n- Age: 39\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 4.0/10 (moderate)\n- Conscientiousness: 7.0/10 (high)\n- Extraversion: 6.5/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 1.6/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 8.0 hours last night. Has had about 58 mg of caffeine today. Menstrual phase: follicular. Current mood: content.\n\n[Self-introduction]\n\"Hi, I'm 39 and I work as a postdoctoral researcher. Life's been relatively steady lately. Lately I've been feeling content. I slept well last night and had one cup of coffee.\""
+}

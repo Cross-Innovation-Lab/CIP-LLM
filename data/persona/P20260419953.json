@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419953",
+  "seed": 20260419953,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.19,
+    "worry_proneness": 6.57,
+    "interoceptive_awareness": 5.22,
+    "body_vigilance": 2.46,
+    "baseline_arousal": 5.53,
+    "state_anxiety_stai_s": 55,
+    "bf_openness": 8.17,
+    "bf_conscientiousness": 6.57,
+    "bf_extraversion": 3.51,
+    "bf_agreeableness": 5.23,
+    "bf_neuroticism": 7.21
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "retail associate",
+    "sleep_hours": 7.8,
+    "caffeine_today_mg": 159.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "family member illness"
+    ],
+    "mood_word": "tense"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419953. 28-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 55/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.2/10 (moderate); interoceptive awareness 5.2/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate",
+    "psychosocial_backdrop": "Recent stressors: family member illness. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 8.2/10 (high)\n- Conscientiousness: 6.6/10 (moderate)\n- Extraversion: 3.5/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 7.2/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 7.8 hours last night. Has had about 159 mg of caffeine today. Current mood: tense.",
+    "self-introduction": "\"Hi, I'm 28 and I work as a retail associate. I've been dealing with family member illness. Lately I've been feeling tense. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419953. 28-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 55/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.2/10 (moderate); interoceptive awareness 5.2/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate\n\n[Psychosocial Backdrop]\nRecent stressors: family member illness. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 8.2/10 (high)\n- Conscientiousness: 6.6/10 (moderate)\n- Extraversion: 3.5/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 7.2/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 7.8 hours last night. Has had about 159 mg of caffeine today. Current mood: tense.\n\n[Self-introduction]\n\"Hi, I'm 28 and I work as a retail associate. I've been dealing with family member illness. Lately I've been feeling tense. I slept well last night and had a couple of coffees.\""
+}

@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419944",
+  "seed": 20260419944,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.35,
+    "worry_proneness": 4.47,
+    "interoceptive_awareness": 6.3,
+    "body_vigilance": 5.73,
+    "baseline_arousal": 3.49,
+    "state_anxiety_stai_s": 28,
+    "bf_openness": 5.12,
+    "bf_conscientiousness": 6.14,
+    "bf_extraversion": 6.11,
+    "bf_agreeableness": 6.28,
+    "bf_neuroticism": 4.81
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 7.9,
+    "caffeine_today_mg": 61.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [
+      "breakup"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419944. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 28/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.4/10 (low); interoceptive awareness 6.3/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: breakup. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 5.1/10 (moderate)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 7.9 hours last night. Has had about 61 mg of caffeine today. Menstrual phase: ovulatory. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 18-year-old project coordinator. I've been dealing with breakup. Today I feel a bit tired, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419944. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 28/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.4/10 (low); interoceptive awareness 6.3/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: breakup. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 5.1/10 (moderate)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 7.9 hours last night. Has had about 61 mg of caffeine today. Menstrual phase: ovulatory. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 18-year-old project coordinator. I've been dealing with breakup. Today I feel a bit tired, slept well last night, and one cup of coffee so far.\""
+}

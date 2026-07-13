@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419733",
+  "seed": 20260419733,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.64,
+    "worry_proneness": 5.61,
+    "interoceptive_awareness": 5.49,
+    "body_vigilance": 5.63,
+    "baseline_arousal": 4.4,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 6.14,
+    "bf_conscientiousness": 5.75,
+    "bf_extraversion": 5.21,
+    "bf_agreeableness": 4.28,
+    "bf_neuroticism": 2.9
+  },
+  "categorical": {
+    "age": 27,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 8.7,
+    "caffeine_today_mg": 263.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "loss of a pet"
+    ],
+    "mood_word": "content"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419733. 27-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.6/10 (moderate); interoceptive awareness 5.5/10 (moderate).",
+    "demographics": "- Age: 27\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "Recent stressors: loss of a pet. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 6.1/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 4.3/10 (moderate)\n- Neuroticism: 2.9/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "When something feels off, I get tense even if it's vague.",
+    "current-day_state": "Slept 8.7 hours last night. Has had about 263 mg of caffeine today. Current mood: content.",
+    "self-introduction": "\"Hi, I'm 27 and I work as a university lecturer. I've been dealing with loss of a pet. Lately I've been feeling content. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419733. 27-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.6/10 (moderate); interoceptive awareness 5.5/10 (moderate).\n\n[Demographics]\n- Age: 27\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nRecent stressors: loss of a pet. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 6.1/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 4.3/10 (moderate)\n- Neuroticism: 2.9/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nWhen something feels off, I get tense even if it's vague.\n\n[Current-Day State]\nSlept 8.7 hours last night. Has had about 263 mg of caffeine today. Current mood: content.\n\n[Self-introduction]\n\"Hi, I'm 27 and I work as a university lecturer. I've been dealing with loss of a pet. Lately I've been feeling content. I slept well last night and had a couple of coffees.\""
+}

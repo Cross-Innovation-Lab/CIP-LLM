@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419481",
+  "seed": 20260419481,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.92,
+    "worry_proneness": 2.54,
+    "interoceptive_awareness": 4.42,
+    "body_vigilance": 3.35,
+    "baseline_arousal": 1.78,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 4.71,
+    "bf_conscientiousness": 3.65,
+    "bf_extraversion": 3.41,
+    "bf_agreeableness": 5.39,
+    "bf_neuroticism": 5.11
+  },
+  "categorical": {
+    "age": 39,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "graduate student",
+    "sleep_hours": 8.6,
+    "caffeine_today_mg": 196.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419481. 39-year-old Female, working as graduate student.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 4.4/10 (moderate).",
+    "demographics": "- Age: 39\n- Gender: Female\n- Education: Bachelor\n- Occupation: graduate student",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.7/10 (moderate)\n- Conscientiousness: 3.6/10 (moderate)\n- Extraversion: 3.4/10 (low)\n- Agreeableness: 5.4/10 (moderate)\n- Neuroticism: 5.1/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 8.6 hours last night. Has had about 196 mg of caffeine today. Menstrual phase: luteal. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 39 and I work as a graduate student. Life's been relatively steady lately. Lately I've been feeling neutral. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419481. 39-year-old Female, working as graduate student.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 4.4/10 (moderate).\n\n[Demographics]\n- Age: 39\n- Gender: Female\n- Education: Bachelor\n- Occupation: graduate student\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.7/10 (moderate)\n- Conscientiousness: 3.6/10 (moderate)\n- Extraversion: 3.4/10 (low)\n- Agreeableness: 5.4/10 (moderate)\n- Neuroticism: 5.1/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 8.6 hours last night. Has had about 196 mg of caffeine today. Menstrual phase: luteal. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 39 and I work as a graduate student. Life's been relatively steady lately. Lately I've been feeling neutral. I slept well last night and had a couple of coffees.\""
+}

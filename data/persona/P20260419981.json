@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419981",
+  "seed": 20260419981,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.86,
+    "worry_proneness": 2.89,
+    "interoceptive_awareness": 4.62,
+    "body_vigilance": 3.92,
+    "baseline_arousal": 4.24,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 4.29,
+    "bf_conscientiousness": 1.96,
+    "bf_extraversion": 4.23,
+    "bf_agreeableness": 4.43,
+    "bf_neuroticism": 5.55
+  },
+  "categorical": {
+    "age": 20,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 7.4,
+    "caffeine_today_mg": 158.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419981. 20-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 4.6/10 (moderate).",
+    "demographics": "- Age: 20\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 4.3/10 (moderate)\n- Conscientiousness: 2.0/10 (low)\n- Extraversion: 4.2/10 (moderate)\n- Agreeableness: 4.4/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 7.4 hours last night. Has had about 158 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 20 and I work as a administrative assistant. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419981. 20-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 4.6/10 (moderate).\n\n[Demographics]\n- Age: 20\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 4.3/10 (moderate)\n- Conscientiousness: 2.0/10 (low)\n- Extraversion: 4.2/10 (moderate)\n- Agreeableness: 4.4/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 7.4 hours last night. Has had about 158 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 20 and I work as a administrative assistant. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had a couple of coffees.\""
+}

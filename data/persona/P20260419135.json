@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419135",
+  "seed": 20261959083,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.46,
+    "worry_proneness": 4.5,
+    "interoceptive_awareness": 7.94,
+    "body_vigilance": 10.0,
+    "baseline_arousal": 2.94,
+    "state_anxiety_stai_s": 36,
+    "bf_openness": 6.98,
+    "bf_conscientiousness": 5.44,
+    "bf_extraversion": 10.0,
+    "bf_agreeableness": 3.97,
+    "bf_neuroticism": 1.83
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "clinical psychologist",
+    "sleep_hours": 6.7,
+    "caffeine_today_mg": 203.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "steady"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419135. 23-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (low); interoceptive awareness 7.9/10 (high).",
+    "demographics": "- Age: 23\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 7.0/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 10.0/10 (high)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 1.8/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 6.7 hours last night. Has had about 203 mg of caffeine today. Menstrual phase: luteal. Current mood: steady.",
+    "self-introduction": "\"I'm a 23-year-old clinical psychologist. Life's been relatively steady lately. Today I feel steady, slept okay last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419135. 23-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (low); interoceptive awareness 7.9/10 (high).\n\n[Demographics]\n- Age: 23\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 7.0/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 10.0/10 (high)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 1.8/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 6.7 hours last night. Has had about 203 mg of caffeine today. Menstrual phase: luteal. Current mood: steady.\n\n[Self-introduction]\n\"I'm a 23-year-old clinical psychologist. Life's been relatively steady lately. Today I feel steady, slept okay last night, and a couple of coffees so far.\""
+}

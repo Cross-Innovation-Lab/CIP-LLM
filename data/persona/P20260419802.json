@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419802",
+  "seed": 20260419802,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.61,
+    "worry_proneness": 2.45,
+    "interoceptive_awareness": 5.47,
+    "body_vigilance": 3.44,
+    "baseline_arousal": 2.98,
+    "state_anxiety_stai_s": 32,
+    "bf_openness": 4.78,
+    "bf_conscientiousness": 5.21,
+    "bf_extraversion": 4.77,
+    "bf_agreeableness": 5.73,
+    "bf_neuroticism": 3.38
+  },
+  "categorical": {
+    "age": 27,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 6.9,
+    "caffeine_today_mg": 26.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "steady"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419802. 27-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.6/10 (low); interoceptive awareness 5.5/10 (moderate).",
+    "demographics": "- Age: 27\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 4.8/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 3.4/10 (low)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 6.9 hours last night. Has had about 26 mg of caffeine today. Current mood: steady.",
+    "self-introduction": "\"I'm a 27-year-old junior software engineer. Life's been relatively steady lately. Today I feel steady, slept okay last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419802. 27-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.6/10 (low); interoceptive awareness 5.5/10 (moderate).\n\n[Demographics]\n- Age: 27\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 4.8/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 3.4/10 (low)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 6.9 hours last night. Has had about 26 mg of caffeine today. Current mood: steady.\n\n[Self-introduction]\n\"I'm a 27-year-old junior software engineer. Life's been relatively steady lately. Today I feel steady, slept okay last night, and no coffee yet so far.\""
+}

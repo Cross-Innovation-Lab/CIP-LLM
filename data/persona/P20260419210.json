@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419210",
+  "seed": 20260419210,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.84,
+    "worry_proneness": 5.13,
+    "interoceptive_awareness": 3.5,
+    "body_vigilance": 2.42,
+    "baseline_arousal": 3.07,
+    "state_anxiety_stai_s": 36,
+    "bf_openness": 3.04,
+    "bf_conscientiousness": 7.14,
+    "bf_extraversion": 4.45,
+    "bf_agreeableness": 5.04,
+    "bf_neuroticism": 5.16
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 7.5,
+    "caffeine_today_mg": 15.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [
+      "family member illness"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419210. 24-year-old Female, working as call center agent.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 3.5/10 (moderate).",
+    "demographics": "- Age: 24\n- Gender: Female\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "Recent stressors: family member illness. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 3.0/10 (low)\n- Conscientiousness: 7.1/10 (high)\n- Extraversion: 4.5/10 (moderate)\n- Agreeableness: 5.0/10 (moderate)\n- Neuroticism: 5.2/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 7.5 hours last night. Has had about 15 mg of caffeine today. Menstrual phase: menstrual. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 24 and I work as a call center agent. I've been dealing with family member illness. Lately I've been feeling a bit tired. I slept well last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419210. 24-year-old Female, working as call center agent.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 3.5/10 (moderate).\n\n[Demographics]\n- Age: 24\n- Gender: Female\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nRecent stressors: family member illness. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 3.0/10 (low)\n- Conscientiousness: 7.1/10 (high)\n- Extraversion: 4.5/10 (moderate)\n- Agreeableness: 5.0/10 (moderate)\n- Neuroticism: 5.2/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 7.5 hours last night. Has had about 15 mg of caffeine today. Menstrual phase: menstrual. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 24 and I work as a call center agent. I've been dealing with family member illness. Lately I've been feeling a bit tired. I slept well last night and had no coffee yet.\""
+}

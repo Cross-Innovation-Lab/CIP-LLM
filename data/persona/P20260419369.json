@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419369",
+  "seed": 20260419369,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.53,
+    "worry_proneness": 3.59,
+    "interoceptive_awareness": 4.51,
+    "body_vigilance": 4.4,
+    "baseline_arousal": 4.18,
+    "state_anxiety_stai_s": 49,
+    "bf_openness": 5.37,
+    "bf_conscientiousness": 4.63,
+    "bf_extraversion": 5.16,
+    "bf_agreeableness": 5.2,
+    "bf_neuroticism": 5.38
+  },
+  "categorical": {
+    "age": 22,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 6.4,
+    "caffeine_today_mg": 146.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419369. 22-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 49/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.5/10 (moderate); interoceptive awareness 4.5/10 (moderate).",
+    "demographics": "- Age: 22\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.4/10 (moderate)\n- Conscientiousness: 4.6/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 5.4/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 6.4 hours last night. Has had about 146 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 22 and I work as a junior software engineer. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419369. 22-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 49/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.5/10 (moderate); interoceptive awareness 4.5/10 (moderate).\n\n[Demographics]\n- Age: 22\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.4/10 (moderate)\n- Conscientiousness: 4.6/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 5.4/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 6.4 hours last night. Has had about 146 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 22 and I work as a junior software engineer. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+}

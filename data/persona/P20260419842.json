@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419842",
+  "seed": 20260419842,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.75,
+    "worry_proneness": 6.3,
+    "interoceptive_awareness": 4.95,
+    "body_vigilance": 1.23,
+    "baseline_arousal": 5.76,
+    "state_anxiety_stai_s": 52,
+    "bf_openness": 4.74,
+    "bf_conscientiousness": 5.27,
+    "bf_extraversion": 3.36,
+    "bf_agreeableness": 3.8,
+    "bf_neuroticism": 7.89
+  },
+  "categorical": {
+    "age": 37,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "data scientist",
+    "sleep_hours": 5.9,
+    "caffeine_today_mg": 279.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "on edge"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419842. 37-year-old Male, working as data scientist.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.8/10 (moderate); interoceptive awareness 5.0/10 (moderate).",
+    "demographics": "- Age: 37\n- Gender: Male\n- Education: Graduate\n- Occupation: data scientist",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.7/10 (moderate)\n- Conscientiousness: 5.3/10 (moderate)\n- Extraversion: 3.4/10 (low)\n- Agreeableness: 3.8/10 (moderate)\n- Neuroticism: 7.9/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 5.9 hours last night. Has had about 279 mg of caffeine today. Current mood: on edge.",
+    "self-introduction": "\"Hi, I'm 37 and I work as a data scientist. Life's been relatively steady lately. Lately I've been feeling on edge. I didn't sleep great last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419842. 37-year-old Male, working as data scientist.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.8/10 (moderate); interoceptive awareness 5.0/10 (moderate).\n\n[Demographics]\n- Age: 37\n- Gender: Male\n- Education: Graduate\n- Occupation: data scientist\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.7/10 (moderate)\n- Conscientiousness: 5.3/10 (moderate)\n- Extraversion: 3.4/10 (low)\n- Agreeableness: 3.8/10 (moderate)\n- Neuroticism: 7.9/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 5.9 hours last night. Has had about 279 mg of caffeine today. Current mood: on edge.\n\n[Self-introduction]\n\"Hi, I'm 37 and I work as a data scientist. Life's been relatively steady lately. Lately I've been feeling on edge. I didn't sleep great last night and had a couple of coffees.\""
+}

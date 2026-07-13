@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419790",
+  "seed": 20260419790,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.84,
+    "worry_proneness": 3.66,
+    "interoceptive_awareness": 5.15,
+    "body_vigilance": 5.66,
+    "baseline_arousal": 3.81,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 5.8,
+    "bf_conscientiousness": 5.13,
+    "bf_extraversion": 8.0,
+    "bf_agreeableness": 5.59,
+    "bf_neuroticism": 3.87
+  },
+  "categorical": {
+    "age": 33,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 8.3,
+    "caffeine_today_mg": 61.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419790. 33-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.8/10 (moderate); interoceptive awareness 5.2/10 (moderate).",
+    "demographics": "- Age: 33\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.8/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 8.0/10 (high)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 3.9/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I worry about physical symptoms more than I understand them.",
+    "current-day_state": "Slept 8.3 hours last night. Has had about 61 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"I'm a 33-year-old project coordinator. I've been dealing with parenting stress. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419790. 33-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.8/10 (moderate); interoceptive awareness 5.2/10 (moderate).\n\n[Demographics]\n- Age: 33\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.8/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 8.0/10 (high)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 3.9/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI worry about physical symptoms more than I understand them.\n\n[Current-Day State]\nSlept 8.3 hours last night. Has had about 61 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 33-year-old project coordinator. I've been dealing with parenting stress. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+}

@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419556",
+  "seed": 20260419556,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.51,
+    "worry_proneness": 4.37,
+    "interoceptive_awareness": 3.05,
+    "body_vigilance": 1.0,
+    "baseline_arousal": 4.59,
+    "state_anxiety_stai_s": 49,
+    "bf_openness": 4.63,
+    "bf_conscientiousness": 4.96,
+    "bf_extraversion": 6.11,
+    "bf_agreeableness": 4.59,
+    "bf_neuroticism": 4.36
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 5.2,
+    "caffeine_today_mg": 39.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [
+      "heavy deadline at work"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419556. 26-year-old Female, working as university lecturer.\nState anxiety anchor (STAI-S): 49/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 3.0/10 (low).",
+    "demographics": "- Age: 26\n- Gender: Female\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 4.6/10 (moderate)\n- Conscientiousness: 5.0/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 4.4/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 5.2 hours last night. Has had about 39 mg of caffeine today. Menstrual phase: ovulatory. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 26 and I work as a university lecturer. I've been dealing with heavy deadline at work. Lately I've been feeling okay. I didn't sleep great last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419556. 26-year-old Female, working as university lecturer.\nState anxiety anchor (STAI-S): 49/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 3.0/10 (low).\n\n[Demographics]\n- Age: 26\n- Gender: Female\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 4.6/10 (moderate)\n- Conscientiousness: 5.0/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 4.4/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 5.2 hours last night. Has had about 39 mg of caffeine today. Menstrual phase: ovulatory. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 26 and I work as a university lecturer. I've been dealing with heavy deadline at work. Lately I've been feeling okay. I didn't sleep great last night and had no coffee yet.\""
+}

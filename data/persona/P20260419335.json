@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419335",
+  "seed": 20260419335,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.72,
+    "worry_proneness": 6.37,
+    "interoceptive_awareness": 5.84,
+    "body_vigilance": 3.9,
+    "baseline_arousal": 4.21,
+    "state_anxiety_stai_s": 47,
+    "bf_openness": 6.33,
+    "bf_conscientiousness": 7.04,
+    "bf_extraversion": 7.11,
+    "bf_agreeableness": 6.13,
+    "bf_neuroticism": 3.98
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "clinical psychologist",
+    "sleep_hours": 6.1,
+    "caffeine_today_mg": 56.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [
+      "heavy deadline at work",
+      "travel fatigue"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419335. 26-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.7/10 (moderate); interoceptive awareness 5.8/10 (moderate).",
+    "demographics": "- Age: 26\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work, travel fatigue. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.3/10 (moderate)\n- Conscientiousness: 7.0/10 (high)\n- Extraversion: 7.1/10 (high)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 4.0/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 6.1 hours last night. Has had about 56 mg of caffeine today. Menstrual phase: ovulatory. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 26-year-old clinical psychologist. I've been dealing with heavy deadline at work, travel fatigue. Today I feel a bit tired, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419335. 26-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.7/10 (moderate); interoceptive awareness 5.8/10 (moderate).\n\n[Demographics]\n- Age: 26\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work, travel fatigue. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.3/10 (moderate)\n- Conscientiousness: 7.0/10 (high)\n- Extraversion: 7.1/10 (high)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 4.0/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 6.1 hours last night. Has had about 56 mg of caffeine today. Menstrual phase: ovulatory. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 26-year-old clinical psychologist. I've been dealing with heavy deadline at work, travel fatigue. Today I feel a bit tired, slept okay last night, and one cup of coffee so far.\""
+}

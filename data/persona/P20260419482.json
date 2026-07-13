@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419482",
+  "seed": 20260419482,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.32,
+    "worry_proneness": 1.9,
+    "interoceptive_awareness": 6.01,
+    "body_vigilance": 3.19,
+    "baseline_arousal": 3.95,
+    "state_anxiety_stai_s": 43,
+    "bf_openness": 5.83,
+    "bf_conscientiousness": 8.03,
+    "bf_extraversion": 4.75,
+    "bf_agreeableness": 5.12,
+    "bf_neuroticism": 2.89
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 8.4,
+    "caffeine_today_mg": 29.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419482. 30-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.3/10 (low); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 30\n- Gender: Male\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 5.8/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 2.9/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 8.4 hours last night. Has had about 29 mg of caffeine today. Current mood: relaxed.",
+    "self-introduction": "\"Hi, I'm 30 and I work as a physician. Life's been relatively steady lately. Lately I've been feeling relaxed. I slept well last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419482. 30-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.3/10 (low); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 30\n- Gender: Male\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 5.8/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 2.9/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 8.4 hours last night. Has had about 29 mg of caffeine today. Current mood: relaxed.\n\n[Self-introduction]\n\"Hi, I'm 30 and I work as a physician. Life's been relatively steady lately. Lately I've been feeling relaxed. I slept well last night and had no coffee yet.\""
+}

@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419170",
+  "seed": 20262309080,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.27,
+    "worry_proneness": 8.65,
+    "interoceptive_awareness": 7.28,
+    "body_vigilance": 7.64,
+    "baseline_arousal": 3.9,
+    "state_anxiety_stai_s": 50,
+    "bf_openness": 5.95,
+    "bf_conscientiousness": 4.27,
+    "bf_extraversion": 7.64,
+    "bf_agreeableness": 5.75,
+    "bf_neuroticism": 6.24
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 5.1,
+    "caffeine_today_mg": 31.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "financial pressure"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419170. 26-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 50/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.3/10 (moderate); interoceptive awareness 7.3/10 (high).",
+    "demographics": "- Age: 26\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: financial pressure. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.0/10 (moderate)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 7.6/10 (high)\n- Agreeableness: 5.8/10 (moderate)\n- Neuroticism: 6.2/10 (moderate)",
+    "coping_&_worry_style": "Tends to worry about many things throughout the day. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 5.1 hours last night. Has had about 31 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 26 and I work as a project coordinator. I've been dealing with financial pressure. Lately I've been feeling neutral. I didn't sleep great last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419170. 26-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 50/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.3/10 (moderate); interoceptive awareness 7.3/10 (high).\n\n[Demographics]\n- Age: 26\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: financial pressure. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.0/10 (moderate)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 7.6/10 (high)\n- Agreeableness: 5.8/10 (moderate)\n- Neuroticism: 6.2/10 (moderate)\n\n[Coping & Worry Style]\nTends to worry about many things throughout the day. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 5.1 hours last night. Has had about 31 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 26 and I work as a project coordinator. I've been dealing with financial pressure. Lately I've been feeling neutral. I didn't sleep great last night and had no coffee yet.\""
+}

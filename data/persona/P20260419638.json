@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419638",
+  "seed": 20260419638,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.32,
+    "worry_proneness": 8.13,
+    "interoceptive_awareness": 5.39,
+    "body_vigilance": 3.18,
+    "baseline_arousal": 5.99,
+    "state_anxiety_stai_s": 55,
+    "bf_openness": 7.87,
+    "bf_conscientiousness": 7.72,
+    "bf_extraversion": 6.26,
+    "bf_agreeableness": 8.57,
+    "bf_neuroticism": 6.6
+  },
+  "categorical": {
+    "age": 32,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "clinical psychologist",
+    "sleep_hours": 7.7,
+    "caffeine_today_mg": 52.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419638. 32-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 55/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.3/10 (moderate); interoceptive awareness 5.4/10 (moderate).",
+    "demographics": "- Age: 32\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 7.9/10 (high)\n- Conscientiousness: 7.7/10 (high)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 8.6/10 (high)\n- Neuroticism: 6.6/10 (moderate)",
+    "coping_&_worry_style": "Replays conversations and decisions often. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 7.7 hours last night. Has had about 52 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 32-year-old clinical psychologist. Life's been relatively steady lately. Today I feel focused, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419638. 32-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 55/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.3/10 (moderate); interoceptive awareness 5.4/10 (moderate).\n\n[Demographics]\n- Age: 32\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 7.9/10 (high)\n- Conscientiousness: 7.7/10 (high)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 8.6/10 (high)\n- Neuroticism: 6.6/10 (moderate)\n\n[Coping & Worry Style]\nReplays conversations and decisions often. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 7.7 hours last night. Has had about 52 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 32-year-old clinical psychologist. Life's been relatively steady lately. Today I feel focused, slept well last night, and one cup of coffee so far.\""
+}

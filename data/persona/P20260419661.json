@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419661",
+  "seed": 20260419661,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.87,
+    "worry_proneness": 4.8,
+    "interoceptive_awareness": 4.77,
+    "body_vigilance": 6.58,
+    "baseline_arousal": 2.44,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 2.64,
+    "bf_conscientiousness": 4.7,
+    "bf_extraversion": 6.95,
+    "bf_agreeableness": 3.67,
+    "bf_neuroticism": 3.69
+  },
+  "categorical": {
+    "age": 27,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 6.6,
+    "caffeine_today_mg": 41.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419661. 27-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 4.8/10 (moderate).",
+    "demographics": "- Age: 27\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 2.6/10 (low)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 7.0/10 (moderate)\n- Agreeableness: 3.7/10 (moderate)\n- Neuroticism: 3.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "When something feels off, I get tense even if it's vague.",
+    "current-day_state": "Slept 6.6 hours last night. Has had about 41 mg of caffeine today. Menstrual phase: luteal. Current mood: focused.",
+    "self-introduction": "\"I'm a 27-year-old marketing coordinator. Life's been relatively steady lately. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419661. 27-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 4.8/10 (moderate).\n\n[Demographics]\n- Age: 27\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 2.6/10 (low)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 7.0/10 (moderate)\n- Agreeableness: 3.7/10 (moderate)\n- Neuroticism: 3.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nWhen something feels off, I get tense even if it's vague.\n\n[Current-Day State]\nSlept 6.6 hours last night. Has had about 41 mg of caffeine today. Menstrual phase: luteal. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 27-year-old marketing coordinator. Life's been relatively steady lately. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+}

@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419922",
+  "seed": 20260419922,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.0,
+    "worry_proneness": 3.97,
+    "interoceptive_awareness": 6.5,
+    "body_vigilance": 6.31,
+    "baseline_arousal": 3.6,
+    "state_anxiety_stai_s": 33,
+    "bf_openness": 7.3,
+    "bf_conscientiousness": 2.7,
+    "bf_extraversion": 6.68,
+    "bf_agreeableness": 4.56,
+    "bf_neuroticism": 6.24
+  },
+  "categorical": {
+    "age": 37,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "food service worker",
+    "sleep_hours": 6.6,
+    "caffeine_today_mg": 173.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "job transition",
+      "heavy deadline at work"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419922. 37-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 33/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 6.5/10 (moderate).",
+    "demographics": "- Age: 37\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker",
+    "psychosocial_backdrop": "Recent stressors: job transition, heavy deadline at work. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 7.3/10 (high)\n- Conscientiousness: 2.7/10 (low)\n- Extraversion: 6.7/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 6.2/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 6.6 hours last night. Has had about 173 mg of caffeine today. Current mood: okay.",
+    "self-introduction": "\"I'm a 37-year-old food service worker. I've been dealing with job transition, heavy deadline at work. Today I feel okay, slept okay last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419922. 37-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 33/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 6.5/10 (moderate).\n\n[Demographics]\n- Age: 37\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker\n\n[Psychosocial Backdrop]\nRecent stressors: job transition, heavy deadline at work. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 7.3/10 (high)\n- Conscientiousness: 2.7/10 (low)\n- Extraversion: 6.7/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 6.2/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 6.6 hours last night. Has had about 173 mg of caffeine today. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 37-year-old food service worker. I've been dealing with job transition, heavy deadline at work. Today I feel okay, slept okay last night, and a couple of coffees so far.\""
+}

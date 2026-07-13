@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419863",
+  "seed": 20260419863,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.69,
+    "worry_proneness": 5.42,
+    "interoceptive_awareness": 6.26,
+    "body_vigilance": 5.36,
+    "baseline_arousal": 4.83,
+    "state_anxiety_stai_s": 36,
+    "bf_openness": 5.79,
+    "bf_conscientiousness": 5.79,
+    "bf_extraversion": 4.83,
+    "bf_agreeableness": 5.71,
+    "bf_neuroticism": 4.41
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "retail associate",
+    "sleep_hours": 6.5,
+    "caffeine_today_mg": 122.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "relationship conflict"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419863. 18-year-old Male, working as retail associate.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.7/10 (low); interoceptive awareness 6.3/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: HighSchool\n- Occupation: retail associate",
+    "psychosocial_backdrop": "Recent stressors: relationship conflict. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 5.8/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 4.4/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 6.5 hours last night. Has had about 122 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a retail associate. I've been dealing with relationship conflict. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419863. 18-year-old Male, working as retail associate.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.7/10 (low); interoceptive awareness 6.3/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: HighSchool\n- Occupation: retail associate\n\n[Psychosocial Backdrop]\nRecent stressors: relationship conflict. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 5.8/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 4.4/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 6.5 hours last night. Has had about 122 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a retail associate. I've been dealing with relationship conflict. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+}

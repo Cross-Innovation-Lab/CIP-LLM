@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419979",
+  "seed": 20260419979,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.69,
+    "worry_proneness": 2.42,
+    "interoceptive_awareness": 3.1,
+    "body_vigilance": 2.53,
+    "baseline_arousal": 3.01,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 2.53,
+    "bf_conscientiousness": 9.0,
+    "bf_extraversion": 3.2,
+    "bf_agreeableness": 6.02,
+    "bf_neuroticism": 2.95
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 8.0,
+    "caffeine_today_mg": 30.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419979. 18-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.7/10 (low); interoceptive awareness 3.1/10 (low).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 2.5/10 (low)\n- Conscientiousness: 9.0/10 (high)\n- Extraversion: 3.2/10 (low)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 3.0/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 8.0 hours last night. Has had about 30 mg of caffeine today. Current mood: calm.",
+    "self-introduction": "\"I'm a 18-year-old nurse. Life's been relatively steady lately. Today I feel calm, slept well last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419979. 18-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.7/10 (low); interoceptive awareness 3.1/10 (low).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 2.5/10 (low)\n- Conscientiousness: 9.0/10 (high)\n- Extraversion: 3.2/10 (low)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 3.0/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 8.0 hours last night. Has had about 30 mg of caffeine today. Current mood: calm.\n\n[Self-introduction]\n\"I'm a 18-year-old nurse. Life's been relatively steady lately. Today I feel calm, slept well last night, and no coffee yet so far.\""
+}

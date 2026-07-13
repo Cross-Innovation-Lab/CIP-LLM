@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419366",
+  "seed": 20260419366,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.83,
+    "worry_proneness": 4.35,
+    "interoceptive_awareness": 4.2,
+    "body_vigilance": 1.59,
+    "baseline_arousal": 5.54,
+    "state_anxiety_stai_s": 51,
+    "bf_openness": 4.07,
+    "bf_conscientiousness": 8.82,
+    "bf_extraversion": 6.53,
+    "bf_agreeableness": 3.33,
+    "bf_neuroticism": 7.15
+  },
+  "categorical": {
+    "age": 36,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 7.5,
+    "caffeine_today_mg": 74.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "heavy deadline at work"
+    ],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419366. 36-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 51/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.2/10 (moderate).",
+    "demographics": "- Age: 36\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 4.1/10 (moderate)\n- Conscientiousness: 8.8/10 (high)\n- Extraversion: 6.5/10 (moderate)\n- Agreeableness: 3.3/10 (low)\n- Neuroticism: 7.2/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action. Does not track body sensations closely.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 7.5 hours last night. Has had about 74 mg of caffeine today. Current mood: worn out.",
+    "self-introduction": "\"I'm a 36-year-old teacher. I've been dealing with heavy deadline at work. Today I feel worn out, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419366. 36-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 51/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.2/10 (moderate).\n\n[Demographics]\n- Age: 36\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 4.1/10 (moderate)\n- Conscientiousness: 8.8/10 (high)\n- Extraversion: 6.5/10 (moderate)\n- Agreeableness: 3.3/10 (low)\n- Neuroticism: 7.2/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 7.5 hours last night. Has had about 74 mg of caffeine today. Current mood: worn out.\n\n[Self-introduction]\n\"I'm a 36-year-old teacher. I've been dealing with heavy deadline at work. Today I feel worn out, slept well last night, and one cup of coffee so far.\""
+}

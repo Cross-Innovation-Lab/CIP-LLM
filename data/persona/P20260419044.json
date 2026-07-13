@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419044",
+  "seed": 20260419044,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.54,
+    "worry_proneness": 5.4,
+    "interoceptive_awareness": 4.86,
+    "body_vigilance": 5.44,
+    "baseline_arousal": 4.07,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 8.31,
+    "bf_conscientiousness": 6.49,
+    "bf_extraversion": 5.74,
+    "bf_agreeableness": 9.02,
+    "bf_neuroticism": 6.07
+  },
+  "categorical": {
+    "age": 22,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "graduate student",
+    "sleep_hours": 4.3,
+    "caffeine_today_mg": 37.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "exam stress",
+      "relationship conflict"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419044. 22-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 4.9/10 (moderate).",
+    "demographics": "- Age: 22\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student",
+    "psychosocial_backdrop": "Recent stressors: exam stress, relationship conflict. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 8.3/10 (high)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 5.7/10 (moderate)\n- Agreeableness: 9.0/10 (high)\n- Neuroticism: 6.1/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 4.3 hours last night. Has had about 37 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 22-year-old graduate student. I've been dealing with exam stress, relationship conflict. Today I feel focused, didn't sleep great last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419044. 22-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 4.9/10 (moderate).\n\n[Demographics]\n- Age: 22\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student\n\n[Psychosocial Backdrop]\nRecent stressors: exam stress, relationship conflict. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 8.3/10 (high)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 5.7/10 (moderate)\n- Agreeableness: 9.0/10 (high)\n- Neuroticism: 6.1/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 4.3 hours last night. Has had about 37 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 22-year-old graduate student. I've been dealing with exam stress, relationship conflict. Today I feel focused, didn't sleep great last night, and no coffee yet so far.\""
+}

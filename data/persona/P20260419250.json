@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419250",
+  "seed": 20260419250,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.78,
+    "worry_proneness": 4.91,
+    "interoceptive_awareness": 7.17,
+    "body_vigilance": 5.58,
+    "baseline_arousal": 2.6,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 6.37,
+    "bf_conscientiousness": 6.62,
+    "bf_extraversion": 4.37,
+    "bf_agreeableness": 3.22,
+    "bf_neuroticism": 6.16
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "clinical psychologist",
+    "sleep_hours": 8.4,
+    "caffeine_today_mg": 22.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "job transition",
+      "breakup"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419250. 26-year-old Male, working as clinical psychologist.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.8/10 (moderate); interoceptive awareness 7.2/10 (high).",
+    "demographics": "- Age: 26\n- Gender: Male\n- Education: Graduate\n- Occupation: clinical psychologist",
+    "psychosocial_backdrop": "Recent stressors: job transition, breakup. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 6.4/10 (moderate)\n- Conscientiousness: 6.6/10 (moderate)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 3.2/10 (low)\n- Neuroticism: 6.2/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 8.4 hours last night. Has had about 22 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 26 and I work as a clinical psychologist. I've been dealing with job transition, breakup. Lately I've been feeling focused. I slept well last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419250. 26-year-old Male, working as clinical psychologist.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.8/10 (moderate); interoceptive awareness 7.2/10 (high).\n\n[Demographics]\n- Age: 26\n- Gender: Male\n- Education: Graduate\n- Occupation: clinical psychologist\n\n[Psychosocial Backdrop]\nRecent stressors: job transition, breakup. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 6.4/10 (moderate)\n- Conscientiousness: 6.6/10 (moderate)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 3.2/10 (low)\n- Neuroticism: 6.2/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 8.4 hours last night. Has had about 22 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 26 and I work as a clinical psychologist. I've been dealing with job transition, breakup. Lately I've been feeling focused. I slept well last night and had no coffee yet.\""
+}

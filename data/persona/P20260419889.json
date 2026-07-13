@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419889",
+  "seed": 20260419889,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.67,
+    "worry_proneness": 5.2,
+    "interoceptive_awareness": 7.94,
+    "body_vigilance": 9.09,
+    "baseline_arousal": 5.53,
+    "state_anxiety_stai_s": 52,
+    "bf_openness": 6.62,
+    "bf_conscientiousness": 5.06,
+    "bf_extraversion": 8.79,
+    "bf_agreeableness": 9.18,
+    "bf_neuroticism": 5.71
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 5.9,
+    "caffeine_today_mg": 69.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419889. 26-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.7/10 (moderate); interoceptive awareness 7.9/10 (high).",
+    "demographics": "- Age: 26\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.6/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 8.8/10 (high)\n- Agreeableness: 9.2/10 (high)\n- Neuroticism: 5.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 5.9 hours last night. Has had about 69 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 26 and I work as a call center agent. Life's been relatively steady lately. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419889. 26-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.7/10 (moderate); interoceptive awareness 7.9/10 (high).\n\n[Demographics]\n- Age: 26\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.6/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 8.8/10 (high)\n- Agreeableness: 9.2/10 (high)\n- Neuroticism: 5.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 5.9 hours last night. Has had about 69 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 26 and I work as a call center agent. Life's been relatively steady lately. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+}

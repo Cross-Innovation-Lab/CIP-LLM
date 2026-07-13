@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419588",
+  "seed": 20260419588,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 1.47,
+    "worry_proneness": 2.81,
+    "interoceptive_awareness": 4.99,
+    "body_vigilance": 3.24,
+    "baseline_arousal": 4.16,
+    "state_anxiety_stai_s": 33,
+    "bf_openness": 2.78,
+    "bf_conscientiousness": 7.12,
+    "bf_extraversion": 4.36,
+    "bf_agreeableness": 5.67,
+    "bf_neuroticism": 2.39
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 7.2,
+    "caffeine_today_mg": 41.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "relationship conflict"
+    ],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419588. 18-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 33/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.5/10 (low); interoceptive awareness 5.0/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "Recent stressors: relationship conflict. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 2.8/10 (low)\n- Conscientiousness: 7.1/10 (high)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 2.4/10 (low)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 7.2 hours last night. Has had about 41 mg of caffeine today. Current mood: relaxed.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a marketing coordinator. I've been dealing with relationship conflict. Lately I've been feeling relaxed. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419588. 18-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 33/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.5/10 (low); interoceptive awareness 5.0/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: relationship conflict. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 2.8/10 (low)\n- Conscientiousness: 7.1/10 (high)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 2.4/10 (low)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 7.2 hours last night. Has had about 41 mg of caffeine today. Current mood: relaxed.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a marketing coordinator. I've been dealing with relationship conflict. Lately I've been feeling relaxed. I slept okay last night and had one cup of coffee.\""
+}

@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419412",
+  "seed": 20260419412,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.55,
+    "worry_proneness": 3.07,
+    "interoceptive_awareness": 3.45,
+    "body_vigilance": 1.82,
+    "baseline_arousal": 3.13,
+    "state_anxiety_stai_s": 33,
+    "bf_openness": 3.65,
+    "bf_conscientiousness": 3.07,
+    "bf_extraversion": 2.19,
+    "bf_agreeableness": 4.19,
+    "bf_neuroticism": 3.83
+  },
+  "categorical": {
+    "age": 41,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "food service worker",
+    "sleep_hours": 6.1,
+    "caffeine_today_mg": 143.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419412. 41-year-old Male, working as food service worker.\nState anxiety anchor (STAI-S): 33/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (moderate); interoceptive awareness 3.5/10 (low).",
+    "demographics": "- Age: 41\n- Gender: Male\n- Education: HighSchool\n- Occupation: food service worker",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 3.6/10 (moderate)\n- Conscientiousness: 3.1/10 (low)\n- Extraversion: 2.2/10 (low)\n- Agreeableness: 4.2/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 6.1 hours last night. Has had about 143 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 41 and I work as a food service worker. Life's been relatively steady lately. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419412. 41-year-old Male, working as food service worker.\nState anxiety anchor (STAI-S): 33/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (moderate); interoceptive awareness 3.5/10 (low).\n\n[Demographics]\n- Age: 41\n- Gender: Male\n- Education: HighSchool\n- Occupation: food service worker\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 3.6/10 (moderate)\n- Conscientiousness: 3.1/10 (low)\n- Extraversion: 2.2/10 (low)\n- Agreeableness: 4.2/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 6.1 hours last night. Has had about 143 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 41 and I work as a food service worker. Life's been relatively steady lately. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+}

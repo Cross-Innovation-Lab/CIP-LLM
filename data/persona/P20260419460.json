@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419460",
+  "seed": 20260419460,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.59,
+    "worry_proneness": 5.43,
+    "interoceptive_awareness": 4.81,
+    "body_vigilance": 4.94,
+    "baseline_arousal": 4.6,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 7.36,
+    "bf_conscientiousness": 3.05,
+    "bf_extraversion": 6.6,
+    "bf_agreeableness": 4.99,
+    "bf_neuroticism": 3.29
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 6.0,
+    "caffeine_today_mg": 56.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [
+      "moving to a new city",
+      "job transition"
+    ],
+    "mood_word": "steady"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419460. 25-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.6/10 (moderate); interoceptive awareness 4.8/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "Recent stressors: moving to a new city, job transition. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 7.4/10 (high)\n- Conscientiousness: 3.0/10 (low)\n- Extraversion: 6.6/10 (moderate)\n- Agreeableness: 5.0/10 (moderate)\n- Neuroticism: 3.3/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 6.0 hours last night. Has had about 56 mg of caffeine today. Menstrual phase: menstrual. Current mood: steady.",
+    "self-introduction": "\"I'm a 25-year-old junior software engineer. I've been dealing with moving to a new city, job transition. Today I feel steady, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419460. 25-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.6/10 (moderate); interoceptive awareness 4.8/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nRecent stressors: moving to a new city, job transition. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 7.4/10 (high)\n- Conscientiousness: 3.0/10 (low)\n- Extraversion: 6.6/10 (moderate)\n- Agreeableness: 5.0/10 (moderate)\n- Neuroticism: 3.3/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 6.0 hours last night. Has had about 56 mg of caffeine today. Menstrual phase: menstrual. Current mood: steady.\n\n[Self-introduction]\n\"I'm a 25-year-old junior software engineer. I've been dealing with moving to a new city, job transition. Today I feel steady, slept okay last night, and one cup of coffee so far.\""
+}

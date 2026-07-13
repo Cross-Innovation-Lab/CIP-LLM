@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419106",
+  "seed": 20261669080,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.08,
+    "worry_proneness": 4.34,
+    "interoceptive_awareness": 6.11,
+    "body_vigilance": 5.52,
+    "baseline_arousal": 4.09,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 7.03,
+    "bf_conscientiousness": 7.98,
+    "bf_extraversion": 6.59,
+    "bf_agreeableness": 8.01,
+    "bf_neuroticism": 2.46
+  },
+  "categorical": {
+    "age": 32,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 6.3,
+    "caffeine_today_mg": 131.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [
+      "breakup",
+      "financial pressure"
+    ],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419106. 32-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.1/10 (moderate); interoceptive awareness 6.1/10 (moderate).",
+    "demographics": "- Age: 32\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: breakup, financial pressure. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 7.0/10 (high)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 6.6/10 (moderate)\n- Agreeableness: 8.0/10 (high)\n- Neuroticism: 2.5/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 6.3 hours last night. Has had about 131 mg of caffeine today. Menstrual phase: follicular. Current mood: calm.",
+    "self-introduction": "\"I'm a 32-year-old project coordinator. I've been dealing with breakup, financial pressure. Today I feel calm, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419106. 32-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.1/10 (moderate); interoceptive awareness 6.1/10 (moderate).\n\n[Demographics]\n- Age: 32\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: breakup, financial pressure. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 7.0/10 (high)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 6.6/10 (moderate)\n- Agreeableness: 8.0/10 (high)\n- Neuroticism: 2.5/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 6.3 hours last night. Has had about 131 mg of caffeine today. Menstrual phase: follicular. Current mood: calm.\n\n[Self-introduction]\n\"I'm a 32-year-old project coordinator. I've been dealing with breakup, financial pressure. Today I feel calm, slept okay last night, and one cup of coffee so far.\""
+}

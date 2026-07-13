@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419134",
+  "seed": 20261949080,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.84,
+    "worry_proneness": 6.3,
+    "interoceptive_awareness": 5.26,
+    "body_vigilance": 4.31,
+    "baseline_arousal": 3.42,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 6.2,
+    "bf_conscientiousness": 5.86,
+    "bf_extraversion": 5.37,
+    "bf_agreeableness": 4.62,
+    "bf_neuroticism": 7.5
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "retail associate",
+    "sleep_hours": 6.6,
+    "caffeine_today_mg": 31.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [
+      "heavy deadline at work",
+      "travel fatigue"
+    ],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419134. 25-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 5.3/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work, travel fatigue. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.2/10 (moderate)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 7.5/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 6.6 hours last night. Has had about 31 mg of caffeine today. Menstrual phase: menstrual. Current mood: uneasy.",
+    "self-introduction": "\"I'm a 25-year-old retail associate. I've been dealing with heavy deadline at work, travel fatigue. Today I feel uneasy, slept okay last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419134. 25-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 5.3/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work, travel fatigue. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.2/10 (moderate)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 7.5/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 6.6 hours last night. Has had about 31 mg of caffeine today. Menstrual phase: menstrual. Current mood: uneasy.\n\n[Self-introduction]\n\"I'm a 25-year-old retail associate. I've been dealing with heavy deadline at work, travel fatigue. Today I feel uneasy, slept okay last night, and no coffee yet so far.\""
+}

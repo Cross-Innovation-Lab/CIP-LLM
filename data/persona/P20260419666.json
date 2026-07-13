@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419666",
+  "seed": 20260419666,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.8,
+    "worry_proneness": 5.71,
+    "interoceptive_awareness": 6.18,
+    "body_vigilance": 2.68,
+    "baseline_arousal": 4.02,
+    "state_anxiety_stai_s": 37,
+    "bf_openness": 8.35,
+    "bf_conscientiousness": 4.92,
+    "bf_extraversion": 4.48,
+    "bf_agreeableness": 3.14,
+    "bf_neuroticism": 2.31
+  },
+  "categorical": {
+    "age": 33,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 7.9,
+    "caffeine_today_mg": 25.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "relationship conflict"
+    ],
+    "mood_word": "content"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419666. 33-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.8/10 (moderate); interoceptive awareness 6.2/10 (moderate).",
+    "demographics": "- Age: 33\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "Recent stressors: relationship conflict. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 8.3/10 (high)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 4.5/10 (moderate)\n- Agreeableness: 3.1/10 (low)\n- Neuroticism: 2.3/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 7.9 hours last night. Has had about 25 mg of caffeine today. Current mood: content.",
+    "self-introduction": "\"I'm a 33-year-old junior software engineer. I've been dealing with relationship conflict. Today I feel content, slept well last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419666. 33-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.8/10 (moderate); interoceptive awareness 6.2/10 (moderate).\n\n[Demographics]\n- Age: 33\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nRecent stressors: relationship conflict. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 8.3/10 (high)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 4.5/10 (moderate)\n- Agreeableness: 3.1/10 (low)\n- Neuroticism: 2.3/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 7.9 hours last night. Has had about 25 mg of caffeine today. Current mood: content.\n\n[Self-introduction]\n\"I'm a 33-year-old junior software engineer. I've been dealing with relationship conflict. Today I feel content, slept well last night, and no coffee yet so far.\""
+}

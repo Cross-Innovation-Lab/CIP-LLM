@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419549",
+  "seed": 20260419549,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.15,
+    "worry_proneness": 7.56,
+    "interoceptive_awareness": 5.58,
+    "body_vigilance": 5.42,
+    "baseline_arousal": 2.6,
+    "state_anxiety_stai_s": 28,
+    "bf_openness": 9.99,
+    "bf_conscientiousness": 5.96,
+    "bf_extraversion": 7.95,
+    "bf_agreeableness": 7.42,
+    "bf_neuroticism": 2.56
+  },
+  "categorical": {
+    "age": 22,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 6.3,
+    "caffeine_today_mg": 71.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "family member illness"
+    ],
+    "mood_word": "content"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419549. 22-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 28/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.1/10 (low); interoceptive awareness 5.6/10 (moderate).",
+    "demographics": "- Age: 22\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "Recent stressors: family member illness. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 10.0/10 (high)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 8.0/10 (high)\n- Agreeableness: 7.4/10 (high)\n- Neuroticism: 2.6/10 (low)",
+    "coping_&_worry_style": "Replays conversations and decisions often. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 6.3 hours last night. Has had about 71 mg of caffeine today. Menstrual phase: luteal. Current mood: content.",
+    "self-introduction": "\"Hi, I'm 22 and I work as a administrative assistant. I've been dealing with family member illness. Lately I've been feeling content. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419549. 22-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 28/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.1/10 (low); interoceptive awareness 5.6/10 (moderate).\n\n[Demographics]\n- Age: 22\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nRecent stressors: family member illness. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 10.0/10 (high)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 8.0/10 (high)\n- Agreeableness: 7.4/10 (high)\n- Neuroticism: 2.6/10 (low)\n\n[Coping & Worry Style]\nReplays conversations and decisions often. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 6.3 hours last night. Has had about 71 mg of caffeine today. Menstrual phase: luteal. Current mood: content.\n\n[Self-introduction]\n\"Hi, I'm 22 and I work as a administrative assistant. I've been dealing with family member illness. Lately I've been feeling content. I slept okay last night and had one cup of coffee.\""
+}

@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419483",
+  "seed": 20260419483,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.93,
+    "worry_proneness": 3.2,
+    "interoceptive_awareness": 6.24,
+    "body_vigilance": 6.49,
+    "baseline_arousal": 2.24,
+    "state_anxiety_stai_s": 35,
+    "bf_openness": 5.1,
+    "bf_conscientiousness": 6.42,
+    "bf_extraversion": 5.33,
+    "bf_agreeableness": 3.15,
+    "bf_neuroticism": 2.44
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "unemployed",
+    "sleep_hours": 7.1,
+    "caffeine_today_mg": 188.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419483. 18-year-old Female, working as unemployed.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 6.2/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: HighSchool\n- Occupation: unemployed",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.1/10 (moderate)\n- Conscientiousness: 6.4/10 (moderate)\n- Extraversion: 5.3/10 (moderate)\n- Agreeableness: 3.1/10 (low)\n- Neuroticism: 2.4/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 7.1 hours last night. Has had about 188 mg of caffeine today. Menstrual phase: follicular. Current mood: relaxed.",
+    "self-introduction": "\"I'm a 18-year-old unemployed. Life's been relatively steady lately. Today I feel relaxed, slept okay last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419483. 18-year-old Female, working as unemployed.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 6.2/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: HighSchool\n- Occupation: unemployed\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.1/10 (moderate)\n- Conscientiousness: 6.4/10 (moderate)\n- Extraversion: 5.3/10 (moderate)\n- Agreeableness: 3.1/10 (low)\n- Neuroticism: 2.4/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 7.1 hours last night. Has had about 188 mg of caffeine today. Menstrual phase: follicular. Current mood: relaxed.\n\n[Self-introduction]\n\"I'm a 18-year-old unemployed. Life's been relatively steady lately. Today I feel relaxed, slept okay last night, and a couple of coffees so far.\""
+}

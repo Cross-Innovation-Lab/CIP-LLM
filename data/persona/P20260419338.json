@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419338",
+  "seed": 20260419338,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.17,
+    "worry_proneness": 2.16,
+    "interoceptive_awareness": 5.6,
+    "body_vigilance": 3.49,
+    "baseline_arousal": 2.79,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 4.6,
+    "bf_conscientiousness": 4.24,
+    "bf_extraversion": 4.38,
+    "bf_agreeableness": 6.51,
+    "bf_neuroticism": 3.2
+  },
+  "categorical": {
+    "age": 33,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "delivery driver",
+    "sleep_hours": 5.2,
+    "caffeine_today_mg": 62.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "content"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419338. 33-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 5.6/10 (moderate).",
+    "demographics": "- Age: 33\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 4.6/10 (moderate)\n- Conscientiousness: 4.2/10 (moderate)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 3.2/10 (low)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 5.2 hours last night. Has had about 62 mg of caffeine today. Menstrual phase: luteal. Current mood: content.",
+    "self-introduction": "\"Hi, I'm 33 and I work as a delivery driver. Life's been relatively steady lately. Lately I've been feeling content. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419338. 33-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 5.6/10 (moderate).\n\n[Demographics]\n- Age: 33\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 4.6/10 (moderate)\n- Conscientiousness: 4.2/10 (moderate)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 3.2/10 (low)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 5.2 hours last night. Has had about 62 mg of caffeine today. Menstrual phase: luteal. Current mood: content.\n\n[Self-introduction]\n\"Hi, I'm 33 and I work as a delivery driver. Life's been relatively steady lately. Lately I've been feeling content. I didn't sleep great last night and had one cup of coffee.\""
+}

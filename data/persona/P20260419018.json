@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419018",
+  "seed": 20260419018,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 1.49,
+    "worry_proneness": 3.41,
+    "interoceptive_awareness": 5.97,
+    "body_vigilance": 6.31,
+    "baseline_arousal": 3.35,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 6.16,
+    "bf_conscientiousness": 6.55,
+    "bf_extraversion": 4.28,
+    "bf_agreeableness": 4.31,
+    "bf_neuroticism": 4.08
+  },
+  "categorical": {
+    "age": 20,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "food service worker",
+    "sleep_hours": 6.8,
+    "caffeine_today_mg": 107.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419018. 20-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.5/10 (low); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 20\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 6.2/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 4.3/10 (moderate)\n- Neuroticism: 4.1/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 6.8 hours last night. Has had about 107 mg of caffeine today. Menstrual phase: luteal. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 20 and I work as a food service worker. Life's been relatively steady lately. Lately I've been feeling focused. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419018. 20-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.5/10 (low); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 20\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 6.2/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 4.3/10 (moderate)\n- Neuroticism: 4.1/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 6.8 hours last night. Has had about 107 mg of caffeine today. Menstrual phase: luteal. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 20 and I work as a food service worker. Life's been relatively steady lately. Lately I've been feeling focused. I slept okay last night and had one cup of coffee.\""
+}

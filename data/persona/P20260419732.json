@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419732",
+  "seed": 20260419732,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.4,
+    "worry_proneness": 8.55,
+    "interoceptive_awareness": 6.03,
+    "body_vigilance": 6.35,
+    "baseline_arousal": 5.13,
+    "state_anxiety_stai_s": 46,
+    "bf_openness": 6.41,
+    "bf_conscientiousness": 4.28,
+    "bf_extraversion": 4.32,
+    "bf_agreeableness": 5.6,
+    "bf_neuroticism": 7.82
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "unemployed",
+    "sleep_hours": 8.5,
+    "caffeine_today_mg": 192.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419732. 23-year-old Male, working as unemployed.\nState anxiety anchor (STAI-S): 46/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 23\n- Gender: Male\n- Education: HighSchool\n- Occupation: unemployed",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.4/10 (moderate)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 7.8/10 (high)",
+    "coping_&_worry_style": "Replays conversations and decisions often. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 8.5 hours last night. Has had about 192 mg of caffeine today. Current mood: worn out.",
+    "self-introduction": "\"Hi, I'm 23 and I work as a unemployed. Life's been relatively steady lately. Lately I've been feeling worn out. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419732. 23-year-old Male, working as unemployed.\nState anxiety anchor (STAI-S): 46/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 23\n- Gender: Male\n- Education: HighSchool\n- Occupation: unemployed\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.4/10 (moderate)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 7.8/10 (high)\n\n[Coping & Worry Style]\nReplays conversations and decisions often. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 8.5 hours last night. Has had about 192 mg of caffeine today. Current mood: worn out.\n\n[Self-introduction]\n\"Hi, I'm 23 and I work as a unemployed. Life's been relatively steady lately. Lately I've been feeling worn out. I slept well last night and had a couple of coffees.\""
+}

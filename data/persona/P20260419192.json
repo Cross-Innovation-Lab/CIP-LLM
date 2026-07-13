@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419192",
+  "seed": 20260419192,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.39,
+    "worry_proneness": 5.35,
+    "interoceptive_awareness": 5.71,
+    "body_vigilance": 5.51,
+    "baseline_arousal": 1.47,
+    "state_anxiety_stai_s": 29,
+    "bf_openness": 7.24,
+    "bf_conscientiousness": 4.89,
+    "bf_extraversion": 4.91,
+    "bf_agreeableness": 6.95,
+    "bf_neuroticism": 7.1
+  },
+  "categorical": {
+    "age": 29,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 9.6,
+    "caffeine_today_mg": 122.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "on edge"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419192. 29-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.4/10 (moderate); interoceptive awareness 5.7/10 (moderate).",
+    "demographics": "- Age: 29\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 7.2/10 (high)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 4.9/10 (moderate)\n- Agreeableness: 7.0/10 (moderate)\n- Neuroticism: 7.1/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 9.6 hours last night. Has had about 122 mg of caffeine today. Current mood: on edge.",
+    "self-introduction": "\"Hi, I'm 29 and I work as a project coordinator. Life's been relatively steady lately. Lately I've been feeling on edge. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419192. 29-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.4/10 (moderate); interoceptive awareness 5.7/10 (moderate).\n\n[Demographics]\n- Age: 29\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 7.2/10 (high)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 4.9/10 (moderate)\n- Agreeableness: 7.0/10 (moderate)\n- Neuroticism: 7.1/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 9.6 hours last night. Has had about 122 mg of caffeine today. Current mood: on edge.\n\n[Self-introduction]\n\"Hi, I'm 29 and I work as a project coordinator. Life's been relatively steady lately. Lately I've been feeling on edge. I slept well last night and had one cup of coffee.\""
+}

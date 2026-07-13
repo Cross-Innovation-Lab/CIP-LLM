@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419993",
+  "seed": 20260419993,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.17,
+    "worry_proneness": 5.03,
+    "interoceptive_awareness": 3.5,
+    "body_vigilance": 3.56,
+    "baseline_arousal": 3.9,
+    "state_anxiety_stai_s": 46,
+    "bf_openness": 2.73,
+    "bf_conscientiousness": 3.97,
+    "bf_extraversion": 4.82,
+    "bf_agreeableness": 4.0,
+    "bf_neuroticism": 5.48
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 7.6,
+    "caffeine_today_mg": 115.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419993. 25-year-old Female, working as university lecturer.\nState anxiety anchor (STAI-S): 46/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.2/10 (moderate); interoceptive awareness 3.5/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Female\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 2.7/10 (low)\n- Conscientiousness: 4.0/10 (moderate)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 7.6 hours last night. Has had about 115 mg of caffeine today. Menstrual phase: follicular. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 25-year-old university lecturer. Life's been relatively steady lately. Today I feel a bit tired, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419993. 25-year-old Female, working as university lecturer.\nState anxiety anchor (STAI-S): 46/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.2/10 (moderate); interoceptive awareness 3.5/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Female\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 2.7/10 (low)\n- Conscientiousness: 4.0/10 (moderate)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 7.6 hours last night. Has had about 115 mg of caffeine today. Menstrual phase: follicular. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 25-year-old university lecturer. Life's been relatively steady lately. Today I feel a bit tired, slept well last night, and one cup of coffee so far.\""
+}

@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419417",
+  "seed": 20260419417,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.51,
+    "worry_proneness": 4.43,
+    "interoceptive_awareness": 5.4,
+    "body_vigilance": 3.24,
+    "baseline_arousal": 3.22,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 4.89,
+    "bf_conscientiousness": 5.42,
+    "bf_extraversion": 6.53,
+    "bf_agreeableness": 6.55,
+    "bf_neuroticism": 6.08
+  },
+  "categorical": {
+    "age": 21,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 5.8,
+    "caffeine_today_mg": 36.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "caring for an aging parent",
+      "moving to a new city"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419417. 21-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 5.4/10 (moderate).",
+    "demographics": "- Age: 21\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "Recent stressors: caring for an aging parent, moving to a new city. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 4.9/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 6.5/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 5.8 hours last night. Has had about 36 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 21 and I work as a postdoctoral researcher. I've been dealing with caring for an aging parent, moving to a new city. Lately I've been feeling focused. I didn't sleep great last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419417. 21-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 5.4/10 (moderate).\n\n[Demographics]\n- Age: 21\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nRecent stressors: caring for an aging parent, moving to a new city. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 4.9/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 6.5/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 5.8 hours last night. Has had about 36 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 21 and I work as a postdoctoral researcher. I've been dealing with caring for an aging parent, moving to a new city. Lately I've been feeling focused. I didn't sleep great last night and had no coffee yet.\""
+}

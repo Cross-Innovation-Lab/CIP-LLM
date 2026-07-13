@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419627",
+  "seed": 20260419627,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.98,
+    "worry_proneness": 4.52,
+    "interoceptive_awareness": 4.65,
+    "body_vigilance": 2.31,
+    "baseline_arousal": 2.07,
+    "state_anxiety_stai_s": 29,
+    "bf_openness": 5.85,
+    "bf_conscientiousness": 6.42,
+    "bf_extraversion": 4.42,
+    "bf_agreeableness": 4.63,
+    "bf_neuroticism": 4.28
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 6.8,
+    "caffeine_today_mg": 144.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419627. 23-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 4.7/10 (moderate).",
+    "demographics": "- Age: 23\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 5.8/10 (moderate)\n- Conscientiousness: 6.4/10 (moderate)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 4.3/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 6.8 hours last night. Has had about 144 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 23 and I work as a postdoctoral researcher. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419627. 23-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 4.7/10 (moderate).\n\n[Demographics]\n- Age: 23\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 5.8/10 (moderate)\n- Conscientiousness: 6.4/10 (moderate)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 4.3/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 6.8 hours last night. Has had about 144 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 23 and I work as a postdoctoral researcher. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+}

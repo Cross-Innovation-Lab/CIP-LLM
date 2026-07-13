@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419286",
+  "seed": 20260419286,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.42,
+    "worry_proneness": 5.04,
+    "interoceptive_awareness": 5.52,
+    "body_vigilance": 4.94,
+    "baseline_arousal": 3.07,
+    "state_anxiety_stai_s": 48,
+    "bf_openness": 8.35,
+    "bf_conscientiousness": 7.05,
+    "bf_extraversion": 5.96,
+    "bf_agreeableness": 7.47,
+    "bf_neuroticism": 7.79
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "clinical psychologist",
+    "sleep_hours": 5.6,
+    "caffeine_today_mg": 106.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "recent illness recovery",
+      "financial pressure"
+    ],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419286. 23-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 48/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.4/10 (moderate); interoceptive awareness 5.5/10 (moderate).",
+    "demographics": "- Age: 23\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist",
+    "psychosocial_backdrop": "Recent stressors: recent illness recovery, financial pressure. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 8.3/10 (high)\n- Conscientiousness: 7.0/10 (high)\n- Extraversion: 6.0/10 (moderate)\n- Agreeableness: 7.5/10 (high)\n- Neuroticism: 7.8/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 5.6 hours last night. Has had about 106 mg of caffeine today. Current mood: uneasy.",
+    "self-introduction": "\"Hi, I'm 23 and I work as a clinical psychologist. I've been dealing with recent illness recovery, financial pressure. Lately I've been feeling uneasy. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419286. 23-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 48/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.4/10 (moderate); interoceptive awareness 5.5/10 (moderate).\n\n[Demographics]\n- Age: 23\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist\n\n[Psychosocial Backdrop]\nRecent stressors: recent illness recovery, financial pressure. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 8.3/10 (high)\n- Conscientiousness: 7.0/10 (high)\n- Extraversion: 6.0/10 (moderate)\n- Agreeableness: 7.5/10 (high)\n- Neuroticism: 7.8/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 5.6 hours last night. Has had about 106 mg of caffeine today. Current mood: uneasy.\n\n[Self-introduction]\n\"Hi, I'm 23 and I work as a clinical psychologist. I've been dealing with recent illness recovery, financial pressure. Lately I've been feeling uneasy. I didn't sleep great last night and had one cup of coffee.\""
+}

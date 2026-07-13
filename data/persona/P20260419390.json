@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419390",
+  "seed": 20260419390,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.09,
+    "worry_proneness": 5.42,
+    "interoceptive_awareness": 5.91,
+    "body_vigilance": 3.29,
+    "baseline_arousal": 3.92,
+    "state_anxiety_stai_s": 37,
+    "bf_openness": 6.09,
+    "bf_conscientiousness": 5.21,
+    "bf_extraversion": 2.45,
+    "bf_agreeableness": 6.48,
+    "bf_neuroticism": 4.58
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 5.8,
+    "caffeine_today_mg": 125.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "relationship conflict"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419390. 18-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.1/10 (moderate); interoceptive awareness 5.9/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "Recent stressors: relationship conflict. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 6.1/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 2.5/10 (low)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 4.6/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 5.8 hours last night. Has had about 125 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a physician. I've been dealing with relationship conflict. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419390. 18-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.1/10 (moderate); interoceptive awareness 5.9/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nRecent stressors: relationship conflict. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 6.1/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 2.5/10 (low)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 4.6/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 5.8 hours last night. Has had about 125 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a physician. I've been dealing with relationship conflict. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+}

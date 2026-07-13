@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419707",
+  "seed": 20260419707,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.59,
+    "worry_proneness": 5.28,
+    "interoceptive_awareness": 5.59,
+    "body_vigilance": 7.33,
+    "baseline_arousal": 3.0,
+    "state_anxiety_stai_s": 49,
+    "bf_openness": 2.83,
+    "bf_conscientiousness": 7.5,
+    "bf_extraversion": 3.24,
+    "bf_agreeableness": 7.59,
+    "bf_neuroticism": 7.32
+  },
+  "categorical": {
+    "age": 20,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 8.0,
+    "caffeine_today_mg": 75.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "tense"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419707. 20-year-old Female, working as nurse.\nState anxiety anchor (STAI-S): 49/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.6/10 (high); interoceptive awareness 5.6/10 (moderate).",
+    "demographics": "- Age: 20\n- Gender: Female\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 2.8/10 (low)\n- Conscientiousness: 7.5/10 (high)\n- Extraversion: 3.2/10 (low)\n- Agreeableness: 7.6/10 (high)\n- Neuroticism: 7.3/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 8.0 hours last night. Has had about 75 mg of caffeine today. Menstrual phase: follicular. Current mood: tense.",
+    "self-introduction": "\"Hi, I'm 20 and I work as a nurse. Life's been relatively steady lately. Lately I've been feeling tense. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419707. 20-year-old Female, working as nurse.\nState anxiety anchor (STAI-S): 49/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.6/10 (high); interoceptive awareness 5.6/10 (moderate).\n\n[Demographics]\n- Age: 20\n- Gender: Female\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 2.8/10 (low)\n- Conscientiousness: 7.5/10 (high)\n- Extraversion: 3.2/10 (low)\n- Agreeableness: 7.6/10 (high)\n- Neuroticism: 7.3/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 8.0 hours last night. Has had about 75 mg of caffeine today. Menstrual phase: follicular. Current mood: tense.\n\n[Self-introduction]\n\"Hi, I'm 20 and I work as a nurse. Life's been relatively steady lately. Lately I've been feeling tense. I slept well last night and had one cup of coffee.\""
+}

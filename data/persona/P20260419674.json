@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419674",
+  "seed": 20260419674,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 1.84,
+    "worry_proneness": 1.0,
+    "interoceptive_awareness": 5.71,
+    "body_vigilance": 2.24,
+    "baseline_arousal": 3.12,
+    "state_anxiety_stai_s": 32,
+    "bf_openness": 5.91,
+    "bf_conscientiousness": 4.36,
+    "bf_extraversion": 6.28,
+    "bf_agreeableness": 7.35,
+    "bf_neuroticism": 1.64
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 5.8,
+    "caffeine_today_mg": 327.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419674. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.8/10 (low); interoceptive awareness 5.7/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 5.9/10 (moderate)\n- Conscientiousness: 4.4/10 (moderate)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 7.3/10 (high)\n- Neuroticism: 1.6/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 5.8 hours last night. Has had about 327 mg of caffeine today. Menstrual phase: follicular. Current mood: relaxed.",
+    "self-introduction": "\"I'm a 18-year-old project coordinator. Life's been relatively steady lately. Today I feel relaxed, didn't sleep great last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419674. 18-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.8/10 (low); interoceptive awareness 5.7/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 5.9/10 (moderate)\n- Conscientiousness: 4.4/10 (moderate)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 7.3/10 (high)\n- Neuroticism: 1.6/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 5.8 hours last night. Has had about 327 mg of caffeine today. Menstrual phase: follicular. Current mood: relaxed.\n\n[Self-introduction]\n\"I'm a 18-year-old project coordinator. Life's been relatively steady lately. Today I feel relaxed, didn't sleep great last night, and a couple of coffees so far.\""
+}

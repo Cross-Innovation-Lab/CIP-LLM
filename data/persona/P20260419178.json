@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419178",
+  "seed": 20262389107,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.29,
+    "worry_proneness": 6.0,
+    "interoceptive_awareness": 5.6,
+    "body_vigilance": 3.71,
+    "baseline_arousal": 6.96,
+    "state_anxiety_stai_s": 57,
+    "bf_openness": 7.03,
+    "bf_conscientiousness": 1.4,
+    "bf_extraversion": 4.31,
+    "bf_agreeableness": 4.04,
+    "bf_neuroticism": 6.75
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "retail associate",
+    "sleep_hours": 6.7,
+    "caffeine_today_mg": 64.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419178. 28-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 57/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.3/10 (high); interoceptive awareness 5.6/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 7.0/10 (high)\n- Conscientiousness: 1.4/10 (low)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 6.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I feel my heartbeat and breath without getting preoccupied by either.",
+    "current-day_state": "Slept 6.7 hours last night. Has had about 64 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 28 and I work as a retail associate. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419178. 28-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 57/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.3/10 (high); interoceptive awareness 5.6/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 7.0/10 (high)\n- Conscientiousness: 1.4/10 (low)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 6.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI feel my heartbeat and breath without getting preoccupied by either.\n\n[Current-Day State]\nSlept 6.7 hours last night. Has had about 64 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 28 and I work as a retail associate. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+}

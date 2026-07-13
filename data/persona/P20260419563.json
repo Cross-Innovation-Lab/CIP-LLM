@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419563",
+  "seed": 20260419563,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.78,
+    "worry_proneness": 3.61,
+    "interoceptive_awareness": 4.9,
+    "body_vigilance": 5.49,
+    "baseline_arousal": 1.4,
+    "state_anxiety_stai_s": 35,
+    "bf_openness": 5.08,
+    "bf_conscientiousness": 7.96,
+    "bf_extraversion": 5.38,
+    "bf_agreeableness": 5.68,
+    "bf_neuroticism": 5.58
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 6.3,
+    "caffeine_today_mg": 43.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419563. 18-year-old Female, working as nurse.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.9/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.1/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 5.6/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 6.3 hours last night. Has had about 43 mg of caffeine today. Menstrual phase: follicular. Current mood: okay.",
+    "self-introduction": "\"I'm a 18-year-old nurse. Life's been relatively steady lately. Today I feel okay, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419563. 18-year-old Female, working as nurse.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.9/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.1/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 5.6/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 6.3 hours last night. Has had about 43 mg of caffeine today. Menstrual phase: follicular. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 18-year-old nurse. Life's been relatively steady lately. Today I feel okay, slept okay last night, and one cup of coffee so far.\""
+}

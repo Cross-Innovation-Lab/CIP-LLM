@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419905",
+  "seed": 20260419905,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 8.05,
+    "worry_proneness": 8.25,
+    "interoceptive_awareness": 4.26,
+    "body_vigilance": 3.5,
+    "baseline_arousal": 8.49,
+    "state_anxiety_stai_s": 64,
+    "bf_openness": 5.73,
+    "bf_conscientiousness": 6.38,
+    "bf_extraversion": 6.18,
+    "bf_agreeableness": 6.11,
+    "bf_neuroticism": 8.41
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "graduate student",
+    "sleep_hours": 6.8,
+    "caffeine_today_mg": 71.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "on edge and jittery"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419905. 18-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 64/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 8.1/10 (high); interoceptive awareness 4.3/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 5.7/10 (moderate)\n- Conscientiousness: 6.4/10 (moderate)\n- Extraversion: 6.2/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 8.4/10 (high)",
+    "coping_&_worry_style": "Replays conversations and decisions often. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 6.8 hours last night. Has had about 71 mg of caffeine today. Current mood: on edge and jittery.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a graduate student. Life's been relatively steady lately. Lately I've been feeling on edge and jittery. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419905. 18-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 64/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 8.1/10 (high); interoceptive awareness 4.3/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 5.7/10 (moderate)\n- Conscientiousness: 6.4/10 (moderate)\n- Extraversion: 6.2/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 8.4/10 (high)\n\n[Coping & Worry Style]\nReplays conversations and decisions often. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 6.8 hours last night. Has had about 71 mg of caffeine today. Current mood: on edge and jittery.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a graduate student. Life's been relatively steady lately. Lately I've been feeling on edge and jittery. I slept okay last night and had one cup of coffee.\""
+}

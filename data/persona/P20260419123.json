@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419123",
+  "seed": 20261839097,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.38,
+    "worry_proneness": 8.24,
+    "interoceptive_awareness": 3.51,
+    "body_vigilance": 4.66,
+    "baseline_arousal": 5.32,
+    "state_anxiety_stai_s": 45,
+    "bf_openness": 5.89,
+    "bf_conscientiousness": 6.83,
+    "bf_extraversion": 2.73,
+    "bf_agreeableness": 4.28,
+    "bf_neuroticism": 7.71
+  },
+  "categorical": {
+    "age": 32,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 4.4,
+    "caffeine_today_mg": 236.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419123. 32-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.4/10 (high); interoceptive awareness 3.5/10 (moderate).",
+    "demographics": "- Age: 32\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 5.9/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 2.7/10 (low)\n- Agreeableness: 4.3/10 (moderate)\n- Neuroticism: 7.7/10 (high)",
+    "coping_&_worry_style": "Finds it hard to stop anxious thoughts once they start. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 4.4 hours last night. Has had about 236 mg of caffeine today. Menstrual phase: ovulatory. Current mood: uneasy.",
+    "self-introduction": "\"I'm a 32-year-old marketing coordinator. Life's been relatively steady lately. Today I feel uneasy, didn't sleep great last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419123. 32-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.4/10 (high); interoceptive awareness 3.5/10 (moderate).\n\n[Demographics]\n- Age: 32\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 5.9/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 2.7/10 (low)\n- Agreeableness: 4.3/10 (moderate)\n- Neuroticism: 7.7/10 (high)\n\n[Coping & Worry Style]\nFinds it hard to stop anxious thoughts once they start. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 4.4 hours last night. Has had about 236 mg of caffeine today. Menstrual phase: ovulatory. Current mood: uneasy.\n\n[Self-introduction]\n\"I'm a 32-year-old marketing coordinator. Life's been relatively steady lately. Today I feel uneasy, didn't sleep great last night, and a couple of coffees so far.\""
+}

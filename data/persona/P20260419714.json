@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419714",
+  "seed": 20260419714,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 1.36,
+    "worry_proneness": 2.0,
+    "interoceptive_awareness": 4.96,
+    "body_vigilance": 3.81,
+    "baseline_arousal": 3.68,
+    "state_anxiety_stai_s": 33,
+    "bf_openness": 5.5,
+    "bf_conscientiousness": 5.82,
+    "bf_extraversion": 6.39,
+    "bf_agreeableness": 3.75,
+    "bf_neuroticism": 4.53
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 8.4,
+    "caffeine_today_mg": 86.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [
+      "loss of a pet"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419714. 30-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 33/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.4/10 (low); interoceptive awareness 5.0/10 (moderate).",
+    "demographics": "- Age: 30\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "Recent stressors: loss of a pet. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.5/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 6.4/10 (moderate)\n- Agreeableness: 3.8/10 (moderate)\n- Neuroticism: 4.5/10 (moderate)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 8.4 hours last night. Has had about 86 mg of caffeine today. Menstrual phase: menstrual. Current mood: neutral.",
+    "self-introduction": "\"I'm a 30-year-old postdoctoral researcher. I've been dealing with loss of a pet. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419714. 30-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 33/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.4/10 (low); interoceptive awareness 5.0/10 (moderate).\n\n[Demographics]\n- Age: 30\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nRecent stressors: loss of a pet. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.5/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 6.4/10 (moderate)\n- Agreeableness: 3.8/10 (moderate)\n- Neuroticism: 4.5/10 (moderate)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 8.4 hours last night. Has had about 86 mg of caffeine today. Menstrual phase: menstrual. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 30-year-old postdoctoral researcher. I've been dealing with loss of a pet. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+}

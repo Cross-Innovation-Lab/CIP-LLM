@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419965",
+  "seed": 20260419965,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.02,
+    "worry_proneness": 5.73,
+    "interoceptive_awareness": 5.48,
+    "body_vigilance": 4.03,
+    "baseline_arousal": 4.64,
+    "state_anxiety_stai_s": 45,
+    "bf_openness": 7.36,
+    "bf_conscientiousness": 4.48,
+    "bf_extraversion": 6.87,
+    "bf_agreeableness": 4.62,
+    "bf_neuroticism": 6.9
+  },
+  "categorical": {
+    "age": 41,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 6.4,
+    "caffeine_today_mg": 101.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419965. 41-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 5.5/10 (moderate).",
+    "demographics": "- Age: 41\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 7.4/10 (high)\n- Conscientiousness: 4.5/10 (moderate)\n- Extraversion: 6.9/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 6.9/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 6.4 hours last night. Has had about 101 mg of caffeine today. Menstrual phase: follicular. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 41-year-old junior software engineer. Life's been relatively steady lately. Today I feel a bit tired, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419965. 41-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 5.5/10 (moderate).\n\n[Demographics]\n- Age: 41\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 7.4/10 (high)\n- Conscientiousness: 4.5/10 (moderate)\n- Extraversion: 6.9/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 6.9/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 6.4 hours last night. Has had about 101 mg of caffeine today. Menstrual phase: follicular. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 41-year-old junior software engineer. Life's been relatively steady lately. Today I feel a bit tired, slept okay last night, and one cup of coffee so far.\""
+}

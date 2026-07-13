@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419915",
+  "seed": 20260419915,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.46,
+    "worry_proneness": 3.94,
+    "interoceptive_awareness": 6.01,
+    "body_vigilance": 5.87,
+    "baseline_arousal": 5.07,
+    "state_anxiety_stai_s": 39,
+    "bf_openness": 6.59,
+    "bf_conscientiousness": 4.86,
+    "bf_extraversion": 1.59,
+    "bf_agreeableness": 6.02,
+    "bf_neuroticism": 6.87
+  },
+  "categorical": {
+    "age": 19,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 6.6,
+    "caffeine_today_mg": 153.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "job transition"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419915. 19-year-old Female, working as teacher.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 19\n- Gender: Female\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "Recent stressors: job transition. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 6.6/10 (moderate)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 1.6/10 (low)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 6.9/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 6.6 hours last night. Has had about 153 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.",
+    "self-introduction": "\"I'm a 19-year-old teacher. I've been dealing with job transition. Today I feel okay, slept okay last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419915. 19-year-old Female, working as teacher.\nState anxiety anchor (STAI-S): 39/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 19\n- Gender: Female\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nRecent stressors: job transition. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 6.6/10 (moderate)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 1.6/10 (low)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 6.9/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 6.6 hours last night. Has had about 153 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 19-year-old teacher. I've been dealing with job transition. Today I feel okay, slept okay last night, and a couple of coffees so far.\""
+}

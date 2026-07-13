@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419571",
+  "seed": 20260419571,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.16,
+    "worry_proneness": 3.65,
+    "interoceptive_awareness": 8.83,
+    "body_vigilance": 8.77,
+    "baseline_arousal": 5.26,
+    "state_anxiety_stai_s": 36,
+    "bf_openness": 7.16,
+    "bf_conscientiousness": 8.74,
+    "bf_extraversion": 6.32,
+    "bf_agreeableness": 6.11,
+    "bf_neuroticism": 3.76
+  },
+  "categorical": {
+    "age": 40,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 8.2,
+    "caffeine_today_mg": 156.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419571. 40-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 8.8/10 (high).",
+    "demographics": "- Age: 40\n- Gender: Female\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 7.2/10 (high)\n- Conscientiousness: 8.7/10 (high)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 8.2 hours last night. Has had about 156 mg of caffeine today. Menstrual phase: ovulatory. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 40 and I work as a physician. Life's been relatively steady lately. Lately I've been feeling neutral. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419571. 40-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 8.8/10 (high).\n\n[Demographics]\n- Age: 40\n- Gender: Female\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 7.2/10 (high)\n- Conscientiousness: 8.7/10 (high)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 8.2 hours last night. Has had about 156 mg of caffeine today. Menstrual phase: ovulatory. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 40 and I work as a physician. Life's been relatively steady lately. Lately I've been feeling neutral. I slept well last night and had a couple of coffees.\""
+}

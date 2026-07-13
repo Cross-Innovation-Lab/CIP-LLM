@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419896",
+  "seed": 20260419896,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.77,
+    "worry_proneness": 4.31,
+    "interoceptive_awareness": 4.02,
+    "body_vigilance": 1.3,
+    "baseline_arousal": 3.03,
+    "state_anxiety_stai_s": 46,
+    "bf_openness": 6.91,
+    "bf_conscientiousness": 7.34,
+    "bf_extraversion": 6.9,
+    "bf_agreeableness": 7.23,
+    "bf_neuroticism": 5.04
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 8.2,
+    "caffeine_today_mg": 96.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419896. 30-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 46/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.0/10 (moderate).",
+    "demographics": "- Age: 30\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.9/10 (moderate)\n- Conscientiousness: 7.3/10 (high)\n- Extraversion: 6.9/10 (moderate)\n- Agreeableness: 7.2/10 (high)\n- Neuroticism: 5.0/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 8.2 hours last night. Has had about 96 mg of caffeine today. Menstrual phase: menstrual. Current mood: okay.",
+    "self-introduction": "\"I'm a 30-year-old project coordinator. Life's been relatively steady lately. Today I feel okay, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419896. 30-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 46/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.0/10 (moderate).\n\n[Demographics]\n- Age: 30\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.9/10 (moderate)\n- Conscientiousness: 7.3/10 (high)\n- Extraversion: 6.9/10 (moderate)\n- Agreeableness: 7.2/10 (high)\n- Neuroticism: 5.0/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 8.2 hours last night. Has had about 96 mg of caffeine today. Menstrual phase: menstrual. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 30-year-old project coordinator. Life's been relatively steady lately. Today I feel okay, slept well last night, and one cup of coffee so far.\""
+}

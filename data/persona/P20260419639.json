@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419639",
+  "seed": 20260419639,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.18,
+    "worry_proneness": 4.4,
+    "interoceptive_awareness": 7.55,
+    "body_vigilance": 2.93,
+    "baseline_arousal": 3.11,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 4.36,
+    "bf_conscientiousness": 4.95,
+    "bf_extraversion": 5.81,
+    "bf_agreeableness": 6.55,
+    "bf_neuroticism": 4.79
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 7.7,
+    "caffeine_today_mg": 85.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "moving to a new city"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419639. 26-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 7.5/10 (high).",
+    "demographics": "- Age: 26\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "Recent stressors: moving to a new city. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 4.4/10 (moderate)\n- Conscientiousness: 5.0/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 7.7 hours last night. Has had about 85 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.",
+    "self-introduction": "\"I'm a 26-year-old postdoctoral researcher. I've been dealing with moving to a new city. Today I feel okay, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419639. 26-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 7.5/10 (high).\n\n[Demographics]\n- Age: 26\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nRecent stressors: moving to a new city. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 4.4/10 (moderate)\n- Conscientiousness: 5.0/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 7.7 hours last night. Has had about 85 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 26-year-old postdoctoral researcher. I've been dealing with moving to a new city. Today I feel okay, slept well last night, and one cup of coffee so far.\""
+}

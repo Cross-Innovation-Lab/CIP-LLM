@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419301",
+  "seed": 20260419301,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.81,
+    "worry_proneness": 6.12,
+    "interoceptive_awareness": 5.54,
+    "body_vigilance": 2.16,
+    "baseline_arousal": 4.86,
+    "state_anxiety_stai_s": 37,
+    "bf_openness": 2.55,
+    "bf_conscientiousness": 6.43,
+    "bf_extraversion": 2.17,
+    "bf_agreeableness": 5.11,
+    "bf_neuroticism": 4.87
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 7.4,
+    "caffeine_today_mg": 39.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419301. 18-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.8/10 (low); interoceptive awareness 5.5/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 2.5/10 (low)\n- Conscientiousness: 6.4/10 (moderate)\n- Extraversion: 2.2/10 (low)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 4.9/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I feel my heartbeat and breath without getting preoccupied by either.",
+    "current-day_state": "Slept 7.4 hours last night. Has had about 39 mg of caffeine today. Current mood: okay.",
+    "self-introduction": "\"I'm a 18-year-old call center agent. I've been dealing with parenting stress. Today I feel okay, slept okay last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419301. 18-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.8/10 (low); interoceptive awareness 5.5/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 2.5/10 (low)\n- Conscientiousness: 6.4/10 (moderate)\n- Extraversion: 2.2/10 (low)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 4.9/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI feel my heartbeat and breath without getting preoccupied by either.\n\n[Current-Day State]\nSlept 7.4 hours last night. Has had about 39 mg of caffeine today. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 18-year-old call center agent. I've been dealing with parenting stress. Today I feel okay, slept okay last night, and no coffee yet so far.\""
+}

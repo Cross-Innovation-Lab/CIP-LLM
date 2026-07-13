@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419957",
+  "seed": 20260419957,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.22,
+    "worry_proneness": 3.18,
+    "interoceptive_awareness": 4.55,
+    "body_vigilance": 2.78,
+    "baseline_arousal": 4.13,
+    "state_anxiety_stai_s": 43,
+    "bf_openness": 7.56,
+    "bf_conscientiousness": 7.03,
+    "bf_extraversion": 6.84,
+    "bf_agreeableness": 4.55,
+    "bf_neuroticism": 4.8
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "clinical psychologist",
+    "sleep_hours": 5.3,
+    "caffeine_today_mg": 234.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "financial pressure"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419957. 28-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 4.5/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist",
+    "psychosocial_backdrop": "Recent stressors: financial pressure. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 7.6/10 (high)\n- Conscientiousness: 7.0/10 (high)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 5.3 hours last night. Has had about 234 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 28-year-old clinical psychologist. I've been dealing with financial pressure. Today I feel a bit tired, didn't sleep great last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419957. 28-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 4.5/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist\n\n[Psychosocial Backdrop]\nRecent stressors: financial pressure. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 7.6/10 (high)\n- Conscientiousness: 7.0/10 (high)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 5.3 hours last night. Has had about 234 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 28-year-old clinical psychologist. I've been dealing with financial pressure. Today I feel a bit tired, didn't sleep great last night, and a couple of coffees so far.\""
+}

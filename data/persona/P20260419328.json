@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419328",
+  "seed": 20260419328,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.28,
+    "worry_proneness": 2.78,
+    "interoceptive_awareness": 5.36,
+    "body_vigilance": 4.54,
+    "baseline_arousal": 3.35,
+    "state_anxiety_stai_s": 31,
+    "bf_openness": 5.3,
+    "bf_conscientiousness": 2.56,
+    "bf_extraversion": 6.81,
+    "bf_agreeableness": 5.62,
+    "bf_neuroticism": 5.71
+  },
+  "categorical": {
+    "age": 29,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 7.4,
+    "caffeine_today_mg": 66.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [
+      "exam stress",
+      "recent illness recovery"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419328. 29-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 31/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.3/10 (moderate); interoceptive awareness 5.4/10 (moderate).",
+    "demographics": "- Age: 29\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: exam stress, recent illness recovery. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.3/10 (moderate)\n- Conscientiousness: 2.6/10 (low)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 7.4 hours last night. Has had about 66 mg of caffeine today. Menstrual phase: follicular. Current mood: okay.",
+    "self-introduction": "\"I'm a 29-year-old project coordinator. I've been dealing with exam stress, recent illness recovery. Today I feel okay, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419328. 29-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 31/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.3/10 (moderate); interoceptive awareness 5.4/10 (moderate).\n\n[Demographics]\n- Age: 29\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: exam stress, recent illness recovery. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.3/10 (moderate)\n- Conscientiousness: 2.6/10 (low)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 7.4 hours last night. Has had about 66 mg of caffeine today. Menstrual phase: follicular. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 29-year-old project coordinator. I've been dealing with exam stress, recent illness recovery. Today I feel okay, slept okay last night, and one cup of coffee so far.\""
+}

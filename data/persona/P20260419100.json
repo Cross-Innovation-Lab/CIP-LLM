@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419100",
+  "seed": 20261609081,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.01,
+    "worry_proneness": 6.61,
+    "interoceptive_awareness": 5.94,
+    "body_vigilance": 4.41,
+    "baseline_arousal": 3.85,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 6.57,
+    "bf_conscientiousness": 6.65,
+    "bf_extraversion": 5.7,
+    "bf_agreeableness": 2.58,
+    "bf_neuroticism": 3.8
+  },
+  "categorical": {
+    "age": 27,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 5.8,
+    "caffeine_today_mg": 96.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "exam stress"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419100. 27-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.0/10 (moderate); interoceptive awareness 5.9/10 (moderate).",
+    "demographics": "- Age: 27\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "Recent stressors: exam stress. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.6/10 (moderate)\n- Conscientiousness: 6.7/10 (moderate)\n- Extraversion: 5.7/10 (moderate)\n- Agreeableness: 2.6/10 (low)\n- Neuroticism: 3.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I feel my heartbeat and breath without getting preoccupied by either.",
+    "current-day_state": "Slept 5.8 hours last night. Has had about 96 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 27-year-old administrative assistant. I've been dealing with exam stress. Today I feel a bit tired, didn't sleep great last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419100. 27-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.0/10 (moderate); interoceptive awareness 5.9/10 (moderate).\n\n[Demographics]\n- Age: 27\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nRecent stressors: exam stress. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.6/10 (moderate)\n- Conscientiousness: 6.7/10 (moderate)\n- Extraversion: 5.7/10 (moderate)\n- Agreeableness: 2.6/10 (low)\n- Neuroticism: 3.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI feel my heartbeat and breath without getting preoccupied by either.\n\n[Current-Day State]\nSlept 5.8 hours last night. Has had about 96 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 27-year-old administrative assistant. I've been dealing with exam stress. Today I feel a bit tired, didn't sleep great last night, and one cup of coffee so far.\""
+}

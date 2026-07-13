@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419569",
+  "seed": 20260419569,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.74,
+    "worry_proneness": 3.5,
+    "interoceptive_awareness": 5.96,
+    "body_vigilance": 5.27,
+    "baseline_arousal": 3.95,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 4.68,
+    "bf_conscientiousness": 6.29,
+    "bf_extraversion": 5.63,
+    "bf_agreeableness": 5.91,
+    "bf_neuroticism": 7.48
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 5.8,
+    "caffeine_today_mg": 104.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "recent illness recovery"
+    ],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419569. 25-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "Recent stressors: recent illness recovery. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 4.7/10 (moderate)\n- Conscientiousness: 6.3/10 (moderate)\n- Extraversion: 5.6/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 7.5/10 (high)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 5.8 hours last night. Has had about 104 mg of caffeine today. Current mood: uneasy.",
+    "self-introduction": "\"Hi, I'm 25 and I work as a nurse. I've been dealing with recent illness recovery. Lately I've been feeling uneasy. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419569. 25-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nRecent stressors: recent illness recovery. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 4.7/10 (moderate)\n- Conscientiousness: 6.3/10 (moderate)\n- Extraversion: 5.6/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 7.5/10 (high)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 5.8 hours last night. Has had about 104 mg of caffeine today. Current mood: uneasy.\n\n[Self-introduction]\n\"Hi, I'm 25 and I work as a nurse. I've been dealing with recent illness recovery. Lately I've been feeling uneasy. I didn't sleep great last night and had one cup of coffee.\""
+}

@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419277",
+  "seed": 20260419277,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.98,
+    "worry_proneness": 1.17,
+    "interoceptive_awareness": 4.62,
+    "body_vigilance": 4.87,
+    "baseline_arousal": 3.93,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 4.63,
+    "bf_conscientiousness": 6.5,
+    "bf_extraversion": 5.47,
+    "bf_agreeableness": 5.84,
+    "bf_neuroticism": 3.36
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 8.0,
+    "caffeine_today_mg": 221.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "financial pressure"
+    ],
+    "mood_word": "steady"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419277. 28-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.0/10 (low); interoceptive awareness 4.6/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "Recent stressors: financial pressure. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 4.6/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 5.8/10 (moderate)\n- Neuroticism: 3.4/10 (low)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 8.0 hours last night. Has had about 221 mg of caffeine today. Current mood: steady.",
+    "self-introduction": "\"Hi, I'm 28 and I work as a administrative assistant. I've been dealing with financial pressure. Lately I've been feeling steady. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419277. 28-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.0/10 (low); interoceptive awareness 4.6/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nRecent stressors: financial pressure. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 4.6/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 5.8/10 (moderate)\n- Neuroticism: 3.4/10 (low)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 8.0 hours last night. Has had about 221 mg of caffeine today. Current mood: steady.\n\n[Self-introduction]\n\"Hi, I'm 28 and I work as a administrative assistant. I've been dealing with financial pressure. Lately I've been feeling steady. I slept well last night and had a couple of coffees.\""
+}

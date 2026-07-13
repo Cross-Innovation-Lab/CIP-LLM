@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419041",
+  "seed": 20260419041,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.08,
+    "worry_proneness": 1.12,
+    "interoceptive_awareness": 5.6,
+    "body_vigilance": 4.98,
+    "baseline_arousal": 1.0,
+    "state_anxiety_stai_s": 20,
+    "bf_openness": 6.29,
+    "bf_conscientiousness": 8.04,
+    "bf_extraversion": 8.88,
+    "bf_agreeableness": 8.73,
+    "bf_neuroticism": 1.23
+  },
+  "categorical": {
+    "age": 19,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 7.0,
+    "caffeine_today_mg": 99.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "recent illness recovery"
+    ],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419041. 19-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 20/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.1/10 (low); interoceptive awareness 5.6/10 (moderate).",
+    "demographics": "- Age: 19\n- Gender: Female\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "Recent stressors: recent illness recovery. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.3/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 8.9/10 (high)\n- Agreeableness: 8.7/10 (high)\n- Neuroticism: 1.2/10 (low)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 7.0 hours last night. Has had about 99 mg of caffeine today. Current mood: calm.",
+    "self-introduction": "\"I'm a 19-year-old physician. I've been dealing with recent illness recovery. Today I feel calm, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419041. 19-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 20/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.1/10 (low); interoceptive awareness 5.6/10 (moderate).\n\n[Demographics]\n- Age: 19\n- Gender: Female\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nRecent stressors: recent illness recovery. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.3/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 8.9/10 (high)\n- Agreeableness: 8.7/10 (high)\n- Neuroticism: 1.2/10 (low)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 7.0 hours last night. Has had about 99 mg of caffeine today. Current mood: calm.\n\n[Self-introduction]\n\"I'm a 19-year-old physician. I've been dealing with recent illness recovery. Today I feel calm, slept okay last night, and one cup of coffee so far.\""
+}

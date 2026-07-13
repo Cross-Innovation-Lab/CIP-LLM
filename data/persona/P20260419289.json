@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419289",
+  "seed": 20260419289,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.78,
+    "worry_proneness": 5.6,
+    "interoceptive_awareness": 4.65,
+    "body_vigilance": 1.19,
+    "baseline_arousal": 4.14,
+    "state_anxiety_stai_s": 36,
+    "bf_openness": 5.23,
+    "bf_conscientiousness": 7.67,
+    "bf_extraversion": 7.64,
+    "bf_agreeableness": 5.14,
+    "bf_neuroticism": 3.67
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 6.4,
+    "caffeine_today_mg": 90.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "moving to a new city"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419289. 30-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.7/10 (moderate).",
+    "demographics": "- Age: 30\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: moving to a new city. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.2/10 (moderate)\n- Conscientiousness: 7.7/10 (high)\n- Extraversion: 7.6/10 (high)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 3.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 6.4 hours last night. Has had about 90 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 30 and I work as a project coordinator. I've been dealing with moving to a new city. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419289. 30-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.7/10 (moderate).\n\n[Demographics]\n- Age: 30\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: moving to a new city. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.2/10 (moderate)\n- Conscientiousness: 7.7/10 (high)\n- Extraversion: 7.6/10 (high)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 3.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 6.4 hours last night. Has had about 90 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 30 and I work as a project coordinator. I've been dealing with moving to a new city. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+}

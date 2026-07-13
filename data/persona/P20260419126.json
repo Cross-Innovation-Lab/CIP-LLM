@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419126",
+  "seed": 20261869080,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.5,
+    "worry_proneness": 6.72,
+    "interoceptive_awareness": 4.5,
+    "body_vigilance": 1.38,
+    "baseline_arousal": 5.92,
+    "state_anxiety_stai_s": 46,
+    "bf_openness": 5.92,
+    "bf_conscientiousness": 5.06,
+    "bf_extraversion": 1.99,
+    "bf_agreeableness": 3.74,
+    "bf_neuroticism": 7.0
+  },
+  "categorical": {
+    "age": 36,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 8.2,
+    "caffeine_today_mg": 61.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419126. 36-year-old Female, working as call center agent.\nState anxiety anchor (STAI-S): 46/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 4.5/10 (moderate).",
+    "demographics": "- Age: 36\n- Gender: Female\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 5.9/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 2.0/10 (low)\n- Agreeableness: 3.7/10 (moderate)\n- Neuroticism: 7.0/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 8.2 hours last night. Has had about 61 mg of caffeine today. Menstrual phase: follicular. Current mood: worn out.",
+    "self-introduction": "\"I'm a 36-year-old call center agent. Life's been relatively steady lately. Today I feel worn out, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419126. 36-year-old Female, working as call center agent.\nState anxiety anchor (STAI-S): 46/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 4.5/10 (moderate).\n\n[Demographics]\n- Age: 36\n- Gender: Female\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 5.9/10 (moderate)\n- Conscientiousness: 5.1/10 (moderate)\n- Extraversion: 2.0/10 (low)\n- Agreeableness: 3.7/10 (moderate)\n- Neuroticism: 7.0/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 8.2 hours last night. Has had about 61 mg of caffeine today. Menstrual phase: follicular. Current mood: worn out.\n\n[Self-introduction]\n\"I'm a 36-year-old call center agent. Life's been relatively steady lately. Today I feel worn out, slept well last night, and one cup of coffee so far.\""
+}

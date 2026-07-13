@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419209",
+  "seed": 20260419209,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.41,
+    "worry_proneness": 3.48,
+    "interoceptive_awareness": 5.22,
+    "body_vigilance": 5.35,
+    "baseline_arousal": 3.6,
+    "state_anxiety_stai_s": 41,
+    "bf_openness": 4.59,
+    "bf_conscientiousness": 8.04,
+    "bf_extraversion": 4.27,
+    "bf_agreeableness": 4.97,
+    "bf_neuroticism": 5.34
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 6.5,
+    "caffeine_today_mg": 84.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "loss of a pet"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419209. 25-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 5.2/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "Recent stressors: loss of a pet. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 4.6/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 5.0/10 (moderate)\n- Neuroticism: 5.3/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 6.5 hours last night. Has had about 84 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 25-year-old call center agent. I've been dealing with loss of a pet. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419209. 25-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 5.2/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nRecent stressors: loss of a pet. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 4.6/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 5.0/10 (moderate)\n- Neuroticism: 5.3/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 6.5 hours last night. Has had about 84 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 25-year-old call center agent. I've been dealing with loss of a pet. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+}

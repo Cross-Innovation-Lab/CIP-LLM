@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419747",
+  "seed": 20260419747,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.7,
+    "worry_proneness": 5.78,
+    "interoceptive_awareness": 4.77,
+    "body_vigilance": 5.53,
+    "baseline_arousal": 5.11,
+    "state_anxiety_stai_s": 47,
+    "bf_openness": 4.69,
+    "bf_conscientiousness": 3.29,
+    "bf_extraversion": 4.81,
+    "bf_agreeableness": 5.99,
+    "bf_neuroticism": 7.18
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 7.3,
+    "caffeine_today_mg": 5.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419747. 25-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 4.8/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 4.7/10 (moderate)\n- Conscientiousness: 3.3/10 (low)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 7.2/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I worry about physical symptoms more than I understand them.",
+    "current-day_state": "Slept 7.3 hours last night. Has had about 5 mg of caffeine today. Current mood: uneasy.",
+    "self-introduction": "\"Hi, I'm 25 and I work as a postdoctoral researcher. Life's been relatively steady lately. Lately I've been feeling uneasy. I slept okay last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419747. 25-year-old Male, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 4.8/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Male\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 4.7/10 (moderate)\n- Conscientiousness: 3.3/10 (low)\n- Extraversion: 4.8/10 (moderate)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 7.2/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI worry about physical symptoms more than I understand them.\n\n[Current-Day State]\nSlept 7.3 hours last night. Has had about 5 mg of caffeine today. Current mood: uneasy.\n\n[Self-introduction]\n\"Hi, I'm 25 and I work as a postdoctoral researcher. Life's been relatively steady lately. Lately I've been feeling uneasy. I slept okay last night and had no coffee yet.\""
+}

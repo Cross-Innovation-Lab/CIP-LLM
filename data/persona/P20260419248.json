@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419248",
+  "seed": 20260419248,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.61,
+    "worry_proneness": 7.77,
+    "interoceptive_awareness": 4.39,
+    "body_vigilance": 3.6,
+    "baseline_arousal": 6.63,
+    "state_anxiety_stai_s": 64,
+    "bf_openness": 6.45,
+    "bf_conscientiousness": 2.71,
+    "bf_extraversion": 5.8,
+    "bf_agreeableness": 6.54,
+    "bf_neuroticism": 7.12
+  },
+  "categorical": {
+    "age": 46,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "delivery driver",
+    "sleep_hours": 5.8,
+    "caffeine_today_mg": 68.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "on edge"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419248. 46-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 64/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.6/10 (moderate); interoceptive awareness 4.4/10 (moderate).",
+    "demographics": "- Age: 46\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.5/10 (moderate)\n- Conscientiousness: 2.7/10 (low)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 7.1/10 (high)",
+    "coping_&_worry_style": "Finds it hard to stop anxious thoughts once they start. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 5.8 hours last night. Has had about 68 mg of caffeine today. Menstrual phase: follicular. Current mood: on edge.",
+    "self-introduction": "\"Hi, I'm 46 and I work as a delivery driver. Life's been relatively steady lately. Lately I've been feeling on edge. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419248. 46-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 64/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.6/10 (moderate); interoceptive awareness 4.4/10 (moderate).\n\n[Demographics]\n- Age: 46\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.5/10 (moderate)\n- Conscientiousness: 2.7/10 (low)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 7.1/10 (high)\n\n[Coping & Worry Style]\nFinds it hard to stop anxious thoughts once they start. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 5.8 hours last night. Has had about 68 mg of caffeine today. Menstrual phase: follicular. Current mood: on edge.\n\n[Self-introduction]\n\"Hi, I'm 46 and I work as a delivery driver. Life's been relatively steady lately. Lately I've been feeling on edge. I didn't sleep great last night and had one cup of coffee.\""
+}

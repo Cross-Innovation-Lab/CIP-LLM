@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419963",
+  "seed": 20260419963,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 1.33,
+    "worry_proneness": 1.93,
+    "interoceptive_awareness": 6.76,
+    "body_vigilance": 4.38,
+    "baseline_arousal": 1.27,
+    "state_anxiety_stai_s": 23,
+    "bf_openness": 5.41,
+    "bf_conscientiousness": 6.1,
+    "bf_extraversion": 6.6,
+    "bf_agreeableness": 4.08,
+    "bf_neuroticism": 3.06
+  },
+  "categorical": {
+    "age": 20,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "retail associate",
+    "sleep_hours": 7.3,
+    "caffeine_today_mg": 99.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [],
+    "mood_word": "content"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419963. 20-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 23/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.3/10 (low); interoceptive awareness 6.8/10 (moderate).",
+    "demographics": "- Age: 20\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.4/10 (moderate)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 6.6/10 (moderate)\n- Agreeableness: 4.1/10 (moderate)\n- Neuroticism: 3.1/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 7.3 hours last night. Has had about 99 mg of caffeine today. Menstrual phase: ovulatory. Current mood: content.",
+    "self-introduction": "\"Hi, I'm 20 and I work as a retail associate. Life's been relatively steady lately. Lately I've been feeling content. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419963. 20-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 23/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.3/10 (low); interoceptive awareness 6.8/10 (moderate).\n\n[Demographics]\n- Age: 20\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.4/10 (moderate)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 6.6/10 (moderate)\n- Agreeableness: 4.1/10 (moderate)\n- Neuroticism: 3.1/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 7.3 hours last night. Has had about 99 mg of caffeine today. Menstrual phase: ovulatory. Current mood: content.\n\n[Self-introduction]\n\"Hi, I'm 20 and I work as a retail associate. Life's been relatively steady lately. Lately I've been feeling content. I slept okay last night and had one cup of coffee.\""
+}

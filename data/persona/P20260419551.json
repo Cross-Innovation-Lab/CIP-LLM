@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419551",
+  "seed": 20260419551,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.54,
+    "worry_proneness": 5.34,
+    "interoceptive_awareness": 4.71,
+    "body_vigilance": 2.52,
+    "baseline_arousal": 2.32,
+    "state_anxiety_stai_s": 35,
+    "bf_openness": 7.24,
+    "bf_conscientiousness": 5.47,
+    "bf_extraversion": 3.36,
+    "bf_agreeableness": 6.07,
+    "bf_neuroticism": 5.5
+  },
+  "categorical": {
+    "age": 19,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "unemployed",
+    "sleep_hours": 7.9,
+    "caffeine_today_mg": 113.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419551. 19-year-old Female, working as unemployed.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 4.7/10 (moderate).",
+    "demographics": "- Age: 19\n- Gender: Female\n- Education: HighSchool\n- Occupation: unemployed",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 7.2/10 (high)\n- Conscientiousness: 5.5/10 (moderate)\n- Extraversion: 3.4/10 (low)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 7.9 hours last night. Has had about 113 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"I'm a 19-year-old unemployed. Life's been relatively steady lately. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419551. 19-year-old Female, working as unemployed.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 4.7/10 (moderate).\n\n[Demographics]\n- Age: 19\n- Gender: Female\n- Education: HighSchool\n- Occupation: unemployed\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 7.2/10 (high)\n- Conscientiousness: 5.5/10 (moderate)\n- Extraversion: 3.4/10 (low)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 7.9 hours last night. Has had about 113 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 19-year-old unemployed. Life's been relatively steady lately. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+}

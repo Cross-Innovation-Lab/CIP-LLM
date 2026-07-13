@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419941",
+  "seed": 20260419941,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.85,
+    "worry_proneness": 6.11,
+    "interoceptive_awareness": 4.82,
+    "body_vigilance": 5.36,
+    "baseline_arousal": 5.08,
+    "state_anxiety_stai_s": 41,
+    "bf_openness": 5.92,
+    "bf_conscientiousness": 5.75,
+    "bf_extraversion": 5.48,
+    "bf_agreeableness": 5.5,
+    "bf_neuroticism": 3.21
+  },
+  "categorical": {
+    "age": 21,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "student",
+    "sleep_hours": 9.7,
+    "caffeine_today_mg": 78.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [
+      "recent illness recovery"
+    ],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419941. 21-year-old Female, working as student.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.8/10 (moderate).",
+    "demographics": "- Age: 21\n- Gender: Female\n- Education: SomeCollege\n- Occupation: student",
+    "psychosocial_backdrop": "Recent stressors: recent illness recovery. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.9/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 5.5/10 (moderate)\n- Neuroticism: 3.2/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 9.7 hours last night. Has had about 78 mg of caffeine today. Menstrual phase: ovulatory. Current mood: relaxed.",
+    "self-introduction": "\"I'm a 21-year-old student. I've been dealing with recent illness recovery. Today I feel relaxed, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419941. 21-year-old Female, working as student.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.8/10 (moderate).\n\n[Demographics]\n- Age: 21\n- Gender: Female\n- Education: SomeCollege\n- Occupation: student\n\n[Psychosocial Backdrop]\nRecent stressors: recent illness recovery. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.9/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 5.5/10 (moderate)\n- Neuroticism: 3.2/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 9.7 hours last night. Has had about 78 mg of caffeine today. Menstrual phase: ovulatory. Current mood: relaxed.\n\n[Self-introduction]\n\"I'm a 21-year-old student. I've been dealing with recent illness recovery. Today I feel relaxed, slept well last night, and one cup of coffee so far.\""
+}

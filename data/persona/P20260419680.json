@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419680",
+  "seed": 20260419680,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.39,
+    "worry_proneness": 4.86,
+    "interoceptive_awareness": 7.52,
+    "body_vigilance": 3.96,
+    "baseline_arousal": 3.11,
+    "state_anxiety_stai_s": 37,
+    "bf_openness": 5.54,
+    "bf_conscientiousness": 7.44,
+    "bf_extraversion": 5.41,
+    "bf_agreeableness": 9.64,
+    "bf_neuroticism": 2.88
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 7.4,
+    "caffeine_today_mg": 130.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419680. 18-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.4/10 (low); interoceptive awareness 7.5/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.5/10 (moderate)\n- Conscientiousness: 7.4/10 (high)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 9.6/10 (high)\n- Neuroticism: 2.9/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 7.4 hours last night. Has had about 130 mg of caffeine today. Current mood: calm.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling calm. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419680. 18-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.4/10 (low); interoceptive awareness 7.5/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.5/10 (moderate)\n- Conscientiousness: 7.4/10 (high)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 9.6/10 (high)\n- Neuroticism: 2.9/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 7.4 hours last night. Has had about 130 mg of caffeine today. Current mood: calm.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling calm. I slept okay last night and had one cup of coffee.\""
+}

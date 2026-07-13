@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419401",
+  "seed": 20260419401,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.01,
+    "worry_proneness": 4.65,
+    "interoceptive_awareness": 8.96,
+    "body_vigilance": 8.63,
+    "baseline_arousal": 4.21,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 6.95,
+    "bf_conscientiousness": 6.11,
+    "bf_extraversion": 5.22,
+    "bf_agreeableness": 5.9,
+    "bf_neuroticism": 7.52
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 6.3,
+    "caffeine_today_mg": 169.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "caring for an aging parent"
+    ],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419401. 24-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 9.0/10 (high).",
+    "demographics": "- Age: 24\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "Recent stressors: caring for an aging parent. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 7.0/10 (moderate)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 7.5/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 6.3 hours last night. Has had about 169 mg of caffeine today. Current mood: worn out.",
+    "self-introduction": "\"Hi, I'm 24 and I work as a call center agent. I've been dealing with caring for an aging parent. Lately I've been feeling worn out. I slept okay last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419401. 24-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 9.0/10 (high).\n\n[Demographics]\n- Age: 24\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nRecent stressors: caring for an aging parent. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 7.0/10 (moderate)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 7.5/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 6.3 hours last night. Has had about 169 mg of caffeine today. Current mood: worn out.\n\n[Self-introduction]\n\"Hi, I'm 24 and I work as a call center agent. I've been dealing with caring for an aging parent. Lately I've been feeling worn out. I slept okay last night and had a couple of coffees.\""
+}

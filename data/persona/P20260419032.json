@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419032",
+  "seed": 20260419032,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.0,
+    "worry_proneness": 3.93,
+    "interoceptive_awareness": 4.41,
+    "body_vigilance": 2.59,
+    "baseline_arousal": 1.27,
+    "state_anxiety_stai_s": 30,
+    "bf_openness": 7.38,
+    "bf_conscientiousness": 5.16,
+    "bf_extraversion": 6.26,
+    "bf_agreeableness": 5.87,
+    "bf_neuroticism": 3.75
+  },
+  "categorical": {
+    "age": 27,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 8.2,
+    "caffeine_today_mg": 108.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419032. 27-year-old Female, working as call center agent.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 4.4/10 (moderate).",
+    "demographics": "- Age: 27\n- Gender: Female\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 7.4/10 (high)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 8.2 hours last night. Has had about 108 mg of caffeine today. Menstrual phase: menstrual. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 27 and I work as a call center agent. Life's been relatively steady lately. Lately I've been feeling okay. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419032. 27-year-old Female, working as call center agent.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 4.4/10 (moderate).\n\n[Demographics]\n- Age: 27\n- Gender: Female\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 7.4/10 (high)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 8.2 hours last night. Has had about 108 mg of caffeine today. Menstrual phase: menstrual. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 27 and I work as a call center agent. Life's been relatively steady lately. Lately I've been feeling okay. I slept well last night and had one cup of coffee.\""
+}

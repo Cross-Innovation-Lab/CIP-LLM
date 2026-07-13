@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419091",
+  "seed": 20261519082,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.92,
+    "worry_proneness": 4.22,
+    "interoceptive_awareness": 6.82,
+    "body_vigilance": 3.36,
+    "baseline_arousal": 5.79,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 4.56,
+    "bf_conscientiousness": 5.96,
+    "bf_extraversion": 5.24,
+    "bf_agreeableness": 6.55,
+    "bf_neuroticism": 4.1
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 5.9,
+    "caffeine_today_mg": 87.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "breakup"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419091. 28-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 6.8/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "Recent stressors: breakup. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 4.6/10 (moderate)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 4.1/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 5.9 hours last night. Has had about 87 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 28 and I work as a nurse. I've been dealing with breakup. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419091. 28-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 6.8/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nRecent stressors: breakup. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 4.6/10 (moderate)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 4.1/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 5.9 hours last night. Has had about 87 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 28 and I work as a nurse. I've been dealing with breakup. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+}

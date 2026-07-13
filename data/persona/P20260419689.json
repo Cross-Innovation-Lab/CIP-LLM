@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419689",
+  "seed": 20260419689,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.1,
+    "worry_proneness": 3.76,
+    "interoceptive_awareness": 5.27,
+    "body_vigilance": 2.49,
+    "baseline_arousal": 3.15,
+    "state_anxiety_stai_s": 30,
+    "bf_openness": 4.08,
+    "bf_conscientiousness": 5.91,
+    "bf_extraversion": 3.2,
+    "bf_agreeableness": 6.13,
+    "bf_neuroticism": 4.9
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "food service worker",
+    "sleep_hours": 5.0,
+    "caffeine_today_mg": 240.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419689. 18-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 5.3/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.1/10 (moderate)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 3.2/10 (low)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 4.9/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 5.0 hours last night. Has had about 240 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a food service worker. Life's been relatively steady lately. Lately I've been feeling a bit tired. I didn't sleep great last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419689. 18-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 5.3/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.1/10 (moderate)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 3.2/10 (low)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 4.9/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 5.0 hours last night. Has had about 240 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a food service worker. Life's been relatively steady lately. Lately I've been feeling a bit tired. I didn't sleep great last night and had a couple of coffees.\""
+}

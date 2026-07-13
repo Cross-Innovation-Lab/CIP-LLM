@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419278",
+  "seed": 20260419278,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.69,
+    "worry_proneness": 6.13,
+    "interoceptive_awareness": 7.42,
+    "body_vigilance": 2.77,
+    "baseline_arousal": 4.92,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 4.93,
+    "bf_conscientiousness": 4.87,
+    "bf_extraversion": 3.37,
+    "bf_agreeableness": 4.65,
+    "bf_neuroticism": 5.3
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 6.8,
+    "caffeine_today_mg": 90.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [
+      "relationship conflict",
+      "heavy deadline at work"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419278. 23-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 7.4/10 (high).",
+    "demographics": "- Age: 23\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "Recent stressors: relationship conflict, heavy deadline at work. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.9/10 (moderate)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 3.4/10 (low)\n- Agreeableness: 4.7/10 (moderate)\n- Neuroticism: 5.3/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 6.8 hours last night. Has had about 90 mg of caffeine today. Menstrual phase: menstrual. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 23-year-old marketing coordinator. I've been dealing with relationship conflict, heavy deadline at work. Today I feel a bit tired, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419278. 23-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 7.4/10 (high).\n\n[Demographics]\n- Age: 23\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: relationship conflict, heavy deadline at work. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.9/10 (moderate)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 3.4/10 (low)\n- Agreeableness: 4.7/10 (moderate)\n- Neuroticism: 5.3/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 6.8 hours last night. Has had about 90 mg of caffeine today. Menstrual phase: menstrual. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 23-year-old marketing coordinator. I've been dealing with relationship conflict, heavy deadline at work. Today I feel a bit tired, slept okay last night, and one cup of coffee so far.\""
+}

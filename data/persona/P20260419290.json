@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419290",
+  "seed": 20260419290,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.88,
+    "worry_proneness": 3.22,
+    "interoceptive_awareness": 5.4,
+    "body_vigilance": 5.68,
+    "baseline_arousal": 5.25,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 7.54,
+    "bf_conscientiousness": 6.01,
+    "bf_extraversion": 5.42,
+    "bf_agreeableness": 6.21,
+    "bf_neuroticism": 3.27
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 7.2,
+    "caffeine_today_mg": 170.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "financial pressure"
+    ],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419290. 24-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 5.4/10 (moderate).",
+    "demographics": "- Age: 24\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "Recent stressors: financial pressure. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 7.5/10 (high)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 6.2/10 (moderate)\n- Neuroticism: 3.3/10 (low)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Body sensations bother me even when I can't quite pinpoint what they are.",
+    "current-day_state": "Slept 7.2 hours last night. Has had about 170 mg of caffeine today. Current mood: calm.",
+    "self-introduction": "\"Hi, I'm 24 and I work as a university lecturer. I've been dealing with financial pressure. Lately I've been feeling calm. I slept okay last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419290. 24-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.9/10 (moderate); interoceptive awareness 5.4/10 (moderate).\n\n[Demographics]\n- Age: 24\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nRecent stressors: financial pressure. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 7.5/10 (high)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 6.2/10 (moderate)\n- Neuroticism: 3.3/10 (low)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nBody sensations bother me even when I can't quite pinpoint what they are.\n\n[Current-Day State]\nSlept 7.2 hours last night. Has had about 170 mg of caffeine today. Current mood: calm.\n\n[Self-introduction]\n\"Hi, I'm 24 and I work as a university lecturer. I've been dealing with financial pressure. Lately I've been feeling calm. I slept okay last night and had a couple of coffees.\""
+}

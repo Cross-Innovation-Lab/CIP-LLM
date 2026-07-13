@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419355",
+  "seed": 20260419355,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.61,
+    "worry_proneness": 3.88,
+    "interoceptive_awareness": 6.37,
+    "body_vigilance": 3.14,
+    "baseline_arousal": 2.75,
+    "state_anxiety_stai_s": 36,
+    "bf_openness": 3.69,
+    "bf_conscientiousness": 5.81,
+    "bf_extraversion": 4.14,
+    "bf_agreeableness": 6.11,
+    "bf_neuroticism": 3.18
+  },
+  "categorical": {
+    "age": 32,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "data scientist",
+    "sleep_hours": 7.7,
+    "caffeine_today_mg": 85.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419355. 32-year-old Male, working as data scientist.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.6/10 (moderate); interoceptive awareness 6.4/10 (moderate).",
+    "demographics": "- Age: 32\n- Gender: Male\n- Education: Graduate\n- Occupation: data scientist",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 3.7/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 4.1/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 3.2/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm tuned in to my body, but I take sensations in stride.",
+    "current-day_state": "Slept 7.7 hours last night. Has had about 85 mg of caffeine today. Current mood: relaxed.",
+    "self-introduction": "\"I'm a 32-year-old data scientist. Life's been relatively steady lately. Today I feel relaxed, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419355. 32-year-old Male, working as data scientist.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.6/10 (moderate); interoceptive awareness 6.4/10 (moderate).\n\n[Demographics]\n- Age: 32\n- Gender: Male\n- Education: Graduate\n- Occupation: data scientist\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 3.7/10 (moderate)\n- Conscientiousness: 5.8/10 (moderate)\n- Extraversion: 4.1/10 (moderate)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 3.2/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm tuned in to my body, but I take sensations in stride.\n\n[Current-Day State]\nSlept 7.7 hours last night. Has had about 85 mg of caffeine today. Current mood: relaxed.\n\n[Self-introduction]\n\"I'm a 32-year-old data scientist. Life's been relatively steady lately. Today I feel relaxed, slept well last night, and one cup of coffee so far.\""
+}

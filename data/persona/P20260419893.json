@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419893",
+  "seed": 20260419893,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.75,
+    "worry_proneness": 4.55,
+    "interoceptive_awareness": 4.02,
+    "body_vigilance": 3.27,
+    "baseline_arousal": 3.29,
+    "state_anxiety_stai_s": 43,
+    "bf_openness": 5.41,
+    "bf_conscientiousness": 6.15,
+    "bf_extraversion": 6.77,
+    "bf_agreeableness": 5.66,
+    "bf_neuroticism": 3.85
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 5.7,
+    "caffeine_today_mg": 18.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "job transition"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419893. 24-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.0/10 (moderate).",
+    "demographics": "- Age: 24\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "Recent stressors: job transition. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.4/10 (moderate)\n- Conscientiousness: 6.2/10 (moderate)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 3.9/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 5.7 hours last night. Has had about 18 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 24-year-old teacher. I've been dealing with job transition. Today I feel focused, didn't sleep great last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419893. 24-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 43/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.8/10 (moderate); interoceptive awareness 4.0/10 (moderate).\n\n[Demographics]\n- Age: 24\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nRecent stressors: job transition. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.4/10 (moderate)\n- Conscientiousness: 6.2/10 (moderate)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 5.7/10 (moderate)\n- Neuroticism: 3.9/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 5.7 hours last night. Has had about 18 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 24-year-old teacher. I've been dealing with job transition. Today I feel focused, didn't sleep great last night, and no coffee yet so far.\""
+}

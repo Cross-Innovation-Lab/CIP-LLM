@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419374",
+  "seed": 20260419374,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.03,
+    "worry_proneness": 4.42,
+    "interoceptive_awareness": 3.8,
+    "body_vigilance": 3.43,
+    "baseline_arousal": 1.0,
+    "state_anxiety_stai_s": 26,
+    "bf_openness": 6.78,
+    "bf_conscientiousness": 7.95,
+    "bf_extraversion": 6.76,
+    "bf_agreeableness": 4.64,
+    "bf_neuroticism": 3.43
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 7.3,
+    "caffeine_today_mg": 87.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "heavy deadline at work"
+    ],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419374. 28-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 26/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.0/10 (low); interoceptive awareness 3.8/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.8/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 3.4/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 7.3 hours last night. Has had about 87 mg of caffeine today. Current mood: relaxed.",
+    "self-introduction": "\"Hi, I'm 28 and I work as a marketing coordinator. I've been dealing with heavy deadline at work. Lately I've been feeling relaxed. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419374. 28-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 26/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.0/10 (low); interoceptive awareness 3.8/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.8/10 (moderate)\n- Conscientiousness: 8.0/10 (high)\n- Extraversion: 6.8/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 3.4/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 7.3 hours last night. Has had about 87 mg of caffeine today. Current mood: relaxed.\n\n[Self-introduction]\n\"Hi, I'm 28 and I work as a marketing coordinator. I've been dealing with heavy deadline at work. Lately I've been feeling relaxed. I slept okay last night and had one cup of coffee.\""
+}

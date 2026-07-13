@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419550",
+  "seed": 20260419550,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.87,
+    "worry_proneness": 6.32,
+    "interoceptive_awareness": 4.13,
+    "body_vigilance": 5.61,
+    "baseline_arousal": 5.32,
+    "state_anxiety_stai_s": 52,
+    "bf_openness": 5.19,
+    "bf_conscientiousness": 3.28,
+    "bf_extraversion": 6.27,
+    "bf_agreeableness": 6.03,
+    "bf_neuroticism": 5.01
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 3.8,
+    "caffeine_today_mg": 116.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [
+      "relationship conflict"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419550. 28-year-old Female, working as teacher.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.9/10 (moderate); interoceptive awareness 4.1/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Female\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "Recent stressors: relationship conflict. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 5.2/10 (moderate)\n- Conscientiousness: 3.3/10 (low)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 5.0/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Sometimes my chest feels uncomfortable and I get anxious without knowing exactly why.",
+    "current-day_state": "Slept 3.8 hours last night. Has had about 116 mg of caffeine today. Menstrual phase: menstrual. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 28 and I work as a teacher. I've been dealing with relationship conflict. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419550. 28-year-old Female, working as teacher.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.9/10 (moderate); interoceptive awareness 4.1/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Female\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nRecent stressors: relationship conflict. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 5.2/10 (moderate)\n- Conscientiousness: 3.3/10 (low)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 5.0/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nSometimes my chest feels uncomfortable and I get anxious without knowing exactly why.\n\n[Current-Day State]\nSlept 3.8 hours last night. Has had about 116 mg of caffeine today. Menstrual phase: menstrual. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 28 and I work as a teacher. I've been dealing with relationship conflict. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+}

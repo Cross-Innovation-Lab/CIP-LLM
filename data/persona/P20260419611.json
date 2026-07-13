@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419611",
+  "seed": 20260419611,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.12,
+    "worry_proneness": 4.78,
+    "interoceptive_awareness": 4.77,
+    "body_vigilance": 6.89,
+    "baseline_arousal": 6.67,
+    "state_anxiety_stai_s": 60,
+    "bf_openness": 6.45,
+    "bf_conscientiousness": 6.45,
+    "bf_extraversion": 7.66,
+    "bf_agreeableness": 5.28,
+    "bf_neuroticism": 6.25
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 4.6,
+    "caffeine_today_mg": 226.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "financial pressure"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419611. 28-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 60/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.1/10 (high); interoceptive awareness 4.8/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "Recent stressors: financial pressure. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.5/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 7.7/10 (high)\n- Agreeableness: 5.3/10 (moderate)\n- Neuroticism: 6.2/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "When something feels off, I get tense even if it's vague.",
+    "current-day_state": "Slept 4.6 hours last night. Has had about 226 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 28 and I work as a call center agent. I've been dealing with financial pressure. Lately I've been feeling a bit tired. I didn't sleep great last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419611. 28-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 60/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.1/10 (high); interoceptive awareness 4.8/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nRecent stressors: financial pressure. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.5/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 7.7/10 (high)\n- Agreeableness: 5.3/10 (moderate)\n- Neuroticism: 6.2/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nWhen something feels off, I get tense even if it's vague.\n\n[Current-Day State]\nSlept 4.6 hours last night. Has had about 226 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 28 and I work as a call center agent. I've been dealing with financial pressure. Lately I've been feeling a bit tired. I didn't sleep great last night and had a couple of coffees.\""
+}

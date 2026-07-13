@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419642",
+  "seed": 20260419642,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.53,
+    "worry_proneness": 8.4,
+    "interoceptive_awareness": 5.53,
+    "body_vigilance": 6.4,
+    "baseline_arousal": 4.98,
+    "state_anxiety_stai_s": 60,
+    "bf_openness": 5.2,
+    "bf_conscientiousness": 5.2,
+    "bf_extraversion": 2.76,
+    "bf_agreeableness": 4.86,
+    "bf_neuroticism": 8.46
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 6.6,
+    "caffeine_today_mg": 373.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [
+      "family member illness",
+      "heavy deadline at work"
+    ],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419642. 18-year-old Female, working as nurse.\nState anxiety anchor (STAI-S): 60/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.5/10 (high); interoceptive awareness 5.5/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "Recent stressors: family member illness, heavy deadline at work. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 5.2/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 2.8/10 (low)\n- Agreeableness: 4.9/10 (moderate)\n- Neuroticism: 8.5/10 (high)",
+    "coping_&_worry_style": "Tends to worry about many things throughout the day. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 6.6 hours last night. Has had about 373 mg of caffeine today. Menstrual phase: follicular. Current mood: worn out.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a nurse. I've been dealing with family member illness, heavy deadline at work. Lately I've been feeling worn out. I slept okay last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419642. 18-year-old Female, working as nurse.\nState anxiety anchor (STAI-S): 60/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.5/10 (high); interoceptive awareness 5.5/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nRecent stressors: family member illness, heavy deadline at work. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 5.2/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 2.8/10 (low)\n- Agreeableness: 4.9/10 (moderate)\n- Neuroticism: 8.5/10 (high)\n\n[Coping & Worry Style]\nTends to worry about many things throughout the day. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 6.6 hours last night. Has had about 373 mg of caffeine today. Menstrual phase: follicular. Current mood: worn out.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a nurse. I've been dealing with family member illness, heavy deadline at work. Lately I've been feeling worn out. I slept okay last night and had a couple of coffees.\""
+}

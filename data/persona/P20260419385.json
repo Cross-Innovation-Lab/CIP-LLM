@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419385",
+  "seed": 20260419385,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.0,
+    "worry_proneness": 7.81,
+    "interoceptive_awareness": 3.15,
+    "body_vigilance": 4.0,
+    "baseline_arousal": 5.85,
+    "state_anxiety_stai_s": 54,
+    "bf_openness": 4.14,
+    "bf_conscientiousness": 4.51,
+    "bf_extraversion": 5.14,
+    "bf_agreeableness": 6.74,
+    "bf_neuroticism": 9.54
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "unemployed",
+    "sleep_hours": 8.1,
+    "caffeine_today_mg": 141.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "caring for an aging parent"
+    ],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419385. 26-year-old Male, working as unemployed.\nState anxiety anchor (STAI-S): 54/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.0/10 (moderate); interoceptive awareness 3.1/10 (low).",
+    "demographics": "- Age: 26\n- Gender: Male\n- Education: HighSchool\n- Occupation: unemployed",
+    "psychosocial_backdrop": "Recent stressors: caring for an aging parent. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 4.1/10 (moderate)\n- Conscientiousness: 4.5/10 (moderate)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 6.7/10 (moderate)\n- Neuroticism: 9.5/10 (high)",
+    "coping_&_worry_style": "Replays conversations and decisions often. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 8.1 hours last night. Has had about 141 mg of caffeine today. Current mood: worn out.",
+    "self-introduction": "\"Hi, I'm 26 and I work as a unemployed. I've been dealing with caring for an aging parent. Lately I've been feeling worn out. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419385. 26-year-old Male, working as unemployed.\nState anxiety anchor (STAI-S): 54/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.0/10 (moderate); interoceptive awareness 3.1/10 (low).\n\n[Demographics]\n- Age: 26\n- Gender: Male\n- Education: HighSchool\n- Occupation: unemployed\n\n[Psychosocial Backdrop]\nRecent stressors: caring for an aging parent. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 4.1/10 (moderate)\n- Conscientiousness: 4.5/10 (moderate)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 6.7/10 (moderate)\n- Neuroticism: 9.5/10 (high)\n\n[Coping & Worry Style]\nReplays conversations and decisions often. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 8.1 hours last night. Has had about 141 mg of caffeine today. Current mood: worn out.\n\n[Self-introduction]\n\"Hi, I'm 26 and I work as a unemployed. I've been dealing with caring for an aging parent. Lately I've been feeling worn out. I slept well last night and had one cup of coffee.\""
+}

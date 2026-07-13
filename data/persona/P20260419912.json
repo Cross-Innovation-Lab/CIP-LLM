@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419912",
+  "seed": 20260419912,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.51,
+    "worry_proneness": 2.97,
+    "interoceptive_awareness": 5.35,
+    "body_vigilance": 6.42,
+    "baseline_arousal": 3.44,
+    "state_anxiety_stai_s": 32,
+    "bf_openness": 5.0,
+    "bf_conscientiousness": 4.42,
+    "bf_extraversion": 6.0,
+    "bf_agreeableness": 6.34,
+    "bf_neuroticism": 5.34
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "food service worker",
+    "sleep_hours": 7.6,
+    "caffeine_today_mg": 218.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419912. 23-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 5.3/10 (moderate).",
+    "demographics": "- Age: 23\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.0/10 (moderate)\n- Conscientiousness: 4.4/10 (moderate)\n- Extraversion: 6.0/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 5.3/10 (moderate)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "Body sensations bother me even when I can't quite pinpoint what they are.",
+    "current-day_state": "Slept 7.6 hours last night. Has had about 218 mg of caffeine today. Menstrual phase: follicular. Current mood: neutral.",
+    "self-introduction": "\"I'm a 23-year-old food service worker. Life's been relatively steady lately. Today I feel neutral, slept well last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419912. 23-year-old Female, working as food service worker.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 5.3/10 (moderate).\n\n[Demographics]\n- Age: 23\n- Gender: Female\n- Education: HighSchool\n- Occupation: food service worker\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.0/10 (moderate)\n- Conscientiousness: 4.4/10 (moderate)\n- Extraversion: 6.0/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 5.3/10 (moderate)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nBody sensations bother me even when I can't quite pinpoint what they are.\n\n[Current-Day State]\nSlept 7.6 hours last night. Has had about 218 mg of caffeine today. Menstrual phase: follicular. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 23-year-old food service worker. Life's been relatively steady lately. Today I feel neutral, slept well last night, and a couple of coffees so far.\""
+}

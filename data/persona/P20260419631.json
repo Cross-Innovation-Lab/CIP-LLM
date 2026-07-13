@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419631",
+  "seed": 20260419631,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.71,
+    "worry_proneness": 3.1,
+    "interoceptive_awareness": 5.54,
+    "body_vigilance": 5.55,
+    "baseline_arousal": 1.29,
+    "state_anxiety_stai_s": 30,
+    "bf_openness": 6.65,
+    "bf_conscientiousness": 8.3,
+    "bf_extraversion": 5.47,
+    "bf_agreeableness": 4.5,
+    "bf_neuroticism": 3.82
+  },
+  "categorical": {
+    "age": 27,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 6.0,
+    "caffeine_today_mg": 115.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419631. 27-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.7/10 (moderate); interoceptive awareness 5.5/10 (moderate).",
+    "demographics": "- Age: 27\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 6.7/10 (moderate)\n- Conscientiousness: 8.3/10 (high)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 6.0 hours last night. Has had about 115 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 27-year-old project coordinator. Life's been relatively steady lately. Today I feel a bit tired, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419631. 27-year-old Male, working as project coordinator.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.7/10 (moderate); interoceptive awareness 5.5/10 (moderate).\n\n[Demographics]\n- Age: 27\n- Gender: Male\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 6.7/10 (moderate)\n- Conscientiousness: 8.3/10 (high)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 4.5/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 6.0 hours last night. Has had about 115 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 27-year-old project coordinator. Life's been relatively steady lately. Today I feel a bit tired, slept okay last night, and one cup of coffee so far.\""
+}

@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419053",
+  "seed": 20260419053,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.9,
+    "worry_proneness": 4.68,
+    "interoceptive_awareness": 7.89,
+    "body_vigilance": 8.01,
+    "baseline_arousal": 1.0,
+    "state_anxiety_stai_s": 22,
+    "bf_openness": 5.8,
+    "bf_conscientiousness": 5.66,
+    "bf_extraversion": 8.9,
+    "bf_agreeableness": 8.26,
+    "bf_neuroticism": 2.71
+  },
+  "categorical": {
+    "age": 19,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 8.0,
+    "caffeine_today_mg": 44.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [
+      "recent illness recovery"
+    ],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419053. 19-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 22/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.9/10 (low); interoceptive awareness 7.9/10 (high).",
+    "demographics": "- Age: 19\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "Recent stressors: recent illness recovery. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.8/10 (moderate)\n- Conscientiousness: 5.7/10 (moderate)\n- Extraversion: 8.9/10 (high)\n- Agreeableness: 8.3/10 (high)\n- Neuroticism: 2.7/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 8.0 hours last night. Has had about 44 mg of caffeine today. Menstrual phase: menstrual. Current mood: calm.",
+    "self-introduction": "\"Hi, I'm 19 and I work as a marketing coordinator. I've been dealing with recent illness recovery. Lately I've been feeling calm. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419053. 19-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 22/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.9/10 (low); interoceptive awareness 7.9/10 (high).\n\n[Demographics]\n- Age: 19\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: recent illness recovery. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.8/10 (moderate)\n- Conscientiousness: 5.7/10 (moderate)\n- Extraversion: 8.9/10 (high)\n- Agreeableness: 8.3/10 (high)\n- Neuroticism: 2.7/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 8.0 hours last night. Has had about 44 mg of caffeine today. Menstrual phase: menstrual. Current mood: calm.\n\n[Self-introduction]\n\"Hi, I'm 19 and I work as a marketing coordinator. I've been dealing with recent illness recovery. Lately I've been feeling calm. I slept well last night and had one cup of coffee.\""
+}

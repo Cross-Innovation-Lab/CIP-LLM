@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419495",
+  "seed": 20260419495,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.21,
+    "worry_proneness": 5.95,
+    "interoceptive_awareness": 7.8,
+    "body_vigilance": 6.66,
+    "baseline_arousal": 7.08,
+    "state_anxiety_stai_s": 58,
+    "bf_openness": 4.46,
+    "bf_conscientiousness": 5.96,
+    "bf_extraversion": 4.18,
+    "bf_agreeableness": 6.4,
+    "bf_neuroticism": 5.99
+  },
+  "categorical": {
+    "age": 22,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "student",
+    "sleep_hours": 5.9,
+    "caffeine_today_mg": 167.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "exam stress"
+    ],
+    "mood_word": "neutral and jittery"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419495. 22-year-old Male, working as student.\nState anxiety anchor (STAI-S): 58/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.2/10 (moderate); interoceptive awareness 7.8/10 (high).",
+    "demographics": "- Age: 22\n- Gender: Male\n- Education: SomeCollege\n- Occupation: student",
+    "psychosocial_backdrop": "Recent stressors: exam stress. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 4.5/10 (moderate)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 4.2/10 (moderate)\n- Agreeableness: 6.4/10 (moderate)\n- Neuroticism: 6.0/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 5.9 hours last night. Has had about 167 mg of caffeine today. Current mood: neutral and jittery.",
+    "self-introduction": "\"Hi, I'm 22 and I work as a student. I've been dealing with exam stress. Lately I've been feeling neutral and jittery. I didn't sleep great last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419495. 22-year-old Male, working as student.\nState anxiety anchor (STAI-S): 58/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.2/10 (moderate); interoceptive awareness 7.8/10 (high).\n\n[Demographics]\n- Age: 22\n- Gender: Male\n- Education: SomeCollege\n- Occupation: student\n\n[Psychosocial Backdrop]\nRecent stressors: exam stress. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 4.5/10 (moderate)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 4.2/10 (moderate)\n- Agreeableness: 6.4/10 (moderate)\n- Neuroticism: 6.0/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 5.9 hours last night. Has had about 167 mg of caffeine today. Current mood: neutral and jittery.\n\n[Self-introduction]\n\"Hi, I'm 22 and I work as a student. I've been dealing with exam stress. Lately I've been feeling neutral and jittery. I didn't sleep great last night and had a couple of coffees.\""
+}

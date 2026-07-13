@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419956",
+  "seed": 20260419956,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.11,
+    "worry_proneness": 1.86,
+    "interoceptive_awareness": 6.61,
+    "body_vigilance": 6.25,
+    "baseline_arousal": 4.06,
+    "state_anxiety_stai_s": 41,
+    "bf_openness": 5.84,
+    "bf_conscientiousness": 2.56,
+    "bf_extraversion": 5.14,
+    "bf_agreeableness": 6.35,
+    "bf_neuroticism": 4.84
+  },
+  "categorical": {
+    "age": 33,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 4.9,
+    "caffeine_today_mg": 90.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419956. 33-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.1/10 (moderate); interoceptive awareness 6.6/10 (moderate).",
+    "demographics": "- Age: 33\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 5.8/10 (moderate)\n- Conscientiousness: 2.6/10 (low)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 4.9 hours last night. Has had about 90 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 33 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling neutral. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419956. 33-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.1/10 (moderate); interoceptive awareness 6.6/10 (moderate).\n\n[Demographics]\n- Age: 33\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 5.8/10 (moderate)\n- Conscientiousness: 2.6/10 (low)\n- Extraversion: 5.1/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 4.9 hours last night. Has had about 90 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 33 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling neutral. I didn't sleep great last night and had one cup of coffee.\""
+}

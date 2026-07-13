@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419866",
+  "seed": 20260419866,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.33,
+    "worry_proneness": 4.48,
+    "interoceptive_awareness": 6.74,
+    "body_vigilance": 6.1,
+    "baseline_arousal": 4.67,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 5.44,
+    "bf_conscientiousness": 3.93,
+    "bf_extraversion": 2.29,
+    "bf_agreeableness": 5.56,
+    "bf_neuroticism": 5.53
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 8.1,
+    "caffeine_today_mg": 106.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [
+      "heavy deadline at work"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419866. 18-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.3/10 (low); interoceptive awareness 6.7/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 5.4/10 (moderate)\n- Conscientiousness: 3.9/10 (moderate)\n- Extraversion: 2.3/10 (low)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 8.1 hours last night. Has had about 106 mg of caffeine today. Menstrual phase: menstrual. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a marketing coordinator. I've been dealing with heavy deadline at work. Lately I've been feeling focused. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419866. 18-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.3/10 (low); interoceptive awareness 6.7/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 5.4/10 (moderate)\n- Conscientiousness: 3.9/10 (moderate)\n- Extraversion: 2.3/10 (low)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 8.1 hours last night. Has had about 106 mg of caffeine today. Menstrual phase: menstrual. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a marketing coordinator. I've been dealing with heavy deadline at work. Lately I've been feeling focused. I slept well last night and had one cup of coffee.\""
+}

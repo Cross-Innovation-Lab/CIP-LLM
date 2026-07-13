@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419020",
+  "seed": 20260419020,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.2,
+    "worry_proneness": 3.35,
+    "interoceptive_awareness": 3.37,
+    "body_vigilance": 2.14,
+    "baseline_arousal": 4.36,
+    "state_anxiety_stai_s": 42,
+    "bf_openness": 6.2,
+    "bf_conscientiousness": 6.5,
+    "bf_extraversion": 9.22,
+    "bf_agreeableness": 6.87,
+    "bf_neuroticism": 4.21
+  },
+  "categorical": {
+    "age": 29,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 6.1,
+    "caffeine_today_mg": 141.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419020. 29-year-old Female, working as teacher.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 3.4/10 (low).",
+    "demographics": "- Age: 29\n- Gender: Female\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.2/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 9.2/10 (high)\n- Agreeableness: 6.9/10 (moderate)\n- Neuroticism: 4.2/10 (moderate)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 6.1 hours last night. Has had about 141 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 29 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling okay. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419020. 29-year-old Female, working as teacher.\nState anxiety anchor (STAI-S): 42/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 3.4/10 (low).\n\n[Demographics]\n- Age: 29\n- Gender: Female\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.2/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 9.2/10 (high)\n- Agreeableness: 6.9/10 (moderate)\n- Neuroticism: 4.2/10 (moderate)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 6.1 hours last night. Has had about 141 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 29 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling okay. I slept okay last night and had one cup of coffee.\""
+}

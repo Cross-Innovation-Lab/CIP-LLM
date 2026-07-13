@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419546",
+  "seed": 20260419546,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.08,
+    "worry_proneness": 4.34,
+    "interoceptive_awareness": 7.54,
+    "body_vigilance": 4.58,
+    "baseline_arousal": 1.27,
+    "state_anxiety_stai_s": 20,
+    "bf_openness": 5.71,
+    "bf_conscientiousness": 5.3,
+    "bf_extraversion": 7.54,
+    "bf_agreeableness": 7.64,
+    "bf_neuroticism": 3.83
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "retail associate",
+    "sleep_hours": 5.9,
+    "caffeine_today_mg": 188.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419546. 18-year-old Male, working as retail associate.\nState anxiety anchor (STAI-S): 20/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 7.5/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: HighSchool\n- Occupation: retail associate",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.7/10 (moderate)\n- Conscientiousness: 5.3/10 (moderate)\n- Extraversion: 7.5/10 (high)\n- Agreeableness: 7.6/10 (high)\n- Neuroticism: 3.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 5.9 hours last night. Has had about 188 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"I'm a 18-year-old retail associate. Life's been relatively steady lately. Today I feel neutral, didn't sleep great last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419546. 18-year-old Male, working as retail associate.\nState anxiety anchor (STAI-S): 20/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 7.5/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: HighSchool\n- Occupation: retail associate\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.7/10 (moderate)\n- Conscientiousness: 5.3/10 (moderate)\n- Extraversion: 7.5/10 (high)\n- Agreeableness: 7.6/10 (high)\n- Neuroticism: 3.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 5.9 hours last night. Has had about 188 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 18-year-old retail associate. Life's been relatively steady lately. Today I feel neutral, didn't sleep great last night, and a couple of coffees so far.\""
+}

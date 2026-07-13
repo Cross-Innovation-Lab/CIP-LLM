@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419026",
+  "seed": 20260419026,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.87,
+    "worry_proneness": 7.9,
+    "interoceptive_awareness": 3.43,
+    "body_vigilance": 2.83,
+    "baseline_arousal": 4.05,
+    "state_anxiety_stai_s": 35,
+    "bf_openness": 3.17,
+    "bf_conscientiousness": 6.8,
+    "bf_extraversion": 6.27,
+    "bf_agreeableness": 7.68,
+    "bf_neuroticism": 5.29
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "graduate student",
+    "sleep_hours": 8.4,
+    "caffeine_today_mg": 94.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419026. 26-year-old Female, working as graduate student.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.9/10 (low); interoceptive awareness 3.4/10 (low).",
+    "demographics": "- Age: 26\n- Gender: Female\n- Education: Bachelor\n- Occupation: graduate student",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 3.2/10 (low)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 7.7/10 (high)\n- Neuroticism: 5.3/10 (moderate)",
+    "coping_&_worry_style": "Finds it hard to stop anxious thoughts once they start. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 8.4 hours last night. Has had about 94 mg of caffeine today. Menstrual phase: menstrual. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 26 and I work as a graduate student. Life's been relatively steady lately. Lately I've been feeling focused. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419026. 26-year-old Female, working as graduate student.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.9/10 (low); interoceptive awareness 3.4/10 (low).\n\n[Demographics]\n- Age: 26\n- Gender: Female\n- Education: Bachelor\n- Occupation: graduate student\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 3.2/10 (low)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 6.3/10 (moderate)\n- Agreeableness: 7.7/10 (high)\n- Neuroticism: 5.3/10 (moderate)\n\n[Coping & Worry Style]\nFinds it hard to stop anxious thoughts once they start. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 8.4 hours last night. Has had about 94 mg of caffeine today. Menstrual phase: menstrual. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 26 and I work as a graduate student. Life's been relatively steady lately. Lately I've been feeling focused. I slept well last night and had one cup of coffee.\""
+}

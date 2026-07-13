@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419814",
+  "seed": 20260419814,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.32,
+    "worry_proneness": 1.0,
+    "interoceptive_awareness": 5.65,
+    "body_vigilance": 4.23,
+    "baseline_arousal": 1.0,
+    "state_anxiety_stai_s": 20,
+    "bf_openness": 4.85,
+    "bf_conscientiousness": 2.73,
+    "bf_extraversion": 5.21,
+    "bf_agreeableness": 6.03,
+    "bf_neuroticism": 3.34
+  },
+  "categorical": {
+    "age": 22,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 7.2,
+    "caffeine_today_mg": 25.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "breakup"
+    ],
+    "mood_word": "content"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419814. 22-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 20/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.3/10 (low); interoceptive awareness 5.7/10 (moderate).",
+    "demographics": "- Age: 22\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "Recent stressors: breakup. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 4.8/10 (moderate)\n- Conscientiousness: 2.7/10 (low)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 3.3/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 7.2 hours last night. Has had about 25 mg of caffeine today. Current mood: content.",
+    "self-introduction": "\"Hi, I'm 22 and I work as a marketing coordinator. I've been dealing with breakup. Lately I've been feeling content. I slept okay last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419814. 22-year-old Male, working as marketing coordinator.\nState anxiety anchor (STAI-S): 20/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.3/10 (low); interoceptive awareness 5.7/10 (moderate).\n\n[Demographics]\n- Age: 22\n- Gender: Male\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: breakup. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 4.8/10 (moderate)\n- Conscientiousness: 2.7/10 (low)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 6.0/10 (moderate)\n- Neuroticism: 3.3/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 7.2 hours last night. Has had about 25 mg of caffeine today. Current mood: content.\n\n[Self-introduction]\n\"Hi, I'm 22 and I work as a marketing coordinator. I've been dealing with breakup. Lately I've been feeling content. I slept okay last night and had no coffee yet.\""
+}

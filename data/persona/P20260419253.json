@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419253",
+  "seed": 20260419253,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.57,
+    "worry_proneness": 4.08,
+    "interoceptive_awareness": 7.31,
+    "body_vigilance": 6.63,
+    "baseline_arousal": 3.83,
+    "state_anxiety_stai_s": 29,
+    "bf_openness": 4.3,
+    "bf_conscientiousness": 4.78,
+    "bf_extraversion": 4.41,
+    "bf_agreeableness": 6.87,
+    "bf_neuroticism": 3.75
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 7.8,
+    "caffeine_today_mg": 273.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "job transition"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419253. 18-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.6/10 (low); interoceptive awareness 7.3/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "Recent stressors: job transition. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 4.3/10 (moderate)\n- Conscientiousness: 4.8/10 (moderate)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 6.9/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 7.8 hours last night. Has had about 273 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 18-year-old university lecturer. I've been dealing with job transition. Today I feel a bit tired, slept well last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419253. 18-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.6/10 (low); interoceptive awareness 7.3/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nRecent stressors: job transition. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 4.3/10 (moderate)\n- Conscientiousness: 4.8/10 (moderate)\n- Extraversion: 4.4/10 (moderate)\n- Agreeableness: 6.9/10 (moderate)\n- Neuroticism: 3.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 7.8 hours last night. Has had about 273 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 18-year-old university lecturer. I've been dealing with job transition. Today I feel a bit tired, slept well last night, and a couple of coffees so far.\""
+}

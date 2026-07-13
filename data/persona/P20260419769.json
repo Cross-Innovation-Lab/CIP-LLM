@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419769",
+  "seed": 20260419769,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.31,
+    "worry_proneness": 3.47,
+    "interoceptive_awareness": 6.45,
+    "body_vigilance": 4.39,
+    "baseline_arousal": 3.5,
+    "state_anxiety_stai_s": 32,
+    "bf_openness": 6.88,
+    "bf_conscientiousness": 5.47,
+    "bf_extraversion": 6.1,
+    "bf_agreeableness": 3.16,
+    "bf_neuroticism": 4.47
+  },
+  "categorical": {
+    "age": 36,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 10.2,
+    "caffeine_today_mg": 67.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419769. 36-year-old Female, working as nurse.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.3/10 (low); interoceptive awareness 6.5/10 (moderate).",
+    "demographics": "- Age: 36\n- Gender: Female\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 6.9/10 (moderate)\n- Conscientiousness: 5.5/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 3.2/10 (low)\n- Neuroticism: 4.5/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 10.2 hours last night. Has had about 67 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 36-year-old nurse. I've been dealing with parenting stress. Today I feel a bit tired, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419769. 36-year-old Female, working as nurse.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.3/10 (low); interoceptive awareness 6.5/10 (moderate).\n\n[Demographics]\n- Age: 36\n- Gender: Female\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 6.9/10 (moderate)\n- Conscientiousness: 5.5/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 3.2/10 (low)\n- Neuroticism: 4.5/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 10.2 hours last night. Has had about 67 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 36-year-old nurse. I've been dealing with parenting stress. Today I feel a bit tired, slept well last night, and one cup of coffee so far.\""
+}

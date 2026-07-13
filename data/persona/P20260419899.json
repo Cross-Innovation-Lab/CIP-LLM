@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419899",
+  "seed": 20260419899,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.01,
+    "worry_proneness": 5.21,
+    "interoceptive_awareness": 3.67,
+    "body_vigilance": 3.23,
+    "baseline_arousal": 4.04,
+    "state_anxiety_stai_s": 41,
+    "bf_openness": 4.68,
+    "bf_conscientiousness": 7.92,
+    "bf_extraversion": 5.37,
+    "bf_agreeableness": 5.23,
+    "bf_neuroticism": 4.87
+  },
+  "categorical": {
+    "age": 20,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 7.2,
+    "caffeine_today_mg": 29.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "family member illness"
+    ],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419899. 20-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.0/10 (moderate); interoceptive awareness 3.7/10 (moderate).",
+    "demographics": "- Age: 20\n- Gender: Male\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "Recent stressors: family member illness. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 4.7/10 (moderate)\n- Conscientiousness: 7.9/10 (high)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 4.9/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 7.2 hours last night. Has had about 29 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 20-year-old physician. I've been dealing with family member illness. Today I feel a bit tired, slept okay last night, and no coffee yet so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419899. 20-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.0/10 (moderate); interoceptive awareness 3.7/10 (moderate).\n\n[Demographics]\n- Age: 20\n- Gender: Male\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nRecent stressors: family member illness. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 4.7/10 (moderate)\n- Conscientiousness: 7.9/10 (high)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 4.9/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 7.2 hours last night. Has had about 29 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 20-year-old physician. I've been dealing with family member illness. Today I feel a bit tired, slept okay last night, and no coffee yet so far.\""
+}

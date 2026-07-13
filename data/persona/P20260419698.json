@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419698",
+  "seed": 20260419698,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.23,
+    "worry_proneness": 1.53,
+    "interoceptive_awareness": 6.45,
+    "body_vigilance": 3.12,
+    "baseline_arousal": 5.66,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 3.81,
+    "bf_conscientiousness": 5.41,
+    "bf_extraversion": 6.4,
+    "bf_agreeableness": 5.87,
+    "bf_neuroticism": 4.44
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "delivery driver",
+    "sleep_hours": 5.9,
+    "caffeine_today_mg": 67.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [
+      "family member illness"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419698. 23-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 6.5/10 (moderate).",
+    "demographics": "- Age: 23\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver",
+    "psychosocial_backdrop": "Recent stressors: family member illness. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 3.8/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 6.4/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 4.4/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 5.9 hours last night. Has had about 67 mg of caffeine today. Menstrual phase: follicular. Current mood: focused.",
+    "self-introduction": "\"Hi, I'm 23 and I work as a delivery driver. I've been dealing with family member illness. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419698. 23-year-old Female, working as delivery driver.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 6.5/10 (moderate).\n\n[Demographics]\n- Age: 23\n- Gender: Female\n- Education: HighSchool\n- Occupation: delivery driver\n\n[Psychosocial Backdrop]\nRecent stressors: family member illness. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 3.8/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 6.4/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 4.4/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 5.9 hours last night. Has had about 67 mg of caffeine today. Menstrual phase: follicular. Current mood: focused.\n\n[Self-introduction]\n\"Hi, I'm 23 and I work as a delivery driver. I've been dealing with family member illness. Lately I've been feeling focused. I didn't sleep great last night and had one cup of coffee.\""
+}

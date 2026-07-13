@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419030",
+  "seed": 20260419030,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.07,
+    "worry_proneness": 3.21,
+    "interoceptive_awareness": 7.55,
+    "body_vigilance": 6.55,
+    "baseline_arousal": 3.57,
+    "state_anxiety_stai_s": 45,
+    "bf_openness": 6.1,
+    "bf_conscientiousness": 8.81,
+    "bf_extraversion": 4.61,
+    "bf_agreeableness": 8.59,
+    "bf_neuroticism": 3.87
+  },
+  "categorical": {
+    "age": 47,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 7.3,
+    "caffeine_today_mg": 95.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419030. 47-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 7.5/10 (high).",
+    "demographics": "- Age: 47\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.1/10 (moderate)\n- Conscientiousness: 8.8/10 (high)\n- Extraversion: 4.6/10 (moderate)\n- Agreeableness: 8.6/10 (high)\n- Neuroticism: 3.9/10 (moderate)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 7.3 hours last night. Has had about 95 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 47 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419030. 47-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 7.5/10 (high).\n\n[Demographics]\n- Age: 47\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.1/10 (moderate)\n- Conscientiousness: 8.8/10 (high)\n- Extraversion: 4.6/10 (moderate)\n- Agreeableness: 8.6/10 (high)\n- Neuroticism: 3.9/10 (moderate)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 7.3 hours last night. Has had about 95 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 47 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had one cup of coffee.\""
+}

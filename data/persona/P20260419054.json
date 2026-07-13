@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419054",
+  "seed": 20260419054,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.59,
+    "worry_proneness": 5.36,
+    "interoceptive_awareness": 7.18,
+    "body_vigilance": 5.57,
+    "baseline_arousal": 5.09,
+    "state_anxiety_stai_s": 47,
+    "bf_openness": 7.57,
+    "bf_conscientiousness": 4.87,
+    "bf_extraversion": 4.34,
+    "bf_agreeableness": 5.42,
+    "bf_neuroticism": 6.73
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "graduate student",
+    "sleep_hours": 6.2,
+    "caffeine_today_mg": 122.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419054. 18-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.6/10 (moderate); interoceptive awareness 7.2/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 7.6/10 (high)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 5.4/10 (moderate)\n- Neuroticism: 6.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 6.2 hours last night. Has had about 122 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 18-year-old graduate student. Life's been relatively steady lately. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419054. 18-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 47/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.6/10 (moderate); interoceptive awareness 7.2/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 7.6/10 (high)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 4.3/10 (moderate)\n- Agreeableness: 5.4/10 (moderate)\n- Neuroticism: 6.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 6.2 hours last night. Has had about 122 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 18-year-old graduate student. Life's been relatively steady lately. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+}

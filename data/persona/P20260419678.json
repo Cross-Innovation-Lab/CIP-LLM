@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419678",
+  "seed": 20260419678,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.67,
+    "worry_proneness": 9.65,
+    "interoceptive_awareness": 4.43,
+    "body_vigilance": 5.14,
+    "baseline_arousal": 5.73,
+    "state_anxiety_stai_s": 56,
+    "bf_openness": 5.83,
+    "bf_conscientiousness": 7.14,
+    "bf_extraversion": 3.85,
+    "bf_agreeableness": 5.53,
+    "bf_neuroticism": 9.89
+  },
+  "categorical": {
+    "age": 28,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 8.0,
+    "caffeine_today_mg": 185.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "on edge"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419678. 28-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 56/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.7/10 (high); interoceptive awareness 4.4/10 (moderate).",
+    "demographics": "- Age: 28\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 5.8/10 (moderate)\n- Conscientiousness: 7.1/10 (high)\n- Extraversion: 3.9/10 (moderate)\n- Agreeableness: 5.5/10 (moderate)\n- Neuroticism: 9.9/10 (high)",
+    "coping_&_worry_style": "Tends to worry about many things throughout the day. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 8.0 hours last night. Has had about 185 mg of caffeine today. Menstrual phase: luteal. Current mood: on edge.",
+    "self-introduction": "\"Hi, I'm 28 and I work as a postdoctoral researcher. Life's been relatively steady lately. Lately I've been feeling on edge. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419678. 28-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 56/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.7/10 (high); interoceptive awareness 4.4/10 (moderate).\n\n[Demographics]\n- Age: 28\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 5.8/10 (moderate)\n- Conscientiousness: 7.1/10 (high)\n- Extraversion: 3.9/10 (moderate)\n- Agreeableness: 5.5/10 (moderate)\n- Neuroticism: 9.9/10 (high)\n\n[Coping & Worry Style]\nTends to worry about many things throughout the day. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 8.0 hours last night. Has had about 185 mg of caffeine today. Menstrual phase: luteal. Current mood: on edge.\n\n[Self-introduction]\n\"Hi, I'm 28 and I work as a postdoctoral researcher. Life's been relatively steady lately. Lately I've been feeling on edge. I slept well last night and had a couple of coffees.\""
+}

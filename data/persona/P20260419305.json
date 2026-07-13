@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419305",
+  "seed": 20260419305,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 7.44,
+    "worry_proneness": 9.22,
+    "interoceptive_awareness": 4.48,
+    "body_vigilance": 5.7,
+    "baseline_arousal": 4.9,
+    "state_anxiety_stai_s": 51,
+    "bf_openness": 6.2,
+    "bf_conscientiousness": 3.33,
+    "bf_extraversion": 5.21,
+    "bf_agreeableness": 6.71,
+    "bf_neuroticism": 7.6
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 7.8,
+    "caffeine_today_mg": 168.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "on edge"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419305. 30-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 51/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.4/10 (high); interoceptive awareness 4.5/10 (moderate).",
+    "demographics": "- Age: 30\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 6.2/10 (moderate)\n- Conscientiousness: 3.3/10 (low)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 6.7/10 (moderate)\n- Neuroticism: 7.6/10 (high)",
+    "coping_&_worry_style": "Tends to worry about many things throughout the day. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "Sometimes my chest feels uncomfortable and I get anxious without knowing exactly why.",
+    "current-day_state": "Slept 7.8 hours last night. Has had about 168 mg of caffeine today. Current mood: on edge.",
+    "self-introduction": "\"Hi, I'm 30 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling on edge. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419305. 30-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 51/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.4/10 (high); interoceptive awareness 4.5/10 (moderate).\n\n[Demographics]\n- Age: 30\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 6.2/10 (moderate)\n- Conscientiousness: 3.3/10 (low)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 6.7/10 (moderate)\n- Neuroticism: 7.6/10 (high)\n\n[Coping & Worry Style]\nTends to worry about many things throughout the day. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nSometimes my chest feels uncomfortable and I get anxious without knowing exactly why.\n\n[Current-Day State]\nSlept 7.8 hours last night. Has had about 168 mg of caffeine today. Current mood: on edge.\n\n[Self-introduction]\n\"Hi, I'm 30 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling on edge. I slept well last night and had a couple of coffees.\""
+}

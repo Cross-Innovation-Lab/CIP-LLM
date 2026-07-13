@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419609",
+  "seed": 20260419609,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.41,
+    "worry_proneness": 4.88,
+    "interoceptive_awareness": 4.89,
+    "body_vigilance": 4.01,
+    "baseline_arousal": 5.75,
+    "state_anxiety_stai_s": 51,
+    "bf_openness": 3.77,
+    "bf_conscientiousness": 2.19,
+    "bf_extraversion": 5.87,
+    "bf_agreeableness": 7.66,
+    "bf_neuroticism": 6.83
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 5.2,
+    "caffeine_today_mg": 100.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "family member illness",
+      "caring for an aging parent"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419609. 30-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 51/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 4.9/10 (moderate).",
+    "demographics": "- Age: 30\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "Recent stressors: family member illness, caring for an aging parent. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 3.8/10 (moderate)\n- Conscientiousness: 2.2/10 (low)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 7.7/10 (high)\n- Neuroticism: 6.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 5.2 hours last night. Has had about 100 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.",
+    "self-introduction": "\"I'm a 30-year-old administrative assistant. I've been dealing with family member illness, caring for an aging parent. Today I feel okay, didn't sleep great last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419609. 30-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 51/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 4.9/10 (moderate).\n\n[Demographics]\n- Age: 30\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nRecent stressors: family member illness, caring for an aging parent. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 3.8/10 (moderate)\n- Conscientiousness: 2.2/10 (low)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 7.7/10 (high)\n- Neuroticism: 6.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 5.2 hours last night. Has had about 100 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 30-year-old administrative assistant. I've been dealing with family member illness, caring for an aging parent. Today I feel okay, didn't sleep great last night, and one cup of coffee so far.\""
+}

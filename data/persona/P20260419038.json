@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419038",
+  "seed": 20260419038,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.88,
+    "worry_proneness": 6.5,
+    "interoceptive_awareness": 5.92,
+    "body_vigilance": 5.24,
+    "baseline_arousal": 1.73,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 7.24,
+    "bf_conscientiousness": 6.75,
+    "bf_extraversion": 5.29,
+    "bf_agreeableness": 5.29,
+    "bf_neuroticism": 3.21
+  },
+  "categorical": {
+    "age": 31,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 7.1,
+    "caffeine_today_mg": 96.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419038. 31-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 5.9/10 (moderate).",
+    "demographics": "- Age: 31\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 7.2/10 (high)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 5.3/10 (moderate)\n- Agreeableness: 5.3/10 (moderate)\n- Neuroticism: 3.2/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 7.1 hours last night. Has had about 96 mg of caffeine today. Current mood: relaxed.",
+    "self-introduction": "\"Hi, I'm 31 and I work as a university lecturer. I've been dealing with parenting stress. Lately I've been feeling relaxed. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419038. 31-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 5.9/10 (moderate).\n\n[Demographics]\n- Age: 31\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 7.2/10 (high)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 5.3/10 (moderate)\n- Agreeableness: 5.3/10 (moderate)\n- Neuroticism: 3.2/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 7.1 hours last night. Has had about 96 mg of caffeine today. Current mood: relaxed.\n\n[Self-introduction]\n\"Hi, I'm 31 and I work as a university lecturer. I've been dealing with parenting stress. Lately I've been feeling relaxed. I slept okay last night and had one cup of coffee.\""
+}

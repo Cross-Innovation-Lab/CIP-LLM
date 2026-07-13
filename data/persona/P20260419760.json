@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419760",
+  "seed": 20260419760,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.12,
+    "worry_proneness": 6.22,
+    "interoceptive_awareness": 5.53,
+    "body_vigilance": 5.06,
+    "baseline_arousal": 3.18,
+    "state_anxiety_stai_s": 38,
+    "bf_openness": 3.52,
+    "bf_conscientiousness": 6.5,
+    "bf_extraversion": 5.38,
+    "bf_agreeableness": 3.23,
+    "bf_neuroticism": 4.39
+  },
+  "categorical": {
+    "age": 20,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "postdoctoral researcher",
+    "sleep_hours": 6.8,
+    "caffeine_today_mg": 247.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419760. 20-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 5.5/10 (moderate).",
+    "demographics": "- Age: 20\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 3.5/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 3.2/10 (low)\n- Neuroticism: 4.4/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I'm tuned in to my body, but I take sensations in stride.",
+    "current-day_state": "Slept 6.8 hours last night. Has had about 247 mg of caffeine today. Menstrual phase: ovulatory. Current mood: okay.",
+    "self-introduction": "\"I'm a 20-year-old postdoctoral researcher. Life's been relatively steady lately. Today I feel okay, slept okay last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419760. 20-year-old Female, working as postdoctoral researcher.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.1/10 (low); interoceptive awareness 5.5/10 (moderate).\n\n[Demographics]\n- Age: 20\n- Gender: Female\n- Education: Graduate\n- Occupation: postdoctoral researcher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 3.5/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 5.4/10 (moderate)\n- Agreeableness: 3.2/10 (low)\n- Neuroticism: 4.4/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI'm tuned in to my body, but I take sensations in stride.\n\n[Current-Day State]\nSlept 6.8 hours last night. Has had about 247 mg of caffeine today. Menstrual phase: ovulatory. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 20-year-old postdoctoral researcher. Life's been relatively steady lately. Today I feel okay, slept okay last night, and a couple of coffees so far.\""
+}

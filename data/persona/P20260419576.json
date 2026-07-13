@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419576",
+  "seed": 20260419576,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.23,
+    "worry_proneness": 2.58,
+    "interoceptive_awareness": 6.05,
+    "body_vigilance": 3.48,
+    "baseline_arousal": 1.54,
+    "state_anxiety_stai_s": 30,
+    "bf_openness": 5.04,
+    "bf_conscientiousness": 5.95,
+    "bf_extraversion": 5.87,
+    "bf_agreeableness": 5.58,
+    "bf_neuroticism": 4.81
+  },
+  "categorical": {
+    "age": 19,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 7.7,
+    "caffeine_today_mg": 62.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419576. 19-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 19\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 5.0/10 (moderate)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm tuned in to my body, but I take sensations in stride.",
+    "current-day_state": "Slept 7.7 hours last night. Has had about 62 mg of caffeine today. Menstrual phase: luteal. Current mood: a bit tired.",
+    "self-introduction": "\"I'm a 19-year-old junior software engineer. Life's been relatively steady lately. Today I feel a bit tired, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419576. 19-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 30/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.2/10 (moderate); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 19\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 5.0/10 (moderate)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 5.6/10 (moderate)\n- Neuroticism: 4.8/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm tuned in to my body, but I take sensations in stride.\n\n[Current-Day State]\nSlept 7.7 hours last night. Has had about 62 mg of caffeine today. Menstrual phase: luteal. Current mood: a bit tired.\n\n[Self-introduction]\n\"I'm a 19-year-old junior software engineer. Life's been relatively steady lately. Today I feel a bit tired, slept well last night, and one cup of coffee so far.\""
+}

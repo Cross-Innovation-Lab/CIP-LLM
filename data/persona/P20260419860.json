@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419860",
+  "seed": 20260419860,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.58,
+    "worry_proneness": 6.01,
+    "interoceptive_awareness": 4.49,
+    "body_vigilance": 2.89,
+    "baseline_arousal": 4.19,
+    "state_anxiety_stai_s": 45,
+    "bf_openness": 9.09,
+    "bf_conscientiousness": 3.74,
+    "bf_extraversion": 5.28,
+    "bf_agreeableness": 4.56,
+    "bf_neuroticism": 4.65
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "freelancer",
+    "sleep_hours": 6.3,
+    "caffeine_today_mg": 133.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419860. 30-year-old Male, working as freelancer.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.6/10 (moderate); interoceptive awareness 4.5/10 (moderate).",
+    "demographics": "- Age: 30\n- Gender: Male\n- Education: SomeCollege\n- Occupation: freelancer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 9.1/10 (high)\n- Conscientiousness: 3.7/10 (moderate)\n- Extraversion: 5.3/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 4.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I don't usually notice my heartbeat or breathing unless I really try to.",
+    "current-day_state": "Slept 6.3 hours last night. Has had about 133 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"I'm a 30-year-old freelancer. Life's been relatively steady lately. Today I feel neutral, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419860. 30-year-old Male, working as freelancer.\nState anxiety anchor (STAI-S): 45/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.6/10 (moderate); interoceptive awareness 4.5/10 (moderate).\n\n[Demographics]\n- Age: 30\n- Gender: Male\n- Education: SomeCollege\n- Occupation: freelancer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 9.1/10 (high)\n- Conscientiousness: 3.7/10 (moderate)\n- Extraversion: 5.3/10 (moderate)\n- Agreeableness: 4.6/10 (moderate)\n- Neuroticism: 4.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI don't usually notice my heartbeat or breathing unless I really try to.\n\n[Current-Day State]\nSlept 6.3 hours last night. Has had about 133 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 30-year-old freelancer. Life's been relatively steady lately. Today I feel neutral, slept okay last night, and one cup of coffee so far.\""
+}

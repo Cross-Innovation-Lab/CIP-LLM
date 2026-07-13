@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419077",
+  "seed": 20260419077,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.93,
+    "worry_proneness": 4.08,
+    "interoceptive_awareness": 5.6,
+    "body_vigilance": 5.92,
+    "baseline_arousal": 5.64,
+    "state_anxiety_stai_s": 59,
+    "bf_openness": 5.25,
+    "bf_conscientiousness": 5.58,
+    "bf_extraversion": 6.06,
+    "bf_agreeableness": 6.49,
+    "bf_neuroticism": 5.43
+  },
+  "categorical": {
+    "age": 32,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 8.3,
+    "caffeine_today_mg": 133.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "loss of a pet",
+      "caring for an aging parent"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419077. 32-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 59/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.9/10 (moderate); interoceptive awareness 5.6/10 (moderate).",
+    "demographics": "- Age: 32\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "Recent stressors: loss of a pet, caring for an aging parent. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 5.2/10 (moderate)\n- Conscientiousness: 5.6/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 5.4/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 8.3 hours last night. Has had about 133 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"I'm a 32-year-old junior software engineer. I've been dealing with loss of a pet, caring for an aging parent. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419077. 32-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 59/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.9/10 (moderate); interoceptive awareness 5.6/10 (moderate).\n\n[Demographics]\n- Age: 32\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nRecent stressors: loss of a pet, caring for an aging parent. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 5.2/10 (moderate)\n- Conscientiousness: 5.6/10 (moderate)\n- Extraversion: 6.1/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 5.4/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 8.3 hours last night. Has had about 133 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 32-year-old junior software engineer. I've been dealing with loss of a pet, caring for an aging parent. Today I feel neutral, slept well last night, and one cup of coffee so far.\""
+}

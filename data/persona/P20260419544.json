@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419544",
+  "seed": 20260419544,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.09,
+    "worry_proneness": 4.53,
+    "interoceptive_awareness": 6.78,
+    "body_vigilance": 3.62,
+    "baseline_arousal": 3.85,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 4.7,
+    "bf_conscientiousness": 6.17,
+    "bf_extraversion": 5.23,
+    "bf_agreeableness": 5.9,
+    "bf_neuroticism": 4.47
+  },
+  "categorical": {
+    "age": 29,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 7.1,
+    "caffeine_today_mg": 57.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "heavy deadline at work"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419544. 29-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.1/10 (moderate); interoceptive awareness 6.8/10 (moderate).",
+    "demographics": "- Age: 29\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 4.7/10 (moderate)\n- Conscientiousness: 6.2/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 4.5/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I feel my heartbeat and breath without getting preoccupied by either.",
+    "current-day_state": "Slept 7.1 hours last night. Has had about 57 mg of caffeine today. Current mood: okay.",
+    "self-introduction": "\"I'm a 29-year-old university lecturer. I've been dealing with heavy deadline at work. Today I feel okay, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419544. 29-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.1/10 (moderate); interoceptive awareness 6.8/10 (moderate).\n\n[Demographics]\n- Age: 29\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 4.7/10 (moderate)\n- Conscientiousness: 6.2/10 (moderate)\n- Extraversion: 5.2/10 (moderate)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 4.5/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI feel my heartbeat and breath without getting preoccupied by either.\n\n[Current-Day State]\nSlept 7.1 hours last night. Has had about 57 mg of caffeine today. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 29-year-old university lecturer. I've been dealing with heavy deadline at work. Today I feel okay, slept okay last night, and one cup of coffee so far.\""
+}

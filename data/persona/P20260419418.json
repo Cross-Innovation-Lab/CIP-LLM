@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419418",
+  "seed": 20260419418,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.9,
+    "worry_proneness": 4.29,
+    "interoceptive_awareness": 5.24,
+    "body_vigilance": 5.25,
+    "baseline_arousal": 6.23,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 2.62,
+    "bf_conscientiousness": 4.27,
+    "bf_extraversion": 6.69,
+    "bf_agreeableness": 6.62,
+    "bf_neuroticism": 6.14
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "freelancer",
+    "sleep_hours": 6.7,
+    "caffeine_today_mg": 78.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "family member illness"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419418. 18-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 5.2/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer",
+    "psychosocial_backdrop": "Recent stressors: family member illness. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 2.6/10 (low)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 6.7/10 (moderate)\n- Agreeableness: 6.6/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 6.7 hours last night. Has had about 78 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a freelancer. I've been dealing with family member illness. Lately I've been feeling okay. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419418. 18-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.9/10 (moderate); interoceptive awareness 5.2/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer\n\n[Psychosocial Backdrop]\nRecent stressors: family member illness. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 2.6/10 (low)\n- Conscientiousness: 4.3/10 (moderate)\n- Extraversion: 6.7/10 (moderate)\n- Agreeableness: 6.6/10 (moderate)\n- Neuroticism: 6.1/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 6.7 hours last night. Has had about 78 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a freelancer. I've been dealing with family member illness. Lately I've been feeling okay. I slept okay last night and had one cup of coffee.\""
+}

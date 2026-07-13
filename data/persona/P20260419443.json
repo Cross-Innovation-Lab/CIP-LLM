@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419443",
+  "seed": 20260419443,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.59,
+    "worry_proneness": 5.47,
+    "interoceptive_awareness": 6.03,
+    "body_vigilance": 7.03,
+    "baseline_arousal": 3.68,
+    "state_anxiety_stai_s": 38,
+    "bf_openness": 7.91,
+    "bf_conscientiousness": 7.7,
+    "bf_extraversion": 5.89,
+    "bf_agreeableness": 7.18,
+    "bf_neuroticism": 4.33
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 7.2,
+    "caffeine_today_mg": 142.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "heavy deadline at work",
+      "recent illness recovery"
+    ],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419443. 18-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.6/10 (moderate); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "Recent stressors: heavy deadline at work, recent illness recovery. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 7.9/10 (high)\n- Conscientiousness: 7.7/10 (high)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 7.2/10 (high)\n- Neuroticism: 4.3/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 7.2 hours last night. Has had about 142 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 18-year-old nurse. I've been dealing with heavy deadline at work, recent illness recovery. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419443. 18-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.6/10 (moderate); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nRecent stressors: heavy deadline at work, recent illness recovery. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 7.9/10 (high)\n- Conscientiousness: 7.7/10 (high)\n- Extraversion: 5.9/10 (moderate)\n- Agreeableness: 7.2/10 (high)\n- Neuroticism: 4.3/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 7.2 hours last night. Has had about 142 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 18-year-old nurse. I've been dealing with heavy deadline at work, recent illness recovery. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+}

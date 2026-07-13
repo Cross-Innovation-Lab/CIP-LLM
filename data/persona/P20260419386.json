@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419386",
+  "seed": 20260419386,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 1.71,
+    "worry_proneness": 5.11,
+    "interoceptive_awareness": 3.38,
+    "body_vigilance": 1.0,
+    "baseline_arousal": 2.27,
+    "state_anxiety_stai_s": 27,
+    "bf_openness": 5.68,
+    "bf_conscientiousness": 6.02,
+    "bf_extraversion": 6.05,
+    "bf_agreeableness": 4.86,
+    "bf_neuroticism": 2.31
+  },
+  "categorical": {
+    "age": 21,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "delivery driver",
+    "sleep_hours": 7.6,
+    "caffeine_today_mg": 71.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419386. 21-year-old Male, working as delivery driver.\nState anxiety anchor (STAI-S): 27/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.7/10 (low); interoceptive awareness 3.4/10 (low).",
+    "demographics": "- Age: 21\n- Gender: Male\n- Education: HighSchool\n- Occupation: delivery driver",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.7/10 (moderate)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 6.0/10 (moderate)\n- Agreeableness: 4.9/10 (moderate)\n- Neuroticism: 2.3/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 7.6 hours last night. Has had about 71 mg of caffeine today. Current mood: calm.",
+    "self-introduction": "\"I'm a 21-year-old delivery driver. Life's been relatively steady lately. Today I feel calm, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419386. 21-year-old Male, working as delivery driver.\nState anxiety anchor (STAI-S): 27/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.7/10 (low); interoceptive awareness 3.4/10 (low).\n\n[Demographics]\n- Age: 21\n- Gender: Male\n- Education: HighSchool\n- Occupation: delivery driver\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.7/10 (moderate)\n- Conscientiousness: 6.0/10 (moderate)\n- Extraversion: 6.0/10 (moderate)\n- Agreeableness: 4.9/10 (moderate)\n- Neuroticism: 2.3/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 7.6 hours last night. Has had about 71 mg of caffeine today. Current mood: calm.\n\n[Self-introduction]\n\"I'm a 21-year-old delivery driver. Life's been relatively steady lately. Today I feel calm, slept well last night, and one cup of coffee so far.\""
+}

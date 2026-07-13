@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419740",
+  "seed": 20260419740,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.8,
+    "worry_proneness": 6.08,
+    "interoceptive_awareness": 5.31,
+    "body_vigilance": 4.18,
+    "baseline_arousal": 2.84,
+    "state_anxiety_stai_s": 32,
+    "bf_openness": 6.5,
+    "bf_conscientiousness": 3.37,
+    "bf_extraversion": 5.75,
+    "bf_agreeableness": 7.38,
+    "bf_neuroticism": 5.35
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 6.6,
+    "caffeine_today_mg": 121.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419740. 26-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.8/10 (moderate); interoceptive awareness 5.3/10 (moderate).",
+    "demographics": "- Age: 26\n- Gender: Female\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 6.5/10 (moderate)\n- Conscientiousness: 3.4/10 (low)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 7.4/10 (high)\n- Neuroticism: 5.3/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 6.6 hours last night. Has had about 121 mg of caffeine today. Menstrual phase: luteal. Current mood: neutral.",
+    "self-introduction": "\"I'm a 26-year-old physician. I've been dealing with parenting stress. Today I feel neutral, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419740. 26-year-old Female, working as physician.\nState anxiety anchor (STAI-S): 32/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.8/10 (moderate); interoceptive awareness 5.3/10 (moderate).\n\n[Demographics]\n- Age: 26\n- Gender: Female\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 6.5/10 (moderate)\n- Conscientiousness: 3.4/10 (low)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 7.4/10 (high)\n- Neuroticism: 5.3/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 6.6 hours last night. Has had about 121 mg of caffeine today. Menstrual phase: luteal. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 26-year-old physician. I've been dealing with parenting stress. Today I feel neutral, slept okay last night, and one cup of coffee so far.\""
+}

@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419676",
+  "seed": 20260419676,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.52,
+    "worry_proneness": 5.16,
+    "interoceptive_awareness": 8.27,
+    "body_vigilance": 6.2,
+    "baseline_arousal": 3.66,
+    "state_anxiety_stai_s": 36,
+    "bf_openness": 5.6,
+    "bf_conscientiousness": 5.94,
+    "bf_extraversion": 5.82,
+    "bf_agreeableness": 7.17,
+    "bf_neuroticism": 7.27
+  },
+  "categorical": {
+    "age": 31,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "unemployed",
+    "sleep_hours": 9.5,
+    "caffeine_today_mg": 133.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [],
+    "mood_word": "on edge"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419676. 31-year-old Female, working as unemployed.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 8.3/10 (high).",
+    "demographics": "- Age: 31\n- Gender: Female\n- Education: HighSchool\n- Occupation: unemployed",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.6/10 (moderate)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 7.2/10 (high)\n- Neuroticism: 7.3/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 9.5 hours last night. Has had about 133 mg of caffeine today. Menstrual phase: ovulatory. Current mood: on edge.",
+    "self-introduction": "\"Hi, I'm 31 and I work as a unemployed. Life's been relatively steady lately. Lately I've been feeling on edge. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419676. 31-year-old Female, working as unemployed.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 8.3/10 (high).\n\n[Demographics]\n- Age: 31\n- Gender: Female\n- Education: HighSchool\n- Occupation: unemployed\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.6/10 (moderate)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 7.2/10 (high)\n- Neuroticism: 7.3/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 9.5 hours last night. Has had about 133 mg of caffeine today. Menstrual phase: ovulatory. Current mood: on edge.\n\n[Self-introduction]\n\"Hi, I'm 31 and I work as a unemployed. Life's been relatively steady lately. Lately I've been feeling on edge. I slept well last night and had one cup of coffee.\""
+}

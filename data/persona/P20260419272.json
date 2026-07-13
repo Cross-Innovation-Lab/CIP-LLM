@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419272",
+  "seed": 20260419272,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.87,
+    "worry_proneness": 5.16,
+    "interoceptive_awareness": 6.06,
+    "body_vigilance": 5.44,
+    "baseline_arousal": 2.52,
+    "state_anxiety_stai_s": 26,
+    "bf_openness": 8.35,
+    "bf_conscientiousness": 5.92,
+    "bf_extraversion": 6.63,
+    "bf_agreeableness": 5.35,
+    "bf_neuroticism": 4.28
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "call center agent",
+    "sleep_hours": 8.3,
+    "caffeine_today_mg": 77.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419272. 25-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 26/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.9/10 (low); interoceptive awareness 6.1/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 8.3/10 (high)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 6.6/10 (moderate)\n- Agreeableness: 5.3/10 (moderate)\n- Neuroticism: 4.3/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I can usually tell when my body signals are changing, but I don't dwell on them.",
+    "current-day_state": "Slept 8.3 hours last night. Has had about 77 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 25 and I work as a call center agent. Life's been relatively steady lately. Lately I've been feeling neutral. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419272. 25-year-old Male, working as call center agent.\nState anxiety anchor (STAI-S): 26/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.9/10 (low); interoceptive awareness 6.1/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Male\n- Education: SomeCollege\n- Occupation: call center agent\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 8.3/10 (high)\n- Conscientiousness: 5.9/10 (moderate)\n- Extraversion: 6.6/10 (moderate)\n- Agreeableness: 5.3/10 (moderate)\n- Neuroticism: 4.3/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI can usually tell when my body signals are changing, but I don't dwell on them.\n\n[Current-Day State]\nSlept 8.3 hours last night. Has had about 77 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 25 and I work as a call center agent. Life's been relatively steady lately. Lately I've been feeling neutral. I slept well last night and had one cup of coffee.\""
+}

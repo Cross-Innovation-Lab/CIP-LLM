@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419990",
+  "seed": 20260419990,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.13,
+    "worry_proneness": 3.49,
+    "interoceptive_awareness": 4.74,
+    "body_vigilance": 1.49,
+    "baseline_arousal": 6.62,
+    "state_anxiety_stai_s": 57,
+    "bf_openness": 4.03,
+    "bf_conscientiousness": 6.82,
+    "bf_extraversion": 2.87,
+    "bf_agreeableness": 5.93,
+    "bf_neuroticism": 5.49
+  },
+  "categorical": {
+    "age": 26,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "student",
+    "sleep_hours": 7.9,
+    "caffeine_today_mg": 249.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419990. 26-year-old Male, working as student.\nState anxiety anchor (STAI-S): 57/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 4.7/10 (moderate).",
+    "demographics": "- Age: 26\n- Gender: Male\n- Education: SomeCollege\n- Occupation: student",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 4.0/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 2.9/10 (low)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 7.9 hours last night. Has had about 249 mg of caffeine today. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 26 and I work as a student. Life's been relatively steady lately. Lately I've been feeling okay. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419990. 26-year-old Male, working as student.\nState anxiety anchor (STAI-S): 57/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 4.7/10 (moderate).\n\n[Demographics]\n- Age: 26\n- Gender: Male\n- Education: SomeCollege\n- Occupation: student\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 4.0/10 (moderate)\n- Conscientiousness: 6.8/10 (moderate)\n- Extraversion: 2.9/10 (low)\n- Agreeableness: 5.9/10 (moderate)\n- Neuroticism: 5.5/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 7.9 hours last night. Has had about 249 mg of caffeine today. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 26 and I work as a student. Life's been relatively steady lately. Lately I've been feeling okay. I slept well last night and had a couple of coffees.\""
+}

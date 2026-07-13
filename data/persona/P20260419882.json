@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419882",
+  "seed": 20260419882,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.99,
+    "worry_proneness": 6.75,
+    "interoceptive_awareness": 5.16,
+    "body_vigilance": 3.86,
+    "baseline_arousal": 4.82,
+    "state_anxiety_stai_s": 56,
+    "bf_openness": 5.93,
+    "bf_conscientiousness": 5.44,
+    "bf_extraversion": 3.74,
+    "bf_agreeableness": 4.28,
+    "bf_neuroticism": 9.06
+  },
+  "categorical": {
+    "age": 36,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 5.9,
+    "caffeine_today_mg": 54.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419882. 36-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 56/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.0/10 (moderate); interoceptive awareness 5.2/10 (moderate).",
+    "demographics": "- Age: 36\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 5.9/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 3.7/10 (moderate)\n- Agreeableness: 4.3/10 (moderate)\n- Neuroticism: 9.1/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 5.9 hours last night. Has had about 54 mg of caffeine today. Menstrual phase: luteal. Current mood: worn out.",
+    "self-introduction": "\"I'm a 36-year-old junior software engineer. Life's been relatively steady lately. Today I feel worn out, didn't sleep great last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419882. 36-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 56/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 7.0/10 (moderate); interoceptive awareness 5.2/10 (moderate).\n\n[Demographics]\n- Age: 36\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 5.9/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 3.7/10 (moderate)\n- Agreeableness: 4.3/10 (moderate)\n- Neuroticism: 9.1/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 5.9 hours last night. Has had about 54 mg of caffeine today. Menstrual phase: luteal. Current mood: worn out.\n\n[Self-introduction]\n\"I'm a 36-year-old junior software engineer. Life's been relatively steady lately. Today I feel worn out, didn't sleep great last night, and one cup of coffee so far.\""
+}

@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419978",
+  "seed": 20260419978,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 1.0,
+    "worry_proneness": 3.75,
+    "interoceptive_awareness": 7.55,
+    "body_vigilance": 6.07,
+    "baseline_arousal": 1.0,
+    "state_anxiety_stai_s": 27,
+    "bf_openness": 6.67,
+    "bf_conscientiousness": 10.0,
+    "bf_extraversion": 9.11,
+    "bf_agreeableness": 4.84,
+    "bf_neuroticism": 1.0
+  },
+  "categorical": {
+    "age": 32,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 9.5,
+    "caffeine_today_mg": 186.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419978. 32-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 27/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.0/10 (low); interoceptive awareness 7.5/10 (high).",
+    "demographics": "- Age: 32\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.7/10 (moderate)\n- Conscientiousness: 10.0/10 (high)\n- Extraversion: 9.1/10 (high)\n- Agreeableness: 4.8/10 (moderate)\n- Neuroticism: 1.0/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 9.5 hours last night. Has had about 186 mg of caffeine today. Current mood: calm.",
+    "self-introduction": "\"Hi, I'm 32 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling calm. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419978. 32-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 27/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 1.0/10 (low); interoceptive awareness 7.5/10 (high).\n\n[Demographics]\n- Age: 32\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.7/10 (moderate)\n- Conscientiousness: 10.0/10 (high)\n- Extraversion: 9.1/10 (high)\n- Agreeableness: 4.8/10 (moderate)\n- Neuroticism: 1.0/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 9.5 hours last night. Has had about 186 mg of caffeine today. Current mood: calm.\n\n[Self-introduction]\n\"Hi, I'm 32 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling calm. I slept well last night and had a couple of coffees.\""
+}

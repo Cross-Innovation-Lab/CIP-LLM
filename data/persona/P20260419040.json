@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419040",
+  "seed": 20260419040,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.45,
+    "worry_proneness": 3.92,
+    "interoceptive_awareness": 4.4,
+    "body_vigilance": 4.99,
+    "baseline_arousal": 2.17,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 5.44,
+    "bf_conscientiousness": 6.97,
+    "bf_extraversion": 3.73,
+    "bf_agreeableness": 6.3,
+    "bf_neuroticism": 4.13
+  },
+  "categorical": {
+    "age": 29,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "administrative assistant",
+    "sleep_hours": 7.3,
+    "caffeine_today_mg": 140.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419040. 29-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (low); interoceptive awareness 4.4/10 (moderate).",
+    "demographics": "- Age: 29\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 5.4/10 (moderate)\n- Conscientiousness: 7.0/10 (moderate)\n- Extraversion: 3.7/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 4.1/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 7.3 hours last night. Has had about 140 mg of caffeine today. Menstrual phase: follicular. Current mood: okay.",
+    "self-introduction": "\"I'm a 29-year-old administrative assistant. Life's been relatively steady lately. Today I feel okay, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419040. 29-year-old Female, working as administrative assistant.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (low); interoceptive awareness 4.4/10 (moderate).\n\n[Demographics]\n- Age: 29\n- Gender: Female\n- Education: SomeCollege\n- Occupation: administrative assistant\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 5.4/10 (moderate)\n- Conscientiousness: 7.0/10 (moderate)\n- Extraversion: 3.7/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 4.1/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 7.3 hours last night. Has had about 140 mg of caffeine today. Menstrual phase: follicular. Current mood: okay.\n\n[Self-introduction]\n\"I'm a 29-year-old administrative assistant. Life's been relatively steady lately. Today I feel okay, slept okay last night, and one cup of coffee so far.\""
+}

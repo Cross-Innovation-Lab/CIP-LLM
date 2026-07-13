@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419098",
+  "seed": 20261589080,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.2,
+    "worry_proneness": 1.98,
+    "interoceptive_awareness": 4.82,
+    "body_vigilance": 5.01,
+    "baseline_arousal": 3.24,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 3.25,
+    "bf_conscientiousness": 5.54,
+    "bf_extraversion": 3.11,
+    "bf_agreeableness": 6.66,
+    "bf_neuroticism": 1.71
+  },
+  "categorical": {
+    "age": 25,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "teacher",
+    "sleep_hours": 5.8,
+    "caffeine_today_mg": 500.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419098. 25-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 4.8/10 (moderate).",
+    "demographics": "- Age: 25\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 3.2/10 (low)\n- Conscientiousness: 5.5/10 (moderate)\n- Extraversion: 3.1/10 (low)\n- Agreeableness: 6.7/10 (moderate)\n- Neuroticism: 1.7/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 5.8 hours last night. Has had about 500 mg of caffeine today. Current mood: relaxed.",
+    "self-introduction": "\"Hi, I'm 25 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling relaxed. I didn't sleep great last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419098. 25-year-old Male, working as teacher.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.2/10 (low); interoceptive awareness 4.8/10 (moderate).\n\n[Demographics]\n- Age: 25\n- Gender: Male\n- Education: Bachelor\n- Occupation: teacher\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 3.2/10 (low)\n- Conscientiousness: 5.5/10 (moderate)\n- Extraversion: 3.1/10 (low)\n- Agreeableness: 6.7/10 (moderate)\n- Neuroticism: 1.7/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 5.8 hours last night. Has had about 500 mg of caffeine today. Current mood: relaxed.\n\n[Self-introduction]\n\"Hi, I'm 25 and I work as a teacher. Life's been relatively steady lately. Lately I've been feeling relaxed. I didn't sleep great last night and had a couple of coffees.\""
+}

@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419225",
+  "seed": 20260419225,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.5,
+    "worry_proneness": 3.81,
+    "interoceptive_awareness": 6.98,
+    "body_vigilance": 6.71,
+    "baseline_arousal": 3.32,
+    "state_anxiety_stai_s": 41,
+    "bf_openness": 6.08,
+    "bf_conscientiousness": 4.53,
+    "bf_extraversion": 6.87,
+    "bf_agreeableness": 4.99,
+    "bf_neuroticism": 4.45
+  },
+  "categorical": {
+    "age": 35,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "graduate student",
+    "sleep_hours": 6.7,
+    "caffeine_today_mg": 120.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419225. 35-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 7.0/10 (moderate).",
+    "demographics": "- Age: 35\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.1/10 (moderate)\n- Conscientiousness: 4.5/10 (moderate)\n- Extraversion: 6.9/10 (moderate)\n- Agreeableness: 5.0/10 (moderate)\n- Neuroticism: 4.5/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 6.7 hours last night. Has had about 120 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 35 and I work as a graduate student. Life's been relatively steady lately. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419225. 35-year-old Male, working as graduate student.\nState anxiety anchor (STAI-S): 41/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.5/10 (moderate); interoceptive awareness 7.0/10 (moderate).\n\n[Demographics]\n- Age: 35\n- Gender: Male\n- Education: Bachelor\n- Occupation: graduate student\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.1/10 (moderate)\n- Conscientiousness: 4.5/10 (moderate)\n- Extraversion: 6.9/10 (moderate)\n- Agreeableness: 5.0/10 (moderate)\n- Neuroticism: 4.5/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 6.7 hours last night. Has had about 120 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 35 and I work as a graduate student. Life's been relatively steady lately. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+}

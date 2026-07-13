@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419837",
+  "seed": 20260419837,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.46,
+    "worry_proneness": 3.98,
+    "interoceptive_awareness": 3.75,
+    "body_vigilance": 1.66,
+    "baseline_arousal": 3.85,
+    "state_anxiety_stai_s": 35,
+    "bf_openness": 5.39,
+    "bf_conscientiousness": 6.07,
+    "bf_extraversion": 8.29,
+    "bf_agreeableness": 7.27,
+    "bf_neuroticism": 4.46
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "clinical psychologist",
+    "sleep_hours": 6.0,
+    "caffeine_today_mg": 43.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "travel fatigue"
+    ],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419837. 24-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (low); interoceptive awareness 3.8/10 (moderate).",
+    "demographics": "- Age: 24\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist",
+    "psychosocial_backdrop": "Recent stressors: travel fatigue. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.4/10 (moderate)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 8.3/10 (high)\n- Agreeableness: 7.3/10 (high)\n- Neuroticism: 4.5/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 6.0 hours last night. Has had about 43 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 24 and I work as a clinical psychologist. I've been dealing with travel fatigue. Lately I've been feeling okay. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419837. 24-year-old Female, working as clinical psychologist.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (low); interoceptive awareness 3.8/10 (moderate).\n\n[Demographics]\n- Age: 24\n- Gender: Female\n- Education: Graduate\n- Occupation: clinical psychologist\n\n[Psychosocial Backdrop]\nRecent stressors: travel fatigue. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.4/10 (moderate)\n- Conscientiousness: 6.1/10 (moderate)\n- Extraversion: 8.3/10 (high)\n- Agreeableness: 7.3/10 (high)\n- Neuroticism: 4.5/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 6.0 hours last night. Has had about 43 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 24 and I work as a clinical psychologist. I've been dealing with travel fatigue. Lately I've been feeling okay. I slept okay last night and had one cup of coffee.\""
+}

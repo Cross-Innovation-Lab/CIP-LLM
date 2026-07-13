@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419955",
+  "seed": 20260419955,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.32,
+    "worry_proneness": 1.95,
+    "interoceptive_awareness": 4.5,
+    "body_vigilance": 4.51,
+    "baseline_arousal": 1.0,
+    "state_anxiety_stai_s": 29,
+    "bf_openness": 6.17,
+    "bf_conscientiousness": 4.44,
+    "bf_extraversion": 3.89,
+    "bf_agreeableness": 2.93,
+    "bf_neuroticism": 3.29
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "freelancer",
+    "sleep_hours": 7.5,
+    "caffeine_today_mg": 118.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "content"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419955. 23-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.3/10 (low); interoceptive awareness 4.5/10 (moderate).",
+    "demographics": "- Age: 23\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 6.2/10 (moderate)\n- Conscientiousness: 4.4/10 (moderate)\n- Extraversion: 3.9/10 (moderate)\n- Agreeableness: 2.9/10 (low)\n- Neuroticism: 3.3/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 7.5 hours last night. Has had about 118 mg of caffeine today. Menstrual phase: luteal. Current mood: content.",
+    "self-introduction": "\"I'm a 23-year-old freelancer. Life's been relatively steady lately. Today I feel content, slept well last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419955. 23-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 29/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.3/10 (low); interoceptive awareness 4.5/10 (moderate).\n\n[Demographics]\n- Age: 23\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 6.2/10 (moderate)\n- Conscientiousness: 4.4/10 (moderate)\n- Extraversion: 3.9/10 (moderate)\n- Agreeableness: 2.9/10 (low)\n- Neuroticism: 3.3/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 7.5 hours last night. Has had about 118 mg of caffeine today. Menstrual phase: luteal. Current mood: content.\n\n[Self-introduction]\n\"I'm a 23-year-old freelancer. Life's been relatively steady lately. Today I feel content, slept well last night, and one cup of coffee so far.\""
+}

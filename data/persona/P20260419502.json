@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419502",
+  "seed": 20260419502,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.93,
+    "worry_proneness": 7.04,
+    "interoceptive_awareness": 3.19,
+    "body_vigilance": 5.54,
+    "baseline_arousal": 6.28,
+    "state_anxiety_stai_s": 59,
+    "bf_openness": 2.4,
+    "bf_conscientiousness": 4.91,
+    "bf_extraversion": 1.14,
+    "bf_agreeableness": 5.1,
+    "bf_neuroticism": 8.98
+  },
+  "categorical": {
+    "age": 21,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 6.4,
+    "caffeine_today_mg": 124.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "on edge"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419502. 21-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 59/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.9/10 (moderate); interoceptive awareness 3.2/10 (low).",
+    "demographics": "- Age: 21\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 2.4/10 (low)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 1.1/10 (low)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 9.0/10 (high)",
+    "coping_&_worry_style": "Finds it hard to stop anxious thoughts once they start. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "When something feels off, I get tense even if it's vague.",
+    "current-day_state": "Slept 6.4 hours last night. Has had about 124 mg of caffeine today. Current mood: on edge.",
+    "self-introduction": "\"Hi, I'm 21 and I work as a junior software engineer. Life's been relatively steady lately. Lately I've been feeling on edge. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419502. 21-year-old Female, working as junior software engineer.\nState anxiety anchor (STAI-S): 59/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.9/10 (moderate); interoceptive awareness 3.2/10 (low).\n\n[Demographics]\n- Age: 21\n- Gender: Female\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 2.4/10 (low)\n- Conscientiousness: 4.9/10 (moderate)\n- Extraversion: 1.1/10 (low)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 9.0/10 (high)\n\n[Coping & Worry Style]\nFinds it hard to stop anxious thoughts once they start. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nWhen something feels off, I get tense even if it's vague.\n\n[Current-Day State]\nSlept 6.4 hours last night. Has had about 124 mg of caffeine today. Current mood: on edge.\n\n[Self-introduction]\n\"Hi, I'm 21 and I work as a junior software engineer. Life's been relatively steady lately. Lately I've been feeling on edge. I slept okay last night and had one cup of coffee.\""
+}

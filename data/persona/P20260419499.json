@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419499",
+  "seed": 20260419499,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.41,
+    "worry_proneness": 3.43,
+    "interoceptive_awareness": 8.33,
+    "body_vigilance": 6.46,
+    "baseline_arousal": 4.89,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 5.55,
+    "bf_conscientiousness": 6.54,
+    "bf_extraversion": 4.06,
+    "bf_agreeableness": 5.81,
+    "bf_neuroticism": 4.54
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "physician",
+    "sleep_hours": 7.1,
+    "caffeine_today_mg": 77.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419499. 18-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.4/10 (moderate); interoceptive awareness 8.3/10 (high).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: physician",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has one or two close confidants.",
+    "personality_big_five": "- Openness: 5.5/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 4.1/10 (moderate)\n- Agreeableness: 5.8/10 (moderate)\n- Neuroticism: 4.5/10 (moderate)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 7.1 hours last night. Has had about 77 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a physician. Life's been relatively steady lately. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419499. 18-year-old Male, working as physician.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.4/10 (moderate); interoceptive awareness 8.3/10 (high).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Graduate\n- Occupation: physician\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has one or two close confidants.\n\n[Personality (Big Five)]\n- Openness: 5.5/10 (moderate)\n- Conscientiousness: 6.5/10 (moderate)\n- Extraversion: 4.1/10 (moderate)\n- Agreeableness: 5.8/10 (moderate)\n- Neuroticism: 4.5/10 (moderate)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 7.1 hours last night. Has had about 77 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a physician. Life's been relatively steady lately. Lately I've been feeling neutral. I slept okay last night and had one cup of coffee.\""
+}

@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419704",
+  "seed": 20260419704,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.41,
+    "worry_proneness": 2.51,
+    "interoceptive_awareness": 4.43,
+    "body_vigilance": 3.18,
+    "baseline_arousal": 2.17,
+    "state_anxiety_stai_s": 35,
+    "bf_openness": 4.31,
+    "bf_conscientiousness": 5.2,
+    "bf_extraversion": 7.48,
+    "bf_agreeableness": 5.55,
+    "bf_neuroticism": 1.0
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "junior software engineer",
+    "sleep_hours": 4.7,
+    "caffeine_today_mg": 79.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "caring for an aging parent"
+    ],
+    "mood_word": "relaxed"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419704. 18-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.4/10 (low); interoceptive awareness 4.4/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer",
+    "psychosocial_backdrop": "Recent stressors: caring for an aging parent. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 4.3/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 7.5/10 (high)\n- Agreeableness: 5.5/10 (moderate)\n- Neuroticism: 1.0/10 (low)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate. Does not track body sensations closely.",
+    "interoceptive_narrative": "I rarely pay attention to what my body is doing unless something hurts.",
+    "current-day_state": "Slept 4.7 hours last night. Has had about 79 mg of caffeine today. Current mood: relaxed.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a junior software engineer. I've been dealing with caring for an aging parent. Lately I've been feeling relaxed. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419704. 18-year-old Male, working as junior software engineer.\nState anxiety anchor (STAI-S): 35/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.4/10 (low); interoceptive awareness 4.4/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: Bachelor\n- Occupation: junior software engineer\n\n[Psychosocial Backdrop]\nRecent stressors: caring for an aging parent. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 4.3/10 (moderate)\n- Conscientiousness: 5.2/10 (moderate)\n- Extraversion: 7.5/10 (high)\n- Agreeableness: 5.5/10 (moderate)\n- Neuroticism: 1.0/10 (low)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI rarely pay attention to what my body is doing unless something hurts.\n\n[Current-Day State]\nSlept 4.7 hours last night. Has had about 79 mg of caffeine today. Current mood: relaxed.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a junior software engineer. I've been dealing with caring for an aging parent. Lately I've been feeling relaxed. I didn't sleep great last night and had one cup of coffee.\""
+}

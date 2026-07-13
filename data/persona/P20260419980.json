@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419980",
+  "seed": 20260419980,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.35,
+    "worry_proneness": 7.56,
+    "interoceptive_awareness": 6.12,
+    "body_vigilance": 6.49,
+    "baseline_arousal": 3.89,
+    "state_anxiety_stai_s": 37,
+    "bf_openness": 6.33,
+    "bf_conscientiousness": 5.36,
+    "bf_extraversion": 7.31,
+    "bf_agreeableness": 6.1,
+    "bf_neuroticism": 7.72
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 7.2,
+    "caffeine_today_mg": 122.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [],
+    "mood_word": "tense"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419980. 18-year-old Female, working as university lecturer.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.3/10 (moderate); interoceptive awareness 6.1/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.3/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 7.3/10 (high)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 7.7/10 (high)",
+    "coping_&_worry_style": "Tends to worry about many things throughout the day. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "I notice when my breathing changes, and if my heart speeds up I feel it right away.",
+    "current-day_state": "Slept 7.2 hours last night. Has had about 122 mg of caffeine today. Menstrual phase: ovulatory. Current mood: tense.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a university lecturer. Life's been relatively steady lately. Lately I've been feeling tense. I slept okay last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419980. 18-year-old Female, working as university lecturer.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.3/10 (moderate); interoceptive awareness 6.1/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.3/10 (moderate)\n- Conscientiousness: 5.4/10 (moderate)\n- Extraversion: 7.3/10 (high)\n- Agreeableness: 6.1/10 (moderate)\n- Neuroticism: 7.7/10 (high)\n\n[Coping & Worry Style]\nTends to worry about many things throughout the day. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nI notice when my breathing changes, and if my heart speeds up I feel it right away.\n\n[Current-Day State]\nSlept 7.2 hours last night. Has had about 122 mg of caffeine today. Menstrual phase: ovulatory. Current mood: tense.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a university lecturer. Life's been relatively steady lately. Lately I've been feeling tense. I slept okay last night and had one cup of coffee.\""
+}

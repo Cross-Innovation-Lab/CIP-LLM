@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419231",
+  "seed": 20260419231,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 8.93,
+    "worry_proneness": 5.99,
+    "interoceptive_awareness": 4.52,
+    "body_vigilance": 4.98,
+    "baseline_arousal": 5.16,
+    "state_anxiety_stai_s": 56,
+    "bf_openness": 4.04,
+    "bf_conscientiousness": 2.63,
+    "bf_extraversion": 4.91,
+    "bf_agreeableness": 6.32,
+    "bf_neuroticism": 9.36
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "project coordinator",
+    "sleep_hours": 5.6,
+    "caffeine_today_mg": 55.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [
+      "exam stress",
+      "financial pressure"
+    ],
+    "mood_word": "on edge"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419231. 24-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 56/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 8.9/10 (high); interoceptive awareness 4.5/10 (moderate).",
+    "demographics": "- Age: 24\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator",
+    "psychosocial_backdrop": "Recent stressors: exam stress, financial pressure. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 4.0/10 (moderate)\n- Conscientiousness: 2.6/10 (low)\n- Extraversion: 4.9/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 9.4/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "My body mostly runs in the background; I'm not very tuned in.",
+    "current-day_state": "Slept 5.6 hours last night. Has had about 55 mg of caffeine today. Menstrual phase: luteal. Current mood: on edge.",
+    "self-introduction": "\"Hi, I'm 24 and I work as a project coordinator. I've been dealing with exam stress, financial pressure. Lately I've been feeling on edge. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419231. 24-year-old Female, working as project coordinator.\nState anxiety anchor (STAI-S): 56/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 8.9/10 (high); interoceptive awareness 4.5/10 (moderate).\n\n[Demographics]\n- Age: 24\n- Gender: Female\n- Education: Bachelor\n- Occupation: project coordinator\n\n[Psychosocial Backdrop]\nRecent stressors: exam stress, financial pressure. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 4.0/10 (moderate)\n- Conscientiousness: 2.6/10 (low)\n- Extraversion: 4.9/10 (moderate)\n- Agreeableness: 6.3/10 (moderate)\n- Neuroticism: 9.4/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nMy body mostly runs in the background; I'm not very tuned in.\n\n[Current-Day State]\nSlept 5.6 hours last night. Has had about 55 mg of caffeine today. Menstrual phase: luteal. Current mood: on edge.\n\n[Self-introduction]\n\"Hi, I'm 24 and I work as a project coordinator. I've been dealing with exam stress, financial pressure. Lately I've been feeling on edge. I didn't sleep great last night and had one cup of coffee.\""
+}

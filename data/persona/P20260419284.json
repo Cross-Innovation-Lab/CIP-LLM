@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419284",
+  "seed": 20260419284,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.55,
+    "worry_proneness": 5.15,
+    "interoceptive_awareness": 6.92,
+    "body_vigilance": 5.55,
+    "baseline_arousal": 5.17,
+    "state_anxiety_stai_s": 37,
+    "bf_openness": 3.82,
+    "bf_conscientiousness": 6.56,
+    "bf_extraversion": 4.61,
+    "bf_agreeableness": 6.48,
+    "bf_neuroticism": 5.67
+  },
+  "categorical": {
+    "age": 37,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "unemployed",
+    "sleep_hours": 6.4,
+    "caffeine_today_mg": 42.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419284. 37-year-old Female, working as unemployed.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (moderate); interoceptive awareness 6.9/10 (moderate).",
+    "demographics": "- Age: 37\n- Gender: Female\n- Education: HighSchool\n- Occupation: unemployed",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 3.8/10 (moderate)\n- Conscientiousness: 6.6/10 (moderate)\n- Extraversion: 4.6/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 6.4 hours last night. Has had about 42 mg of caffeine today. Menstrual phase: follicular. Current mood: focused.",
+    "self-introduction": "\"I'm a 37-year-old unemployed. Life's been relatively steady lately. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419284. 37-year-old Female, working as unemployed.\nState anxiety anchor (STAI-S): 37/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.5/10 (moderate); interoceptive awareness 6.9/10 (moderate).\n\n[Demographics]\n- Age: 37\n- Gender: Female\n- Education: HighSchool\n- Occupation: unemployed\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 3.8/10 (moderate)\n- Conscientiousness: 6.6/10 (moderate)\n- Extraversion: 4.6/10 (moderate)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 6.4 hours last night. Has had about 42 mg of caffeine today. Menstrual phase: follicular. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 37-year-old unemployed. Life's been relatively steady lately. Today I feel focused, slept okay last night, and one cup of coffee so far.\""
+}

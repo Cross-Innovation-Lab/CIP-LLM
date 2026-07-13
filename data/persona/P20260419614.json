@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419614",
+  "seed": 20260419614,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.68,
+    "worry_proneness": 5.53,
+    "interoceptive_awareness": 6.46,
+    "body_vigilance": 6.02,
+    "baseline_arousal": 5.05,
+    "state_anxiety_stai_s": 44,
+    "bf_openness": 5.66,
+    "bf_conscientiousness": 4.97,
+    "bf_extraversion": 4.16,
+    "bf_agreeableness": 6.59,
+    "bf_neuroticism": 3.61
+  },
+  "categorical": {
+    "age": 36,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 7.8,
+    "caffeine_today_mg": 240.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "focused"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419614. 36-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 6.5/10 (moderate).",
+    "demographics": "- Age: 36\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.7/10 (moderate)\n- Conscientiousness: 5.0/10 (moderate)\n- Extraversion: 4.2/10 (moderate)\n- Agreeableness: 6.6/10 (moderate)\n- Neuroticism: 3.6/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 7.8 hours last night. Has had about 240 mg of caffeine today. Current mood: focused.",
+    "self-introduction": "\"I'm a 36-year-old nurse. Life's been relatively steady lately. Today I feel focused, slept well last night, and a couple of coffees so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419614. 36-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 44/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.7/10 (moderate); interoceptive awareness 6.5/10 (moderate).\n\n[Demographics]\n- Age: 36\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.7/10 (moderate)\n- Conscientiousness: 5.0/10 (moderate)\n- Extraversion: 4.2/10 (moderate)\n- Agreeableness: 6.6/10 (moderate)\n- Neuroticism: 3.6/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 7.8 hours last night. Has had about 240 mg of caffeine today. Current mood: focused.\n\n[Self-introduction]\n\"I'm a 36-year-old nurse. Life's been relatively steady lately. Today I feel focused, slept well last night, and a couple of coffees so far.\""
+}

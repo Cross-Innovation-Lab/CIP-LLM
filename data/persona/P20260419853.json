@@ -1,0 +1,43 @@
+{
+  "pid": "P20260419853",
+  "seed": 20260419853,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.0,
+    "worry_proneness": 2.37,
+    "interoceptive_awareness": 5.6,
+    "body_vigilance": 5.08,
+    "baseline_arousal": 4.26,
+    "state_anxiety_stai_s": 36,
+    "bf_openness": 5.85,
+    "bf_conscientiousness": 4.13,
+    "bf_extraversion": 7.31,
+    "bf_agreeableness": 3.99,
+    "bf_neuroticism": 5.92
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "food service worker",
+    "sleep_hours": 9.2,
+    "caffeine_today_mg": 95.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "travel fatigue",
+      "parenting stress"
+    ],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419853. 18-year-old Male, working as food service worker.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.0/10 (low); interoceptive awareness 5.6/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Male\n- Education: HighSchool\n- Occupation: food service worker",
+    "psychosocial_backdrop": "Recent stressors: travel fatigue, parenting stress. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.8/10 (moderate)\n- Conscientiousness: 4.1/10 (moderate)\n- Extraversion: 7.3/10 (high)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 5.9/10 (moderate)",
+    "coping_&_worry_style": "Does not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I'm tuned in to my body, but I take sensations in stride.",
+    "current-day_state": "Slept 9.2 hours last night. Has had about 95 mg of caffeine today. Current mood: neutral.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a food service worker. I've been dealing with travel fatigue, parenting stress. Lately I've been feeling neutral. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419853. 18-year-old Male, working as food service worker.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.0/10 (low); interoceptive awareness 5.6/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Male\n- Education: HighSchool\n- Occupation: food service worker\n\n[Psychosocial Backdrop]\nRecent stressors: travel fatigue, parenting stress. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.8/10 (moderate)\n- Conscientiousness: 4.1/10 (moderate)\n- Extraversion: 7.3/10 (high)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 5.9/10 (moderate)\n\n[Coping & Worry Style]\nDoes not dwell on uncertain outcomes. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI'm tuned in to my body, but I take sensations in stride.\n\n[Current-Day State]\nSlept 9.2 hours last night. Has had about 95 mg of caffeine today. Current mood: neutral.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a food service worker. I've been dealing with travel fatigue, parenting stress. Lately I've been feeling neutral. I slept well last night and had one cup of coffee.\""
+}

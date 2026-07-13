@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419654",
+  "seed": 20260419654,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.38,
+    "worry_proneness": 3.74,
+    "interoceptive_awareness": 6.05,
+    "body_vigilance": 3.34,
+    "baseline_arousal": 2.12,
+    "state_anxiety_stai_s": 38,
+    "bf_openness": 7.04,
+    "bf_conscientiousness": 6.98,
+    "bf_extraversion": 4.59,
+    "bf_agreeableness": 5.41,
+    "bf_neuroticism": 5.65
+  },
+  "categorical": {
+    "age": 27,
+    "gender": "Female",
+    "education": "HighSchool",
+    "occupation": "retail associate",
+    "sleep_hours": 6.8,
+    "caffeine_today_mg": 134.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "neutral"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419654. 27-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 27\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 7.0/10 (high)\n- Conscientiousness: 7.0/10 (moderate)\n- Extraversion: 4.6/10 (moderate)\n- Agreeableness: 5.4/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.",
+    "interoceptive_narrative": "I feel my heartbeat and breath without getting preoccupied by either.",
+    "current-day_state": "Slept 6.8 hours last night. Has had about 134 mg of caffeine today. Menstrual phase: follicular. Current mood: neutral.",
+    "self-introduction": "\"I'm a 27-year-old retail associate. Life's been relatively steady lately. Today I feel neutral, slept okay last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419654. 27-year-old Female, working as retail associate.\nState anxiety anchor (STAI-S): 38/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.4/10 (moderate); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 27\n- Gender: Female\n- Education: HighSchool\n- Occupation: retail associate\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 7.0/10 (high)\n- Conscientiousness: 7.0/10 (moderate)\n- Extraversion: 4.6/10 (moderate)\n- Agreeableness: 5.4/10 (moderate)\n- Neuroticism: 5.7/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI feel my heartbeat and breath without getting preoccupied by either.\n\n[Current-Day State]\nSlept 6.8 hours last night. Has had about 134 mg of caffeine today. Menstrual phase: follicular. Current mood: neutral.\n\n[Self-introduction]\n\"I'm a 27-year-old retail associate. Life's been relatively steady lately. Today I feel neutral, slept okay last night, and one cup of coffee so far.\""
+}

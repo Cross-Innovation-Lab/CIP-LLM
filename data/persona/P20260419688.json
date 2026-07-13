@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419688",
+  "seed": 20260419688,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 8.49,
+    "worry_proneness": 6.98,
+    "interoceptive_awareness": 6.93,
+    "body_vigilance": 6.83,
+    "baseline_arousal": 6.6,
+    "state_anxiety_stai_s": 62,
+    "bf_openness": 6.6,
+    "bf_conscientiousness": 4.76,
+    "bf_extraversion": 3.07,
+    "bf_agreeableness": 2.52,
+    "bf_neuroticism": 10.0
+  },
+  "categorical": {
+    "age": 27,
+    "gender": "Male",
+    "education": "Graduate",
+    "occupation": "university lecturer",
+    "sleep_hours": 7.7,
+    "caffeine_today_mg": 103.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "tense"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419688. 27-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 62/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 8.5/10 (high); interoceptive awareness 6.9/10 (moderate).",
+    "demographics": "- Age: 27\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 6.6/10 (moderate)\n- Conscientiousness: 4.8/10 (moderate)\n- Extraversion: 3.1/10 (low)\n- Agreeableness: 2.5/10 (low)\n- Neuroticism: 10.0/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 7.7 hours last night. Has had about 103 mg of caffeine today. Current mood: tense.",
+    "self-introduction": "\"Hi, I'm 27 and I work as a university lecturer. Life's been relatively steady lately. Lately I've been feeling tense. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419688. 27-year-old Male, working as university lecturer.\nState anxiety anchor (STAI-S): 62/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 8.5/10 (high); interoceptive awareness 6.9/10 (moderate).\n\n[Demographics]\n- Age: 27\n- Gender: Male\n- Education: Graduate\n- Occupation: university lecturer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 6.6/10 (moderate)\n- Conscientiousness: 4.8/10 (moderate)\n- Extraversion: 3.1/10 (low)\n- Agreeableness: 2.5/10 (low)\n- Neuroticism: 10.0/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 7.7 hours last night. Has had about 103 mg of caffeine today. Current mood: tense.\n\n[Self-introduction]\n\"Hi, I'm 27 and I work as a university lecturer. Life's been relatively steady lately. Lately I've been feeling tense. I slept well last night and had one cup of coffee.\""
+}

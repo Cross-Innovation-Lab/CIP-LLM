@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419664",
+  "seed": 20260419664,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.54,
+    "worry_proneness": 4.34,
+    "interoceptive_awareness": 6.55,
+    "body_vigilance": 6.31,
+    "baseline_arousal": 3.11,
+    "state_anxiety_stai_s": 50,
+    "bf_openness": 6.99,
+    "bf_conscientiousness": 3.78,
+    "bf_extraversion": 6.73,
+    "bf_agreeableness": 3.78,
+    "bf_neuroticism": 8.41
+  },
+  "categorical": {
+    "age": 18,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "freelancer",
+    "sleep_hours": 8.3,
+    "caffeine_today_mg": 47.0,
+    "menstrual_phase": "ovulatory",
+    "recent_life_events": [],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419664. 18-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 50/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 6.5/10 (moderate).",
+    "demographics": "- Age: 18\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 7.0/10 (moderate)\n- Conscientiousness: 3.8/10 (moderate)\n- Extraversion: 6.7/10 (moderate)\n- Agreeableness: 3.8/10 (moderate)\n- Neuroticism: 8.4/10 (high)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 8.3 hours last night. Has had about 47 mg of caffeine today. Menstrual phase: ovulatory. Current mood: worn out.",
+    "self-introduction": "\"Hi, I'm 18 and I work as a freelancer. Life's been relatively steady lately. Lately I've been feeling worn out. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419664. 18-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 50/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.5/10 (moderate); interoceptive awareness 6.5/10 (moderate).\n\n[Demographics]\n- Age: 18\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 7.0/10 (moderate)\n- Conscientiousness: 3.8/10 (moderate)\n- Extraversion: 6.7/10 (moderate)\n- Agreeableness: 3.8/10 (moderate)\n- Neuroticism: 8.4/10 (high)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Stress often leads to rumination before action.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 8.3 hours last night. Has had about 47 mg of caffeine today. Menstrual phase: ovulatory. Current mood: worn out.\n\n[Self-introduction]\n\"Hi, I'm 18 and I work as a freelancer. Life's been relatively steady lately. Lately I've been feeling worn out. I slept well last night and had one cup of coffee.\""
+}

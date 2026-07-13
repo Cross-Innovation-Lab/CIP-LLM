@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419161",
+  "seed": 20262219093,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 2.44,
+    "worry_proneness": 4.93,
+    "interoceptive_awareness": 5.96,
+    "body_vigilance": 5.12,
+    "baseline_arousal": 1.47,
+    "state_anxiety_stai_s": 26,
+    "bf_openness": 5.87,
+    "bf_conscientiousness": 5.26,
+    "bf_extraversion": 5.85,
+    "bf_agreeableness": 5.2,
+    "bf_neuroticism": 2.52
+  },
+  "categorical": {
+    "age": 23,
+    "gender": "Female",
+    "education": "Bachelor",
+    "occupation": "marketing coordinator",
+    "sleep_hours": 7.5,
+    "caffeine_today_mg": 250.0,
+    "menstrual_phase": "follicular",
+    "recent_life_events": [],
+    "mood_word": "calm"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419161. 23-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 26/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.4/10 (low); interoceptive awareness 6.0/10 (moderate).",
+    "demographics": "- Age: 23\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 5.9/10 (moderate)\n- Conscientiousness: 5.3/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 2.5/10 (low)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.",
+    "interoceptive_narrative": "I notice shifts in how I feel physically and find that information useful without worrying.",
+    "current-day_state": "Slept 7.5 hours last night. Has had about 250 mg of caffeine today. Menstrual phase: follicular. Current mood: calm.",
+    "self-introduction": "\"Hi, I'm 23 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling calm. I slept well last night and had a couple of coffees.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419161. 23-year-old Female, working as marketing coordinator.\nState anxiety anchor (STAI-S): 26/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 2.4/10 (low); interoceptive awareness 6.0/10 (moderate).\n\n[Demographics]\n- Age: 23\n- Gender: Female\n- Education: Bachelor\n- Occupation: marketing coordinator\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 5.9/10 (moderate)\n- Conscientiousness: 5.3/10 (moderate)\n- Extraversion: 5.8/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 2.5/10 (low)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it.\n\n[Interoceptive Narrative]\nI notice shifts in how I feel physically and find that information useful without worrying.\n\n[Current-Day State]\nSlept 7.5 hours last night. Has had about 250 mg of caffeine today. Menstrual phase: follicular. Current mood: calm.\n\n[Self-introduction]\n\"Hi, I'm 23 and I work as a marketing coordinator. Life's been relatively steady lately. Lately I've been feeling calm. I slept well last night and had a couple of coffees.\""
+}

@@ -1,0 +1,42 @@
+{
+  "pid": "P20260419516",
+  "seed": 20260419516,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 3.79,
+    "worry_proneness": 2.73,
+    "interoceptive_awareness": 8.03,
+    "body_vigilance": 6.76,
+    "baseline_arousal": 4.13,
+    "state_anxiety_stai_s": 34,
+    "bf_openness": 6.03,
+    "bf_conscientiousness": 6.87,
+    "bf_extraversion": 7.76,
+    "bf_agreeableness": 6.94,
+    "bf_neuroticism": 1.14
+  },
+  "categorical": {
+    "age": 39,
+    "gender": "Male",
+    "education": "SomeCollege",
+    "occupation": "student",
+    "sleep_hours": 9.7,
+    "caffeine_today_mg": 101.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [
+      "parenting stress"
+    ],
+    "mood_word": "steady"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419516. 39-year-old Male, working as student.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.8/10 (moderate); interoceptive awareness 8.0/10 (high).",
+    "demographics": "- Age: 39\n- Gender: Male\n- Education: SomeCollege\n- Occupation: student",
+    "psychosocial_backdrop": "Recent stressors: parenting stress. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 6.0/10 (moderate)\n- Conscientiousness: 6.9/10 (moderate)\n- Extraversion: 7.8/10 (high)\n- Agreeableness: 6.9/10 (moderate)\n- Neuroticism: 1.1/10 (low)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "Small body sensations catch my attention quickly and I tend to keep an eye on them.",
+    "current-day_state": "Slept 9.7 hours last night. Has had about 101 mg of caffeine today. Current mood: steady.",
+    "self-introduction": "\"Hi, I'm 39 and I work as a student. I've been dealing with parenting stress. Lately I've been feeling steady. I slept well last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419516. 39-year-old Male, working as student.\nState anxiety anchor (STAI-S): 34/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 3.8/10 (moderate); interoceptive awareness 8.0/10 (high).\n\n[Demographics]\n- Age: 39\n- Gender: Male\n- Education: SomeCollege\n- Occupation: student\n\n[Psychosocial Backdrop]\nRecent stressors: parenting stress. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 6.0/10 (moderate)\n- Conscientiousness: 6.9/10 (moderate)\n- Extraversion: 7.8/10 (high)\n- Agreeableness: 6.9/10 (moderate)\n- Neuroticism: 1.1/10 (low)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nSmall body sensations catch my attention quickly and I tend to keep an eye on them.\n\n[Current-Day State]\nSlept 9.7 hours last night. Has had about 101 mg of caffeine today. Current mood: steady.\n\n[Self-introduction]\n\"Hi, I'm 39 and I work as a student. I've been dealing with parenting stress. Lately I've been feeling steady. I slept well last night and had one cup of coffee.\""
+}

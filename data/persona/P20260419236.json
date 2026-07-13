@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419236",
+  "seed": 20260419236,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.01,
+    "worry_proneness": 3.65,
+    "interoceptive_awareness": 6.22,
+    "body_vigilance": 5.79,
+    "baseline_arousal": 4.09,
+    "state_anxiety_stai_s": 40,
+    "bf_openness": 5.31,
+    "bf_conscientiousness": 4.65,
+    "bf_extraversion": 6.66,
+    "bf_agreeableness": 5.07,
+    "bf_neuroticism": 4.41
+  },
+  "categorical": {
+    "age": 30,
+    "gender": "Male",
+    "education": "Bachelor",
+    "occupation": "nurse",
+    "sleep_hours": 7.1,
+    "caffeine_today_mg": 8.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "a bit tired"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419236. 30-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 6.2/10 (moderate).",
+    "demographics": "- Age: 30\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.",
+    "personality_big_five": "- Openness: 5.3/10 (moderate)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 6.7/10 (moderate)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 4.4/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 7.1 hours last night. Has had about 8 mg of caffeine today. Current mood: a bit tired.",
+    "self-introduction": "\"Hi, I'm 30 and I work as a nurse. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419236. 30-year-old Male, working as nurse.\nState anxiety anchor (STAI-S): 40/80 (moderate; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.0/10 (moderate); interoceptive awareness 6.2/10 (moderate).\n\n[Demographics]\n- Age: 30\n- Gender: Male\n- Education: Bachelor\n- Occupation: nurse\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Has a close circle of friends and talks with them often.\n\n[Personality (Big Five)]\n- Openness: 5.3/10 (moderate)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 6.7/10 (moderate)\n- Agreeableness: 5.1/10 (moderate)\n- Neuroticism: 4.4/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Under stress, tries to act rather than ruminate.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 7.1 hours last night. Has had about 8 mg of caffeine today. Current mood: a bit tired.\n\n[Self-introduction]\n\"Hi, I'm 30 and I work as a nurse. Life's been relatively steady lately. Lately I've been feeling a bit tired. I slept okay last night and had no coffee yet.\""
+}

@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419487",
+  "seed": 20260419487,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 6.65,
+    "worry_proneness": 7.34,
+    "interoceptive_awareness": 4.95,
+    "body_vigilance": 3.21,
+    "baseline_arousal": 6.9,
+    "state_anxiety_stai_s": 52,
+    "bf_openness": 6.36,
+    "bf_conscientiousness": 6.23,
+    "bf_extraversion": 5.54,
+    "bf_agreeableness": 5.21,
+    "bf_neuroticism": 8.09
+  },
+  "categorical": {
+    "age": 19,
+    "gender": "Female",
+    "education": "Graduate",
+    "occupation": "data scientist",
+    "sleep_hours": 5.9,
+    "caffeine_today_mg": 16.0,
+    "menstrual_phase": "menstrual",
+    "recent_life_events": [],
+    "mood_word": "uneasy"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419487. 19-year-old Female, working as data scientist.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.7/10 (moderate); interoceptive awareness 5.0/10 (moderate).",
+    "demographics": "- Age: 19\n- Gender: Female\n- Education: Graduate\n- Occupation: data scientist",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Contacts family weekly for support.",
+    "personality_big_five": "- Openness: 6.4/10 (moderate)\n- Conscientiousness: 6.2/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 8.1/10 (high)",
+    "coping_&_worry_style": "Replays conversations and decisions often. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.",
+    "interoceptive_narrative": "I'm not particularly aware of internal sensations.",
+    "current-day_state": "Slept 5.9 hours last night. Has had about 16 mg of caffeine today. Menstrual phase: menstrual. Current mood: uneasy.",
+    "self-introduction": "\"Hi, I'm 19 and I work as a data scientist. Life's been relatively steady lately. Lately I've been feeling uneasy. I didn't sleep great last night and had no coffee yet.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419487. 19-year-old Female, working as data scientist.\nState anxiety anchor (STAI-S): 52/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 6.7/10 (moderate); interoceptive awareness 5.0/10 (moderate).\n\n[Demographics]\n- Age: 19\n- Gender: Female\n- Education: Graduate\n- Occupation: data scientist\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Contacts family weekly for support.\n\n[Personality (Big Five)]\n- Openness: 6.4/10 (moderate)\n- Conscientiousness: 6.2/10 (moderate)\n- Extraversion: 5.5/10 (moderate)\n- Agreeableness: 5.2/10 (moderate)\n- Neuroticism: 8.1/10 (high)\n\n[Coping & Worry Style]\nReplays conversations and decisions often. Under stress, tends to overthink or avoid the source. Does not track body sensations closely.\n\n[Interoceptive Narrative]\nI'm not particularly aware of internal sensations.\n\n[Current-Day State]\nSlept 5.9 hours last night. Has had about 16 mg of caffeine today. Menstrual phase: menstrual. Current mood: uneasy.\n\n[Self-introduction]\n\"Hi, I'm 19 and I work as a data scientist. Life's been relatively steady lately. Lately I've been feeling uneasy. I didn't sleep great last night and had no coffee yet.\""
+}

@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419519",
+  "seed": 20260419519,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 4.27,
+    "worry_proneness": 1.02,
+    "interoceptive_awareness": 6.67,
+    "body_vigilance": 6.88,
+    "baseline_arousal": 3.68,
+    "state_anxiety_stai_s": 36,
+    "bf_openness": 5.62,
+    "bf_conscientiousness": 4.68,
+    "bf_extraversion": 4.54,
+    "bf_agreeableness": 3.97,
+    "bf_neuroticism": 8.57
+  },
+  "categorical": {
+    "age": 39,
+    "gender": "Male",
+    "education": "HighSchool",
+    "occupation": "retail associate",
+    "sleep_hours": 5.0,
+    "caffeine_today_mg": 46.0,
+    "menstrual_phase": "NA",
+    "recent_life_events": [],
+    "mood_word": "worn out"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419519. 39-year-old Male, working as retail associate.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.3/10 (moderate); interoceptive awareness 6.7/10 (moderate).",
+    "demographics": "- Age: 39\n- Gender: Male\n- Education: HighSchool\n- Occupation: retail associate",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.",
+    "personality_big_five": "- Openness: 5.6/10 (moderate)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 4.5/10 (moderate)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 8.6/10 (high)",
+    "coping_&_worry_style": "Rarely worries; prefers to handle things as they come. Under stress, tends to overthink or avoid the source.",
+    "interoceptive_narrative": "I'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.",
+    "current-day_state": "Slept 5.0 hours last night. Has had about 46 mg of caffeine today. Current mood: worn out.",
+    "self-introduction": "\"I'm a 39-year-old retail associate. Life's been relatively steady lately. Today I feel worn out, didn't sleep great last night, and one cup of coffee so far.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419519. 39-year-old Male, working as retail associate.\nState anxiety anchor (STAI-S): 36/80 (low; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 4.3/10 (moderate); interoceptive awareness 6.7/10 (moderate).\n\n[Demographics]\n- Age: 39\n- Gender: Male\n- Education: HighSchool\n- Occupation: retail associate\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Maintains a small group of trusted friends.\n\n[Personality (Big Five)]\n- Openness: 5.6/10 (moderate)\n- Conscientiousness: 4.7/10 (moderate)\n- Extraversion: 4.5/10 (moderate)\n- Agreeableness: 4.0/10 (moderate)\n- Neuroticism: 8.6/10 (high)\n\n[Coping & Worry Style]\nRarely worries; prefers to handle things as they come. Under stress, tends to overthink or avoid the source.\n\n[Interoceptive Narrative]\nI'm often aware of my heartbeat, especially in quiet moments. When my chest flutters, I notice immediately.\n\n[Current-Day State]\nSlept 5.0 hours last night. Has had about 46 mg of caffeine today. Current mood: worn out.\n\n[Self-introduction]\n\"I'm a 39-year-old retail associate. Life's been relatively steady lately. Today I feel worn out, didn't sleep great last night, and one cup of coffee so far.\""
+}

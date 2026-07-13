@@ -1,0 +1,40 @@
+{
+  "pid": "P20260419311",
+  "seed": 20260419311,
+  "schema_version": "1.1.0",
+  "numeric": {
+    "trait_anxiety": 5.13,
+    "worry_proneness": 3.73,
+    "interoceptive_awareness": 8.19,
+    "body_vigilance": 7.7,
+    "baseline_arousal": 4.51,
+    "state_anxiety_stai_s": 56,
+    "bf_openness": 6.76,
+    "bf_conscientiousness": 8.59,
+    "bf_extraversion": 3.1,
+    "bf_agreeableness": 6.53,
+    "bf_neuroticism": 5.77
+  },
+  "categorical": {
+    "age": 24,
+    "gender": "Female",
+    "education": "SomeCollege",
+    "occupation": "freelancer",
+    "sleep_hours": 5.2,
+    "caffeine_today_mg": 115.0,
+    "menstrual_phase": "luteal",
+    "recent_life_events": [],
+    "mood_word": "okay"
+  },
+  "narrative_sections": {
+    "identity_card": "Participant code: P20260419311. 24-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 56/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 8.2/10 (high).",
+    "demographics": "- Age: 24\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer",
+    "psychosocial_backdrop": "No significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.",
+    "personality_big_five": "- Openness: 6.8/10 (moderate)\n- Conscientiousness: 8.6/10 (high)\n- Extraversion: 3.1/10 (low)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 5.8/10 (moderate)",
+    "coping_&_worry_style": "Worries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.",
+    "interoceptive_narrative": "I can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.",
+    "current-day_state": "Slept 5.2 hours last night. Has had about 115 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.",
+    "self-introduction": "\"Hi, I'm 24 and I work as a freelancer. Life's been relatively steady lately. Lately I've been feeling okay. I didn't sleep great last night and had one cup of coffee.\""
+  },
+  "rendered_prompt": "[Identity Card]\nParticipant code: P20260419311. 24-year-old Female, working as freelancer.\nState anxiety anchor (STAI-S): 56/80 (high; bands: 20-37 low, 38-44 moderate, 45-80 high).\nKey anchors: trait anxiety 5.1/10 (moderate); interoceptive awareness 8.2/10 (high).\n\n[Demographics]\n- Age: 24\n- Gender: Female\n- Education: SomeCollege\n- Occupation: freelancer\n\n[Psychosocial Backdrop]\nNo significant recent life stressors; daily routine has been stable. Prefers solitude; limited day-to-day social contact.\n\n[Personality (Big Five)]\n- Openness: 6.8/10 (moderate)\n- Conscientiousness: 8.6/10 (high)\n- Extraversion: 3.1/10 (low)\n- Agreeableness: 6.5/10 (moderate)\n- Neuroticism: 5.8/10 (moderate)\n\n[Coping & Worry Style]\nWorries occasionally, usually about concrete tasks or deadlines. Handles pressure by making a plan and following it. Is often alert to uncomfortable body sensations.\n\n[Interoceptive Narrative]\nI can feel my pulse in my neck when things get tense, and it sometimes makes me anxious.\n\n[Current-Day State]\nSlept 5.2 hours last night. Has had about 115 mg of caffeine today. Menstrual phase: luteal. Current mood: okay.\n\n[Self-introduction]\n\"Hi, I'm 24 and I work as a freelancer. Life's been relatively steady lately. Lately I've been feeling okay. I didn't sleep great last night and had one cup of coffee.\""
+}
