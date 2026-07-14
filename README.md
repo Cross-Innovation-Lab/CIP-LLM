@@ -1,7 +1,7 @@
 # CIP-LLM
 
 Companion repository for **Cardiac Interoceptive Perception of Large Language Models**.
-
+The data of human experiment and LLM can be retrieved through**https://www.scidb.cn/en/anonymous/RjdKSnZx** .
 ## Layout
 
 ```
